@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-PlayWhoops Autonomous Multilingual SEO, GEO & Blog Agent (v2.0 — Template-Driven Architecture)
+PlayWhoops Autonomous Multilingual SEO, GEO & Blog Agent (v2.1 — Gemini 3.8 + Auto-Discovery)
 Target site: https://www.playwhoops.com (GitHub Pages: rushupgame/rushupgame.github.io)
 
 Architecture (mirroring Spin To Keep v5.2, adapted to PlayWhoops UX/UI & 4 languages):
@@ -38,10 +38,14 @@ MODEL_WATERFALL = [
     m.strip()
     for m in os.environ.get(
         "GEMINI_MODELS",
-        "gemini-2.5-flash,gemini-2.5-flash-lite,gemini-2.0-flash",
+        "gemini-3.8-flash,gemini-3.8-flash-lite,gemini-3.5-flash,gemini-3.5-flash-lite,gemini-3-flash-preview,gemini-3.0-flash,gemini-2.5-flash",
     ).split(",")
     if m.strip()
 ]
+
+_PINNED_WORKING_MODEL: str | None = None
+_DEAD_MODELS: set[str] = set()
+_DISCOVERED_API_MODELS: list[str] | None = None
 
 LANG_CONFIG = {
     "en": {
@@ -1030,7 +1034,56 @@ def apply_template(template_text: str, mapping: dict[str, str]) -> str:
     return out
 
 
+def _discover_live_gemini_models(client) -> list[str]:
+    """Interroge l'API Google AI Studio pour découvrir dynamiquement les modèles Gemini actifs sur cette clé."""
+    global _DISCOVERED_API_MODELS
+    if _DISCOVERED_API_MODELS is not None:
+        return _DISCOVERED_API_MODELS
+
+    excluded_tokens = (
+        "embedding", "imagen", "veo", "tts", "audio", "live",
+        "robotics", "computer-use", "aqa", "learnlm", "vision", "gemma",
+        "1.0", "1.5",
+    )
+    scored: list[tuple[tuple[int, int, int], str]] = []
+    try:
+        for m in client.models.list():
+            raw_name = getattr(m, "name", "") or ""
+            mid = raw_name.replace("models/", "").strip()
+            low = mid.lower()
+            if not low.startswith("gemini-") or any(tok in low for tok in excluded_tokens):
+                continue
+            actions = getattr(m, "supported_actions", None) or getattr(m, "supported_generation_methods", None)
+            if actions and "generateContent" not in actions:
+                continue
+
+            ver_match = re.search(r"gemini-(\d+)(?:\.(\d+))?", low)
+            major = int(ver_match.group(1)) if ver_match else 0
+            minor = int(ver_match.group(2) or 0) if ver_match else 0
+
+            if "flash" in low and "lite" not in low and "preview" not in low and "exp" not in low:
+                tier = 4
+            elif "flash-lite" in low and "preview" not in low:
+                tier = 3
+            elif "flash" in low:
+                tier = 2
+            elif "pro" in low:
+                tier = 1
+            else:
+                tier = 0
+            scored.append(((major, minor, tier), mid))
+    except Exception as exc:
+        print(f"  [Gemini Auto-Discovery] Info models.list(): {exc}")
+
+    scored.sort(key=lambda item: item[0], reverse=True)
+    _DISCOVERED_API_MODELS = list(dict.fromkeys(mid for _, mid in scored))
+    if _DISCOVERED_API_MODELS:
+        print(f"  [Gemini Auto-Discovery] Modèles actifs détectés sur la clé : {_DISCOVERED_API_MODELS[:6]}")
+    return _DISCOVERED_API_MODELS
+
+
 def call_gemini_structured(prompt: str, schema_cls):
+    global _PINNED_WORKING_MODEL
     from google import genai
     from google.genai import types
 
@@ -1041,7 +1094,24 @@ def call_gemini_structured(prompt: str, schema_cls):
     client = genai.Client(api_key=api_key)
     last_err = None
 
-    for model_name in MODEL_WATERFALL:
+    candidates: list[str] = []
+    if _PINNED_WORKING_MODEL and _PINNED_WORKING_MODEL not in _DEAD_MODELS:
+        candidates.append(_PINNED_WORKING_MODEL)
+    for m in MODEL_WATERFALL:
+        if m not in _DEAD_MODELS and m not in candidates:
+            candidates.append(m)
+
+    if not candidates:
+        for m in _discover_live_gemini_models(client):
+            if m not in _DEAD_MODELS and m not in candidates:
+                candidates.append(m)
+
+    tried_live_discovery = False
+    idx = 0
+    while idx < len(candidates):
+        model_name = candidates[idx]
+        idx += 1
+
         for attempt in range(2):
             try:
                 resp = client.models.generate_content(
@@ -1053,21 +1123,53 @@ def call_gemini_structured(prompt: str, schema_cls):
                         temperature=0.55,
                     ),
                 )
-                if resp.parsed is not None:
-                    return resp.parsed
-                return schema_cls.model_validate(json.loads(resp.text))
+                if _PINNED_WORKING_MODEL != model_name:
+                    print(f"  [Gemini] Modèle actif verrouillé pour la session : {model_name}")
+                    _PINNED_WORKING_MODEL = model_name
+
+                parsed_obj = getattr(resp, "parsed", None)
+                if parsed_obj is not None:
+                    if isinstance(parsed_obj, dict):
+                        return schema_cls.model_validate(parsed_obj)
+                    return parsed_obj
+
+                raw_text = (getattr(resp, "text", "") or "").strip()
+                if raw_text.startswith("```"):
+                    raw_text = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text, flags=re.IGNORECASE).strip()
+                return schema_cls.model_validate(json.loads(raw_text))
+
             except Exception as exc:
                 last_err = exc
-                msg = str(exc).lower()
-                if "404" in msg or "not found" in msg:
-                    print(f"  [Gemini] Modèle {model_name} non trouvé (404), bascule immédiate...")
+                err_str = str(exc)
+                msg = err_str.lower()
+                if "404" in msg or "not found" in msg or "no longer available" in msg:
+                    _DEAD_MODELS.add(model_name)
+                    if _PINNED_WORKING_MODEL == model_name:
+                        _PINNED_WORKING_MODEL = None
+
+                    # 1) Si Google indique explicitement le nouveau modèle dans le message 404, on l'injecte en priorité immédiate
+                    for suggested in re.findall(r"models/(gemini-[a-zA-Z0-9._-]+)", err_str):
+                        if suggested not in _DEAD_MODELS and suggested not in candidates:
+                            print(f"  [Gemini] Remplacement suggéré par l'API Google détecté : {suggested}")
+                            candidates.insert(idx, suggested)
+
+                    print(f"  [Gemini] Modèle {model_name} indisponible (404), bascule immédiate...")
                     break
+
                 if attempt == 0:
                     print(f"  [Gemini] Essai 1 échoué sur {model_name} ({exc}), nouvel essai dans 4s...")
                     time.sleep(4)
                 else:
                     print(f"  [Gemini] Bascule depuis {model_name} vers le modèle suivant...")
-    raise RuntimeError(f"Échec sur tous les modèles Gemini ({MODEL_WATERFALL}) : {last_err}")
+
+        # 2) Si tous les modèles statiques sont épuisés, on interroge client.models.list() à chaud
+        if idx >= len(candidates) and not tried_live_discovery:
+            tried_live_discovery = True
+            for live_m in _discover_live_gemini_models(client):
+                if live_m not in _DEAD_MODELS and live_m not in candidates:
+                    candidates.append(live_m)
+
+    raise RuntimeError(f"Échec sur tous les modèles Gemini testés ({candidates}) : {last_err}")
 
 
 def render_landing_from_template(
