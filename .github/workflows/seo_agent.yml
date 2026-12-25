@@ -1,14 +1,20 @@
-name: PlayWhoops Multilingual SEO Agent
+name: PlayWhoops Autonomous SEO & Blog Agent
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'agent_seo.py'
+      - 'seo_template.html'
+      - 'blog_template.html'
+      - '.github/workflows/seo_agent.yml'
   schedule:
-    - cron: '19 3 * * *'
-    - cron: '41 11 * * *'
-    - cron: '08 19 * * *'
+    - cron: '17 */4 * * *'
   workflow_dispatch:
     inputs:
       runs_count:
-        description: 'auto (3 clusters/jour en phase Fetes+Legacy, puis 2/jour, puis 1/jour), ou 0 pour correcteur GSC seul'
+        description: 'auto (3 clusters/jour en phase Fetes+Legacy, puis 2/jour, puis blog continu), ou 0 pour correcteur GSC seul'
         required: false
         default: 'auto'
       force_refresh_niche:
@@ -28,7 +34,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  multilingual-seo-generation:
+  autonomous-seo-and-blog:
+    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'feat(seo):')
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
@@ -42,16 +49,16 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Installer les dépendances Python
+      - name: Installer les dépendances Python (Gemini SDK & Pydantic)
         run: pip install --prefer-binary --quiet google-genai pydantic
 
-      - name: Réguler le budget de crawl Google (Pre-Check)
+      - name: Réguler le budget de crawl Google (Pre-Check GSC)
         env:
           RAW_RUNS_COUNT: ${{ github.event.inputs.runs_count }}
           FORCE_REFRESH_NICHE: ${{ github.event.inputs.force_refresh_niche }}
         run: python gsc_fixer.py --pre-check
 
-      - name: Générer les clusters SEO/GEO en 4 langues (EN, FR, ES, ZH) + Hubs
+      - name: Générer Landing Pages + Articles de Blog (EN, FR, ES, ZH) via Gemini
         if: env.SKIP_SEO_GEN != 'true' && env.SMART_RUNS_COUNT != '0'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -70,7 +77,7 @@ jobs:
           git config user.email "bot@playwhoops.com"
           git add -A
           if ! git diff --staged --quiet; then
-            git commit -m "feat(seo): cluster multilingue EN/FR/ES/ZH + auto-correction GSC & sitemap"
+            git commit -m "feat(seo): generation autonome pages + blog EN/FR/ES/ZH & sitemap GSC"
             git pull --rebase -X theirs origin main
             git push origin main
             echo "pushed=true" >> "$GITHUB_OUTPUT"
@@ -78,6 +85,6 @@ jobs:
             echo "pushed=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Vérifier la mise en ligne HTTP 200 puis notifier IndexNow + Google WebSub
+      - name: Vérifier HTTP 200 en direct puis notifier IndexNow + Google WebSub
         if: steps.publish.outputs.pushed == 'true'
         run: python agent_seo.py --ping-only
