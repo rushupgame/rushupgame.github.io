@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2026-12-25",
-  "gsc_quota_count": 2,
+  "gsc_quota_count": 3,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -105,6 +105,59 @@
           "blog_desc": "圣诞节日聚会不知道玩什么？本文精选适合祖孙三代同乐的手机派对桌游配置方案，涵盖3轮肢体猜词与狼人之夜儿童模式，提供人数配置、计时设置与控场技巧，让家宴欢声笑语不断！",
           "blog_path": "/zh/blog/shengdan-jiating-juhui-huoban-youxi-zhinan/",
           "blog_url": "https://www.playwhoops.com/zh/blog/shengdan-jiating-juhui-huoban-youxi-zhinan/"
+        }
+      }
+    },
+    {
+      "id": "family-kids-party-game",
+      "theme": "day",
+      "focus": "both",
+      "legacy_fr_html": "jeu-en-famille.html",
+      "updated_at": "2026-12-25",
+      "langs": {
+        "en": {
+          "label": "Family Kids Games",
+          "h1": "Kid-Friendly Party Games for Fun Family Game Nights",
+          "meta_desc": "Play free kid-friendly party games online or on 1 phone! Enjoy gentle Family Werewolf with no dark elimination and fun Whoops! guessing decks for ages 4+.",
+          "landing_path": "/games/family-party-games-kids-adults/",
+          "landing_url": "https://www.playwhoops.com/games/family-party-games-kids-adults/",
+          "blog_title": "The Ultimate Guide to Family-Friendly Party Games for Kids and Grandparents",
+          "blog_desc": "Discover how to host perfect multi-generational family game nights with Whoops! Kids decks and gentle Family Werewolf modes tailored for ages 4 and up.",
+          "blog_path": "/blog/family-kids-party-games-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/family-kids-party-games-guide/"
+        },
+        "fr": {
+          "label": "Famille & Enfants 4+",
+          "h1": "Soirée Jeux en Famille : Fous Rires pour Enfants et Grands-Parents",
+          "meta_desc": "Jeux en ligne gratuits pour enfants dès 4 ans et grands-parents. Devinettes Whoops! Pack Enfants et Loup-Garou Mode Famille sans élimination sombre.",
+          "landing_path": "/fr/jeux/jeu-en-famille/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/jeu-en-famille/",
+          "blog_title": "Le Guide Ultime de la Soirée Jeux en Famille : Réunir Enfants et Grands-Parents",
+          "blog_desc": "Animez votre soirée jeux intergénérationnelle. Règles douces, chrono adapté et astuces pour faire jouer enfants dès 4 ans et seniors sans dispute.",
+          "blog_path": "/fr/blog/jeux-societe-famille-enfants-grand-parents/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/jeux-societe-famille-enfants-grand-parents/"
+        },
+        "es": {
+          "label": "Noche de Juegos en Familia",
+          "h1": "El Juego de Mesa Familiar Ideal para Niños y Abuelos",
+          "meta_desc": "Juegos de mesa online gratis para niños desde 4 años y abuelos. Descubre el Pack Kids y el Modo Familiar sin eliminaciones de La Noche de los Lobos.",
+          "landing_path": "/es/juegos/juegos-en-familia-ninos-adultos/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/juegos-en-familia-ninos-adultos/",
+          "blog_title": "Guía Definitiva de Juegos de Mesa para Niños y Abuelos en Familia",
+          "blog_desc": "Guía completa para noches de juegos en familia entre niños y abuelos. Configura el Modo Familiar sin eliminaciones y el Pack Kids sin descargas.",
+          "blog_path": "/es/blog/juegos-de-mesa-para-ninos-y-abuelos-en-familia/",
+          "blog_url": "https://www.playwhoops.com/es/blog/juegos-de-mesa-para-ninos-y-abuelos-en-familia/"
+        },
+        "zh": {
+          "label": "亲子聚会派对游戏",
+          "h1": "全家祖孙同乐：适合4岁+儿童与家庭的免下载派对游戏",
+          "meta_desc": "还在寻找适合4岁以上孩子和祖父辈一起玩的亲子派对游戏吗？Whoops!提供免下载、零广告的儿童卡牌与亲子狼人杀模式。无恐怖淘汰机制，改用毛茸茸玩偶与藏玩具剧情，支持语音主持与智能AI补位。一键打开网页，多设备跨终端即刻开启温馨欢乐的全家桌游夜晚！",
+          "landing_path": "/zh/games/jiating-qinzi-paidui-youxi/",
+          "landing_url": "https://www.playwhoops.com/zh/games/jiating-qinzi-paidui-youxi/",
+          "blog_title": "家庭聚会全攻略：用亲子派对游戏与温和狼人杀破冰祖孙欢聚时刻",
+          "blog_desc": "专为家庭聚会设计的亲子桌游攻略！本文详细介绍适合4岁+儿童与老人在家玩的Whoops!儿童词库三轮比划猜词，以及无淘汰、毛绒玩具主题的温和版亲子狼人杀。包含不同人数的房间配置、计时器设置建议与祖孙互动技巧，让全家人轻松放下手机，享受纯粹欢声笑语。",
+          "blog_path": "/zh/blog/qinzi-ertong-paidui-youxi-jiating-zhounight/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/qinzi-ertong-paidui-youxi-jiating-zhounight/"
         }
       }
     }
