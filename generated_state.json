@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2026-12-25",
-  "gsc_quota_count": 1,
+  "gsc_quota_count": 2,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -52,6 +52,59 @@
           "blog_desc": "跨年夜聚会不知道玩什么？本指南为你精选无需下载与实体道具的跨年派对游戏方案！从单手机传递的三轮递进比划猜词，到支持智能AI补位与合成语音法官的狼人杀模式，针对4到16人不同规模提供最详细的轮次计时、语音比划技巧与角色配置建议。无需繁琐清理，轻松让全场亲友在倒计时前彻底嗨翻！",
           "blog_path": "/zh/blog/new-years-eve-party-countdown-games/",
           "blog_url": "https://www.playwhoops.com/zh/blog/new-years-eve-party-countdown-games/"
+        }
+      }
+    },
+    {
+      "id": "christmas-holiday-dinner-family-games",
+      "theme": "day",
+      "focus": "both",
+      "legacy_fr_html": "",
+      "updated_at": "2026-12-25",
+      "langs": {
+        "en": {
+          "label": "Holiday Table Games",
+          "h1": "Christmas Dinner Table Games for the Whole Family",
+          "meta_desc": "Play free Christmas dinner table games for kids, parents, and grandparents. Pass one phone for Whoops! mimes or run family Werewolf with AI voice narrator.",
+          "landing_path": "/games/christmas-holiday-dinner-family-phone-games/",
+          "landing_url": "https://www.playwhoops.com/games/christmas-holiday-dinner-family-phone-games/",
+          "blog_title": "The Ultimate Guide to Christmas Dinner Table Games for All Ages",
+          "blog_desc": "Discover the best intergenerational Christmas table games. Learn how to host 3-round Whoops! mimes and family-friendly Werewolf on a single passed smartphone.",
+          "blog_path": "/blog/christmas-holiday-dinner-family-games-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/christmas-holiday-dinner-family-games-guide/"
+        },
+        "fr": {
+          "label": "Jeux de Noël en Famille",
+          "h1": "Jeux de Noël en Famille : Rire Ensemble de 6 à 99 Ans",
+          "meta_desc": "Animez votre repas de Noël sans pub ni installation. Du devinement en 3 manches à La Nuit des Loups, jouez tous ensemble sur un téléphone portable !",
+          "landing_path": "/fr/jeux/jeux-repas-noel-fetes-en-famille/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/jeux-repas-noel-fetes-en-famille/",
+          "blog_title": "Le Guide Ultime des Jeux de Société pour Votre Repas de Noël en Famille",
+          "blog_desc": "Découvrez comment animer votre repas de Noël avec des jeux rapides sans pub. De 6 à 99 ans, passez un seul téléphone et créez des souvenirs inoubliables.",
+          "blog_path": "/fr/blog/jeux-de-societe-noel-famille-guide/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/jeux-de-societe-noel-famille-guide/"
+        },
+        "es": {
+          "label": "Juegos Navideños en Familia",
+          "h1": "Juegos de Navidad en Familia y Sobremesa para Todos",
+          "meta_desc": "Diviértete en las cenas de Navidad con juegos de sobremesa gratis. Desde mímica hasta el modo familiar de los Lobos. ¡Juega en 1 móvil sin descargas!",
+          "landing_path": "/es/juegos/juegos-cena-navidad-fiestas-familia/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/juegos-cena-navidad-fiestas-familia/",
+          "blog_title": "Juegos de Navidad en Familia: La Guía Definitiva de Sobremesa",
+          "blog_desc": "Descubre los mejores juegos de sobremesa para Navidad. Reglas, consejos y minijuegos gratis en un solo móvil para reunir a niños, padres y abuelos.",
+          "blog_path": "/es/blog/juegos-navidad-familia-cena-fiestas/",
+          "blog_url": "https://www.playwhoops.com/es/blog/juegos-navidad-familia-cena-fiestas/"
+        },
+        "zh": {
+          "label": "圣诞家庭聚会",
+          "h1": "圣诞节日家庭晚餐聚会游戏：老少同乐的单手机比划猜词与亲子狼人杀",
+          "meta_desc": "圣诞节家庭晚宴不知道玩什么？Whoops! 提供免费且零广告的聚会派对游戏，无需下载或注册账号。只需一台手机传递，就能让6岁小朋友、父母和祖父母一起玩三轮递进式比划猜词，或开启带AI语音主持与儿童亲子模式的狼人杀。支持单机传递与在线连麦，让假日聚会充满欢声笑语！",
+          "landing_path": "/zh/games/jieri-jiating-jucan-hudong-youxi/",
+          "landing_url": "https://www.playwhoops.com/zh/games/jieri-jiating-jucan-hudong-youxi/",
+          "blog_title": "圣诞节日家庭晚宴聚会游戏指南：老少同乐的单手机比划猜词与亲子狼人杀",
+          "blog_desc": "想要在圣诞节与假日家庭晚餐上策划老少同乐的互动聚会吗？本文为您梳理三代同堂的派对游戏指南：从一张手机传递的三轮比划猜词技巧，到适合全家人玩的亲子故事狼人杀模式，再到不同人数的设置参数与法官AI化配置。无需准备繁琐道具，秒速开启温馨欢乐的节日夜！",
+          "blog_path": "/zh/blog/christmas-family-party-games/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/christmas-family-party-games/"
         }
       }
     }
