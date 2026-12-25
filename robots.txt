@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cb/
+
+Sitemap: https://www.playwhoops.com/sitemap.xml

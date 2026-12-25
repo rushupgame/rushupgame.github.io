@@ -1,21 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.playwhoops.com/</loc>
-  </url>
-  <url>
-    <loc>https://www.playwhoops.com/fr/</loc>
-  </url>
-  <url>
-    <loc>https://www.playwhoops.com/es/</loc>
-  </url>
-  <url>
-    <loc>https://www.playwhoops.com/zh/</loc>
-  </url>
-  <url>
-    <loc>https://www.playwhoops.com/localgame/</loc>
-  </url>
-  <url>
-    <loc>https://www.playwhoops.com/onlinegame/</loc>
-  </url>
+  <url><loc>https://www.playwhoops.com/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.playwhoops.com/es/</loc><lastmod>2026-10-10</lastmod></url>
+  <url><loc>https://www.playwhoops.com/fr/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.playwhoops.com/zh/</loc><lastmod>2026-10-10</lastmod></url>
+  <url><loc>https://www.playwhoops.com/localgame/</loc><lastmod>2026-09-01</lastmod></url>
+  <url><loc>https://www.playwhoops.com/onlinegame/</loc><lastmod>2026-09-01</lastmod></url>
+  <url><loc>https://www.playwhoops.com/wolf/</loc><lastmod>2026-10-06</lastmod></url>
+  <url><loc>https://www.playwhoops.com/wolfonline/</loc><lastmod>2026-10-08</lastmod></url>
+  <url><loc>https://www.playwhoops.com/jeu-de-mime-en-ligne.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.playwhoops.com/jeu-de-soiree-sur-telephone.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.playwhoops.com/jeu-en-famille.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.playwhoops.com/jeu-en-visio-a-distance.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.playwhoops.com/jeu-hors-ligne-sans-wifi.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.playwhoops.com/jeu-pour-grand-groupe.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://www.playwhoops.com/team-building-en-ligne.html</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>
