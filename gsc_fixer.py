@@ -413,25 +413,25 @@ def build_homepage_crawl_bridge(lang_code: str, repo_root: Path, state: dict) ->
             "aria": "Party game modes and game night guides",
             "heading": "Explore Game Night Modes, Rules & Playbooks",
             "hub_games": ("🎮 All Games & Modes", "/games/"),
-            "hub_guides": ("📘 Rules & Party Guides", "/guides/"),
+            "hub_guides": ("📘 Game Night Blog", "/blog/"),
         },
         "fr": {
             "aria": "Modes de jeux de soirée et guides pratiques",
             "heading": "Explorer nos Modes de Jeu, Règles & Guides de Soirée",
             "hub_games": ("🎮 Tous les Jeux & Modes", "/fr/jeux/"),
-            "hub_guides": ("📘 Règles & Guides Pratiques", "/fr/guides/"),
+            "hub_guides": ("📘 Blog Jeux de Soirée", "/fr/blog/"),
         },
         "es": {
             "aria": "Modos de juegos de fiesta y guías",
             "heading": "Explorar Modos de Juego, Reglas y Guías",
             "hub_games": ("🎮 Todos los Juegos y Modos", "/es/juegos/"),
-            "hub_guides": ("📘 Reglas y Guías", "/es/guias/"),
+            "hub_guides": ("📘 Blog de Juegos", "/es/blog/"),
         },
         "zh": {
             "aria": "派对游戏玩法专区与攻略指南",
             "heading": "探索多人派对玩法、狼人杀板子与聚会攻略",
             "hub_games": ("🎮 全部游戏玩法", "/zh/games/"),
-            "hub_guides": ("📘 规则与聚会攻略", "/zh/guides/"),
+            "hub_guides": ("📘 派对游戏攻略博客", "/zh/blog/"),
         },
     }[lang_code]
 
@@ -460,9 +460,9 @@ def build_homepage_crawl_bridge(lang_code: str, repo_root: Path, state: dict) ->
         info = cl.get("langs", {}).get(lang_code)
         if not info:
             continue
-        gp = info.get("guide_path", "")
+        gp = (info.get("blog_path") or info.get("guide_path", ""))
         if gp and gp not in seen and (repo_root / gp.strip("/") / "index.html").is_file():
-            gt = info.get("guide_title", "")
+            gt = (info.get("blog_title") or info.get("guide_title", ""))
             short_gt = gt[:42] + ("…" if len(gt) > 42 else "")
             pills.append((f"📘 {short_gt}", gp, False))
             seen.add(gp)
@@ -543,8 +543,8 @@ def inject_legacy_root_fr_mesh(masked_html: str, filename: str, repo_root: Path)
         )
     if (repo_root / "fr/jeux/index.html").is_file():
         pills.append('<a href="/fr/jeux/" style="display:inline-block;background:#fff;color:#1e293b;text-decoration:none;font-weight:700;font-size:13px;padding:7px 14px;border:1px solid rgba(0,0,0,.12);border-radius:999px;">🎮 Tous les jeux</a>')
-    if (repo_root / "fr/guides/index.html").is_file():
-        pills.append('<a href="/fr/guides/" style="display:inline-block;background:#fff;color:#1e293b;text-decoration:none;font-weight:700;font-size:13px;padding:7px 14px;border:1px solid rgba(0,0,0,.12);border-radius:999px;">📘 Guides &amp; Règles</a>')
+    if (repo_root / "fr/blog/index.html").is_file():
+        pills.append('<a href="/fr/blog/" style="display:inline-block;background:#fff;color:#1e293b;text-decoration:none;font-weight:700;font-size:13px;padding:7px 14px;border:1px solid rgba(0,0,0,.12);border-radius:999px;">📘 Guides &amp; Règles</a>')
 
     for other_file, (other_target, other_lbl) in LEGACY_ROOT_FR_MAP.items():
         if other_file == filename:
@@ -673,9 +673,9 @@ def rebuild_clean_sitemap(repo_root: Path, canonical_base: str, modified_rel_fil
             prio = 1
         elif rel_parts[0].lower() in PROTECTED_GAME_APP_DIRS and rel_parts[-1].lower() == "index.html":
             prio = 2
-        elif "/".join(rel_parts[:-1]) in ("games", "guides", "fr/jeux", "fr/guides", "es/juegos", "es/guias", "zh/games", "zh/guides"):
+        elif "/".join(rel_parts[:-1]) in ("games", "blog", "fr/jeux", "fr/blog", "es/juegos", "es/blog", "zh/games", "zh/blog"):
             prio = 3
-        elif any(g in rel_parts for g in ("guides", "guias")):
+        elif ("blog" in rel_parts):
             prio = 5
         else:
             prio = 4
@@ -726,7 +726,7 @@ def run_smart_quota_precheck(repo_root: Path):
         )
         done_today = state.get("gsc_quota_count", 0) if state.get("gsc_quota_date") == today_str else 0
         total_clusters = len(state.get("clusters", []))
-        total_extra = len(state.get("extra_guides", []))
+        total_extra = len(state.get("extra_blogs", []))
 
         if total_clusters < 12 or legacy_unmigrated > 0:
             daily_cap = 3

@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-PlayWhoops Multilingual SEO & GEO Autonomous Agent (v1.1 - Calibrated on GSC Dec 2026 Export)
+PlayWhoops Autonomous Multilingual SEO, GEO & Blog Agent (v2.0 — Template-Driven Architecture)
 Target site: https://www.playwhoops.com (GitHub Pages: rushupgame/rushupgame.github.io)
-Languages: EN (root /), FR (/fr/), ES (/es/), ZH (/zh/)
-Generates:
-  - High-converting SEO/GEO Landing Pages with Interactive Party & Role Planner (#whoops-party-planner)
-  - Deep Tactical Playbooks & Party Guides (Blog articles)
-  - Automatic 8 Localized Hub Pages (/games/, /guides/, /fr/jeux/, /fr/guides/, /es/juegos/, /es/guias/, /zh/games/, /zh/guides/)
-  - Bidirectional hreflang (en, fr, es, zh, x-default) + JSON-LD (SoftwareApplication, Article, FAQPage, BreadcrumbList)
-  - IndexNow ownership key + live HTTP 200 verification + IndexNow & WebSub pings
+
+Architecture (mirroring Spin To Keep v5.2, adapted to PlayWhoops UX/UI & 4 languages):
+  - Dedicated root HTML templates: `seo_template.html` (Landing Pages) & `blog_template.html` (Blog Articles)
+  - 4 Native Languages (EN root `/`, FR `/fr/`, ES `/es/`, ZH `/zh/`):
+      * EN: `/games/<slug>/` + `/blog/<slug>/` (Hubs: `/games/` & `/blog/`)
+      * FR: `/fr/jeux/<slug>/` + `/fr/blog/<slug>/` (Hubs: `/fr/jeux/` & `/fr/blog/`)
+      * ES: `/es/juegos/<slug>/` + `/es/blog/<slug>/` (Hubs: `/es/juegos/` & `/es/blog/`)
+      * ZH: `/zh/games/<slug>/` + `/zh/blog/<slug>/` (Hubs: `/zh/games/` & `/zh/blog/`)
+  - Interactive Live Demo Deck (`#demo-game-widget`) + Role/Group Calculator + 1-Click WhatsApp/Discord Invite Copy
+  - Continuous Blog Mode after the 45 core clusters (4 long-tail angles × 45 clusters × 4 languages)
 """
 
 import os
@@ -21,26 +24,25 @@ import html
 import hashlib
 import urllib.request
 import urllib.parse
-import urllib.error
 from pathlib import Path
 from datetime import date
-from typing import Literal
 from pydantic import BaseModel, Field
 
 DEFAULT_HOST = "www.playwhoops.com"
 STATE_FILE = Path("generated_state.json")
+SEO_TEMPLATE_FILE = Path("seo_template.html")
+BLOG_TEMPLATE_FILE = Path("blog_template.html")
 TMP_INDEXNOW_QUEUE = Path("/tmp/playwhoops_indexnow_urls.json")
 
 MODEL_WATERFALL = [
     m.strip()
     for m in os.environ.get(
         "GEMINI_MODELS",
-        "gemini-2.5-flash,gemini-2.5-flash-lite",
+        "gemini-2.5-flash,gemini-2.5-flash-lite,gemini-2.0-flash",
     ).split(",")
     if m.strip()
 ]
 
-# Language architecture aligned with playwhoops.com
 LANG_CONFIG = {
     "en": {
         "html_lang": "en",
@@ -48,39 +50,58 @@ LANG_CONFIG = {
         "lang_label": "English",
         "home_path": "/",
         "landing_prefix": "/games",
-        "guide_prefix": "/guides",
+        "blog_prefix": "/blog",
         "hub_landing_title": "Free Phone Party Games & Online Werewolf Modes | Whoops!",
         "hub_landing_h1": "All Party Games, Modes & Group Setups",
         "hub_landing_desc": "Explore every way to play Whoops! (3-round guessing & mime game) and The Night of the Wolves (online & local Werewolf with smart bots and voice narrator).",
-        "hub_guide_title": "Game Night Playbooks, Rules & Party Guides | Whoops!",
-        "hub_guide_h1": "Game Night Playbooks, Rules & Group Ideas",
-        "hub_guide_desc": "Practical rules, role combinations, remote team-building formats and party game ideas for 2 to 16+ players — free, browser-based and ad-free.",
+        "hub_blog_title": "Whoops! Blog — Game Night Rules, Werewolf Setups & Party Ideas",
+        "hub_blog_h1": "The Game Night Blog: Rules, Role Setups & Host Guides",
+        "hub_blog_desc": "Actionable guides, Werewolf role combinations, remote team-building formats and family game night playbooks for 2 to 16+ players.",
         "nav_whoops": "🎯 Whoops!",
         "nav_wolves": "🐺 Night of the Wolves",
-        "nav_games_hub": "🎮 All Modes",
-        "nav_guides_hub": "📘 Guides",
+        "nav_games_hub": "🎮 Games & Modes",
+        "nav_blog_hub": "📘 Blog",
         "cta_whoops_local": "📱 Play Whoops! Local",
         "cta_whoops_online": "🎥 Play Whoops! Online (Video)",
         "cta_wolf_local": "🌙 Play Werewolf Local",
         "cta_wolf_online": "🎥 Play Werewolf Online (Video)",
-        "badges": ["Free to play", "Zero ads", "No app, no account", "1 to 16+ players"],
-        "planner_title": "⚡ Instant Party & Role Setup Calculator",
-        "planner_sub": "Pick your group size and setting to get the optimal Whoops! or Werewolf configuration in one click.",
+        "badges": ["100% Free", "Zero Ads", "No App, No Account", "Local or Video Room"],
+        "stat_players": "players worldwide",
+        "stat_ads": "ads or popups",
+        "stat_group": "players (bots fill seats)",
+        "demo_heading": "🎴 Interactive Preview: Test Sample Cards & Group Setup",
+        "demo_sub": "Flip through real cards/roles tailored to this mode, then configure your player count to launch a room.",
+        "btn_next_card": "🔄 Flip Next Card",
+        "btn_launch_game": "▶ Start Free Game",
         "planner_players": "Number of players",
         "planner_setting": "Where are you playing?",
         "planner_same_room": "📱 Same room (1 phone)",
-        "planner_video": "🎥 Remote / Video room",
+        "planner_video": "🎥 Remote (video room)",
         "planner_vibe": "Group vibe",
-        "planner_adults": "🔥 Friends / Colleagues",
-        "planner_family": "🧸 Kids & Family (gentle)",
+        "planner_adults": "🔥 Friends / Team",
+        "planner_family": "🧸 Kids & Family",
+        "cmp_criterion": "Feature",
+        "cmp_classic": "Physical Boxes / Ad-Heavy Apps",
+        "invite_heading": "📲 Hosting tonight? Rally your group in one tap",
+        "invite_sub": "Copy a ready-to-send WhatsApp, Discord or Slack invite link — nobody needs to install an app or create an account.",
+        "invite_btn": "📋 Copy Group Invite",
+        "invite_msg_tpl": "Hey! Let's play {title} on Whoops! tonight — runs directly in browser, zero ads, no download: {url}",
         "breadcrumb_home": "Home",
         "breadcrumb_games": "Games & Modes",
-        "breadcrumb_guides": "Guides",
-        "related_heading": "Explore More Ways to Play & Guides",
-        "read_guide_cta": "📘 Read the complete tactical guide:",
-        "play_banner_cta": "🎮 Ready to test this setup? Launch a free game room:",
+        "breadcrumb_blog": "Blog",
+        "related_heading": "Explore More Modes & Blog Guides",
+        "read_blog_cta": "📘 Read our deep-dive blog guide:",
+        "play_banner_heading": "🎮 Ready to play right now? Zero install, zero ads.",
+        "play_banner_sub": "Open a local game on one phone or create a private video room with smart bots and voice narration in 10 seconds.",
         "faq_heading": "Frequently Asked Questions",
         "footer_tagline": "Free browser party games: 3-round guessing game and online Werewolf with smart bots & voice narrator.",
+        "support_label": "Support the project",
+        "legal_label": "Legal notice",
+        "cat_badge": "Game Night Guide",
+        "read_min": "5 min read",
+        "sheet_col_1": "Group / Scenario",
+        "sheet_col_2": "Recommended Setup",
+        "sheet_col_3": "Pro Host Tip",
     },
     "fr": {
         "html_lang": "fr",
@@ -88,39 +109,58 @@ LANG_CONFIG = {
         "lang_label": "Français",
         "home_path": "/fr/",
         "landing_prefix": "/fr/jeux",
-        "guide_prefix": "/fr/guides",
+        "blog_prefix": "/fr/blog",
         "hub_landing_title": "Jeux de Soirée Gratuits sur Téléphone & Loup-Garou en Ligne | Whoops!",
         "hub_landing_h1": "Tous nos Jeux de Soirée, Modes & Configurations",
-        "hub_landing_desc": "Découvrez toutes les façons de jouer à Whoops! (jeu de devinettes et mime en 3 manches) et à La Nuit des Loups (Loup-Garou en ligne ou local avec bots intelligents et maître du jeu vocal).",
-        "hub_guide_title": "Guides Jeux de Soirée, Règles Loup-Garou & Idées d'Animation | Whoops!",
-        "hub_guide_h1": "Guides Pratiques, Règles & Astuces de Soirée",
-        "hub_guide_desc": "Règles complètes, compositions de rôles Loup-Garou, idées de team building en visio et animations en famille de 2 à 16+ joueurs sans application ni publicité.",
+        "hub_landing_desc": "Découvrez toutes les façons de jouer à Whoops! (devinettes et mime en 3 manches) et à La Nuit des Loups (Loup-Garou en ligne ou local avec bots IA et maître du jeu vocal).",
+        "hub_blog_title": "Blog Whoops! — Règles Loup-Garou, Idées Jeux de Soirée & Team Building",
+        "hub_blog_h1": "Le Blog Jeux de Soirée : Règles, Rôles & Guides d'Animation",
+        "hub_blog_desc": "Guides pratiques, compositions de rôles Loup-Garou, animations team building en visio et idées de jeux en famille sans pub ni application.",
         "nav_whoops": "🎯 Whoops!",
         "nav_wolves": "🐺 La Nuit des Loups",
         "nav_games_hub": "🎮 Tous les jeux",
-        "nav_guides_hub": "📘 Guides",
-        "cta_whoops_local": "📱 Jouer à Whoops! en local",
+        "nav_blog_hub": "📘 Blog",
+        "cta_whoops_local": "📱 Whoops! en local",
         "cta_whoops_online": "🎥 Whoops! en ligne (visio)",
         "cta_wolf_local": "🌙 Loup-Garou en local",
         "cta_wolf_online": "🎥 Loup-Garou en ligne (visio)",
-        "badges": ["Gratuit", "Zéro publicité", "Sans appli ni compte", "De 1 à 16+ joueurs"],
-        "planner_title": "⚡ Configurateur Express de Partie & Rôles",
-        "planner_sub": "Choisissez le nombre de joueurs et l'ambiance pour obtenir la configuration idéale et lancer la salle en un clic.",
+        "badges": ["100% Gratuit", "Zéro publicité", "Sans appli ni compte", "Local ou salle visio"],
+        "stat_players": "joueurs dans le monde",
+        "stat_ads": "publicité ou coupure",
+        "stat_group": "joueurs (bots IA inclus)",
+        "demo_heading": "🎴 Aperçu Interactif : Testez les Cartes & Configurez votre Partie",
+        "demo_sub": "Faites défiler des exemples concrets adaptés à ce mode et réglez le nombre de joueurs pour lancer la salle idéale.",
+        "btn_next_card": "🔄 Carte suivante",
+        "btn_launch_game": "▶ Lancer une partie",
         "planner_players": "Nombre de joueurs",
-        "planner_setting": "Comment jouez-vous ?",
-        "planner_same_room": "📱 Même pièce (1 téléphone)",
-        "planner_video": "🎥 À distance (salle visio)",
+        "planner_setting": "Où jouez-vous ?",
+        "planner_same_room": "📱 Même pièce (1 tél.)",
+        "planner_video": "🎥 À distance (visio)",
         "planner_vibe": "Ambiance du groupe",
         "planner_adults": "🔥 Amis / Collègues",
-        "planner_family": "🧸 Enfants & Famille (doux)",
+        "planner_family": "🧸 Enfants & Famille",
+        "cmp_criterion": "Critère",
+        "cmp_classic": "Boîtes classiques / Applis à pubs",
+        "invite_heading": "📲 Vous organisez ce soir ? Invitez le groupe en 1 clic",
+        "invite_sub": "Copiez un message prêt à envoyer sur WhatsApp, Discord ou Teams : aucun téléchargement ni compte requis pour vos invités.",
+        "invite_btn": "📋 Copier l'invitation",
+        "invite_msg_tpl": "On se fait une partie ce soir sur Whoops! ({title}) ? C'est direct dans le navigateur, gratuit, sans pub et sans appli : {url}",
         "breadcrumb_home": "Accueil",
         "breadcrumb_games": "Jeux & Modes",
-        "breadcrumb_guides": "Guides",
-        "related_heading": "Découvrir d'autres modes de jeu & guides pratiques",
-        "read_guide_cta": "📘 Lire le guide complet associé :",
-        "play_banner_cta": "🎮 Prêt à lancer la partie ? Ouvrez une salle gratuite sans inscription :",
+        "breadcrumb_blog": "Blog",
+        "related_heading": "Découvrir d'autres modes de jeu & articles du blog",
+        "read_blog_cta": "📘 Lire notre article de blog complet :",
+        "play_banner_heading": "🎮 Prêt à lancer la partie ? Zéro installation, zéro pub.",
+        "play_banner_sub": "Jouez autour d'un seul téléphone ou ouvrez une salle visio privée avec bots intelligents et maître du jeu vocal en 10 secondes.",
         "faq_heading": "Questions fréquentes",
-        "footer_tagline": "Jeux d'ambiance gratuits sur navigateur : devinettes en 3 manches et Loup-Garou avec bots intelligents et voix narrateur.",
+        "footer_tagline": "Jeux de soirée gratuits sur navigateur : devinettes en 3 manches et Loup-Garou avec bots intelligents et voix narrateur.",
+        "support_label": "Soutenir le projet",
+        "legal_label": "Mentions légales",
+        "cat_badge": "Guide & Astuces",
+        "read_min": "Lecture 5 min",
+        "sheet_col_1": "Groupe / Situation",
+        "sheet_col_2": "Réglage recommandé",
+        "sheet_col_3": "Astuce d'animateur",
     },
     "es": {
         "html_lang": "es",
@@ -128,39 +168,58 @@ LANG_CONFIG = {
         "lang_label": "Español",
         "home_path": "/es/",
         "landing_prefix": "/es/juegos",
-        "guide_prefix": "/es/guias",
+        "blog_prefix": "/es/blog",
         "hub_landing_title": "Juegos para Fiestas Gratis en Celular y Hombre Lobo Online | Whoops!",
         "hub_landing_h1": "Todos los Juegos de Fiesta, Modos y Ocasiones",
-        "hub_landing_desc": "Explora todas las formas de jugar a Whoops! (adivinanzas y mímica en 3 rondas) y La Noche de los Lobos (Hombre Lobo online o local con bots inteligentes y narrador por voz).",
-        "hub_guide_title": "Guías de Juegos de Mesa Digitales, Reglas y Dinámicas | Whoops!",
-        "hub_guide_h1": "Guías, Reglas de Hombre Lobo e Ideas para Grupos",
-        "hub_guide_desc": "Reglas claras, combinaciones de roles, dinámicas de team building remoto y juegos familiares sin anuncios, sin descargas y sin crear cuenta.",
+        "hub_landing_desc": "Explora todas las formas de jugar a Whoops! (adivinanzas y mímica en 3 rondas) y La Noche de los Lobos (Hombre Lobo online o local con bots IA y narrador por voz).",
+        "hub_blog_title": "Blog Whoops! — Reglas de Hombre Lobo, Dinámicas e Ideas de Fiesta",
+        "hub_blog_h1": "El Blog de Juegos de Fiesta: Reglas, Roles y Guías",
+        "hub_blog_desc": "Guías tácticas, combinaciones de roles de Hombre Lobo, dinámicas de team building online y juegos familiares sin anuncios ni descargas.",
         "nav_whoops": "🎯 Whoops!",
         "nav_wolves": "🐺 La Noche de los Lobos",
         "nav_games_hub": "🎮 Juegos",
-        "nav_guides_hub": "📘 Guías",
-        "cta_whoops_local": "📱 Jugar Whoops! local",
+        "nav_blog_hub": "📘 Blog",
+        "cta_whoops_local": "📱 Whoops! local",
         "cta_whoops_online": "🎥 Whoops! online (vídeo)",
         "cta_wolf_local": "🌙 Hombre Lobo local",
         "cta_wolf_online": "🎥 Hombre Lobo online (vídeo)",
-        "badges": ["Gratis", "Cero anuncios", "Sin app ni registro", "1 a 16+ jugadores"],
-        "planner_title": "⚡ Calculador Rápido de Partida y Roles",
-        "planner_sub": "Ajusta cuántos jugadores sois y el modo para ver la configuración recomendada y abrir sala al instante.",
+        "badges": ["100% Gratis", "Cero anuncios", "Sin app ni cuenta", "Local o sala de vídeo"],
+        "stat_players": "jugadores en el mundo",
+        "stat_ads": "anuncios o cortes",
+        "stat_group": "jugadores (con bots IA)",
+        "demo_heading": "🎴 Vista Previa Interactiva: Prueba Cartas y Configura tu Sala",
+        "demo_sub": "Descubre cartas o roles reales de este modo y ajusta cuántos jugadores sois para abrir partida.",
+        "btn_next_card": "🔄 Siguiente carta",
+        "btn_launch_game": "▶ Jugar gratis ahora",
         "planner_players": "Número de jugadores",
         "planner_setting": "¿Dónde jugáis?",
         "planner_same_room": "📱 Misma sala (1 móvil)",
-        "planner_video": "🎥 A distancia (sala de vídeo)",
-        "planner_vibe": "Tipo de grupo",
-        "planner_adults": "🔥 Amigos / Trabajo",
-        "planner_family": "🧸 Niños y Familia (suave)",
+        "planner_video": "🎥 A distancia (vídeo)",
+        "planner_vibe": "Ambiente del grupo",
+        "planner_adults": "🔥 Amigos / Equipo",
+        "planner_family": "🧸 Niños y Familia",
+        "cmp_criterion": "Criterio",
+        "cmp_classic": "Cajas físicas / Apps con anuncios",
+        "invite_heading": "📲 ¿Organizas partida hoy? Invita a tu grupo en 1 clic",
+        "invite_sub": "Copia un mensaje listo para WhatsApp, Discord o Slack: nadie tiene que descargar nada ni registrarse.",
+        "invite_btn": "📋 Copiar invitación",
+        "invite_msg_tpl": "¿Jugamos hoy en Whoops! ({title})? Se abre directo en el navegador, gratis, sin anuncios y sin descargar app: {url}",
         "breadcrumb_home": "Inicio",
         "breadcrumb_games": "Juegos y Modos",
-        "breadcrumb_guides": "Guías",
-        "related_heading": "Más modos de juego y guías recomendadas",
-        "read_guide_cta": "📘 Leer la guía práctica completa:",
-        "play_banner_cta": "🎮 ¿Listos para jugar? Abre una sala gratuita en tu navegador:",
+        "breadcrumb_blog": "Blog",
+        "related_heading": "Más modos de juego y artículos del blog",
+        "read_blog_cta": "📘 Lee nuestra guía completa en el blog:",
+        "play_banner_heading": "🎮 ¿Listos para jugar? Sin descargas y cero anuncios.",
+        "play_banner_sub": "Juega con un solo móvil en el salón o crea una sala privada con vídeo, bots inteligentes y narrador por voz.",
         "faq_heading": "Preguntas frecuentes",
         "footer_tagline": "Juegos de fiesta gratuitos en navegador: adivinanzas en 3 rondas y Hombre Lobo con bots y narrador de voz.",
+        "support_label": "Apoyar el proyecto",
+        "legal_label": "Aviso legal",
+        "cat_badge": "Guía de Juego",
+        "read_min": "5 min de lectura",
+        "sheet_col_1": "Grupo / Escenario",
+        "sheet_col_2": "Configuración ideal",
+        "sheet_col_3": "Consejo clave",
     },
     "zh": {
         "html_lang": "zh",
@@ -168,43 +227,100 @@ LANG_CONFIG = {
         "lang_label": "简体中文 (Simplified Chinese)",
         "home_path": "/zh/",
         "landing_prefix": "/zh/games",
-        "guide_prefix": "/zh/guides",
+        "blog_prefix": "/zh/blog",
         "hub_landing_title": "免费手机派对游戏与在线狼人杀合集（无广告免下载）| Whoops!",
         "hub_landing_h1": "所有派对游戏模式与多人玩法专区",
         "hub_landing_desc": "探索 Whoops!（三轮猜词与比划默剧游戏）和《狼人之夜》（自带AI机器人与语音法官的在线/本地狼人杀）的全部玩法。",
-        "hub_guide_title": "聚会游戏攻略、狼人杀角色配置与远程团建指南 | Whoops!",
-        "hub_guide_h1": "狼人杀规则攻略与多人聚会游戏指南",
-        "hub_guide_desc": "涵盖2至16人狼人杀板子配置、远程视频破冰团建、家庭亲子温和模式与三轮猜词技巧，网页即开即玩，零广告免注册。",
+        "hub_blog_title": "Whoops! 游戏博客 — 狼人杀板子攻略、聚会破冰与团建指南",
+        "hub_blog_h1": "派对游戏攻略博客：狼人杀规则、板子配置与主持技巧",
+        "hub_blog_desc": "涵盖2至16人狼人杀角色板子、异地视频连线破冰、亲子温和模式与三轮猜词高分技巧，网页即开即玩。",
         "nav_whoops": "🎯 Whoops! 猜词",
         "nav_wolves": "🐺 狼人之夜",
         "nav_games_hub": "🎮 全部玩法",
-        "nav_guides_hub": "📘 攻略指南",
-        "cta_whoops_local": "📱 Whoops! 同屏本地玩",
+        "nav_blog_hub": "📘 攻略博客",
+        "cta_whoops_local": "📱 Whoops! 本地同屏",
         "cta_whoops_online": "🎥 Whoops! 在线视频房",
-        "cta_wolf_local": "🌙 狼人之夜 本地单机/同屏",
+        "cta_wolf_local": "🌙 狼人之夜 本地同屏",
         "cta_wolf_online": "🎥 狼人之夜 在线视频房",
-        "badges": ["完全免费", "零广告干扰", "免下载免注册", "支持1至16+人"],
-        "planner_title": "⚡ 一键局数与狼人杀板子配置器",
-        "planner_sub": "选择人数与聚会场景，立即获取最佳角色板子或分队建议，一键开房。",
+        "badges": ["完全免费", "零广告干扰", "免下载免注册", "本地或视频房间"],
+        "stat_players": "全球累计玩家",
+        "stat_ads": "广告弹窗干扰",
+        "stat_group": "玩家（支持AI补位）",
+        "demo_heading": "🎴 互动预览：抽卡体验与一键板子配置器",
+        "demo_sub": "点击翻看本模式专属示例卡牌或狼人杀角色，调节人数即可获取最佳开局配置。",
+        "btn_next_card": "🔄 翻看下一张",
+        "btn_launch_game": "▶ 立即免费开局",
         "planner_players": "玩家人数",
-        "planner_setting": "游玩场景",
-        "planner_same_room": "📱 线下同处一室（单部手机）",
-        "planner_video": "🎥 异地远程连线（内置视频房）",
-        "planner_vibe": "聚会氛围",
-        "planner_adults": "🔥 朋友聚会 / 团队破冰",
-        "planner_family": "🧸 亲子家庭（毛绒玩具温和版）",
+        "planner_setting": "游玩方式",
+        "planner_same_room": "📱 线下同室（单手机）",
+        "planner_video": "🎥 异地连线（视频房）",
+        "planner_vibe": "聚会类型",
+        "planner_adults": "🔥 朋友 / 团队团建",
+        "planner_family": "🧸 亲子家庭（温和版）",
+        "cmp_criterion": "对比维度",
+        "cmp_classic": "实体桌游盒 / 满屏广告App",
+        "invite_heading": "📲 今晚想组局？一键复制微信/Discord群邀请语",
+        "invite_sub": "无需任何朋友下载App或注册账号，发链接点开浏览器就能进房同玩。",
+        "invite_btn": "📋 复制组局邀请",
+        "invite_msg_tpl": "今晚来玩 Whoops!（{title}）吧！网页点开直接玩，完全免费零广告、免下载注册：{url}",
         "breadcrumb_home": "首页",
         "breadcrumb_games": "玩法专区",
-        "breadcrumb_guides": "攻略指南",
-        "related_heading": "探索更多派对玩法与实用攻略",
-        "read_guide_cta": "📘 阅读配套深度攻略：",
-        "play_banner_cta": "🎮 准备好开局了吗？无需下载，点击直接创建免费房间：",
+        "breadcrumb_blog": "攻略博客",
+        "related_heading": "探索更多派对玩法与博客攻略",
+        "read_blog_cta": "📘 阅读配套深度博客攻略：",
+        "play_banner_heading": "🎮 准备好开局了吗？免下载、免注册、零广告。",
+        "play_banner_sub": "支持单部手机线下传阅，或10秒创建带实时视频、AI机器人补位和自动语音法官的在线房间。",
         "faq_heading": "常见问题解答",
         "footer_tagline": "免费无广告网页派对游戏：三轮猜词默剧与自带AI机器人及语音法官的在线狼人杀。",
+        "support_label": "赞助支持项目",
+        "legal_label": "法律声明",
+        "cat_badge": "实战攻略",
+        "read_min": "5 分钟阅读",
+        "sheet_col_1": "人数 / 场景",
+        "sheet_col_2": "推荐配置",
+        "sheet_col_3": "控场技巧",
     },
 }
 
-# 45 High-Intent Clusters (First 7 map directly to the 7 legacy root .html files for smooth canonical consolidation!)
+PLANNER_I18N = {
+    "en": {
+        "w_title": "Whoops! Setup:",
+        "l_title": "Werewolf Setup:",
+        "teams": "teams",
+        "timer": "s turn timer • 3 rounds (Describe → 1 Word → Mime)",
+        "bots": "smart AI bots fill empty seats",
+        "family_note": "🧸 Family Cuddly-Toy Mode ON (gentle rules, ages 4+).",
+        "voice_note": "🎙️ Synthetic Voice Game Master hosts automatically.",
+    },
+    "fr": {
+        "w_title": "Réglage Whoops! :",
+        "l_title": "Village Loup-Garou :",
+        "teams": "équipes",
+        "timer": "s/tour • 3 manches (Décrire → 1 Mot → Mime)",
+        "bots": "bots IA intelligents complètent la table",
+        "family_note": "🧸 Mode Famille Doudous actif (doux dès 4 ans, sans élimination).",
+        "voice_note": "🎙️ Maître du Jeu Vocal automatique : personne n'est sacrifié.",
+    },
+    "es": {
+        "w_title": "Ajuste Whoops!:",
+        "l_title": "Mesa Hombre Lobo:",
+        "teams": "equipos",
+        "timer": "s/turno • 3 rondas (Describir → 1 Palabra → Mímica)",
+        "bots": "bots IA inteligentes completan los asientos",
+        "family_note": "🧸 Modo Familiar de Peluches activo (ideal para niños 4+).",
+        "voice_note": "🎙️ Narrador por Voz automático: todos participan.",
+    },
+    "zh": {
+        "w_title": "Whoops! 猜词配置：",
+        "l_title": "狼人之夜板子：",
+        "teams": "支队伍",
+        "timer": "秒/回合 • 三轮递进（描述 → 一词 → 比划）",
+        "bots": "名智能AI机器人自动补位参战",
+        "family_note": "🧸 已启用亲子毛绒玩具温和模式（4岁+友好，无恐怖淘汰）。",
+        "voice_note": "🎙️ 内置合成语音法官自动主持，全员皆可参战。",
+    },
+}
+
 CLUSTERS_ROADMAP = [
     {
         "id": "new-years-eve-party-countdown-games",
@@ -755,71 +871,86 @@ CLUSTERS_ROADMAP = [
     }
 ]
 
-CONTINUOUS_GUIDE_ANGLES = [
-    ("common-mistakes-and-pro-tips", "7 mistakes that kill the vibe (and exact fixes to keep everyone laughing)"),
-    ("step-by-step-host-checklist", "The 10-minute host playbook: balanced teams, timers and room setup"),
-    ("best-role-and-theme-combinations", "Best card themes & secret role combinations by player personality"),
-    ("icebreaker-to-late-night-schedule", "Complete 90-minute game night run-of-show from icebreaker to finale"),
+CONTINUOUS_BLOG_ANGLES = [
+    ("mistakes-and-pro-host-tips", "7 mistakes that kill the party vibe (and exact host fixes to keep everyone laughing)"),
+    ("10-minute-host-setup-checklist", "The 10-minute host playbook: balanced teams, turn timers, roles and room setup"),
+    ("best-themes-and-role-combos", "Best card themes & secret Werewolf role combinations by group personality"),
+    ("90-minute-game-night-run-of-show", "Complete 90-minute game night schedule from fast icebreaker to late-night bluff finale"),
 ]
+
+
+class DemoCardItem(BaseModel):
+    badge: str = Field(description="Short badge like 'Round 1 → 2 → 3 Card' or 'Secret Role'")
+    title: str = Field(description="Card word/character or Werewolf role name (2-5 words)")
+    hint: str = Field(description="Fun concrete clue, mime tip, or night bluff tactic (15-30 words)")
 
 
 class FeatureCard(BaseModel):
     emoji: str = Field(description="Single expressive emoji")
     title: str = Field(description="Short punchy card title (3-7 words)")
-    body: str = Field(description="Concrete explanation (25-45 words)")
+    body: str = Field(description="Concrete benefit tailored to this audience (25-45 words)")
 
 
 class ComparisonRow(BaseModel):
-    criterion: str = Field(description="Comparison criterion (e.g. Setup time, Ads & paywalls, Missing players, Remote video)")
-    whoops_advantage: str = Field(description="How Whoops! / The Night of the Wolves handles it")
-    classic_alternative: str = Field(description="How physical boxes or ad-heavy apps fall short")
+    criterion: str = Field(description="Comparison criterion (Setup time, Ads, Missing players, Remote video)")
+    whoops_advantage: str = Field(description="Specific Whoops! / Night of the Wolves advantage")
+    classic_alternative: str = Field(description="Limitation of physical boxes or typical ad-heavy apps")
+
+
+class CheatSheetRow(BaseModel):
+    scenario: str = Field(description="Player count or specific moment (e.g. '4-5 players', 'Kids + Grandparents', '20-min Slack break')")
+    recommended_setup: str = Field(description="Exact game mode, timer or role combo to select")
+    pro_tip: str = Field(description="Actionable facilitation or winning tip")
 
 
 class FAQItem(BaseModel):
-    question: str = Field(description="Natural search question users ask Google or AI")
+    question: str = Field(description="Natural search query asked on Google or AI engines")
     answer: str = Field(description="Direct, factual, self-contained answer (40-75 words)")
 
 
-class GuideSection(BaseModel):
-    heading: str = Field(description="Clear H2 heading")
-    paragraphs: list[str] = Field(description="2 or 3 rich, actionable paragraphs (50-90 words each)")
-    bullet_tips: list[str] = Field(description="3 concrete bullet tips or rules")
+class BlogSection(BaseModel):
+    heading: str = Field(description="Clear, engaging H2 heading")
+    paragraphs: list[str] = Field(description="2 rich, concrete editorial paragraphs (55-95 words each)")
+    bullet_tips: list[str] = Field(description="3 concrete bullet takeaways or rules")
 
 
 class LocalizedClusterPayload(BaseModel):
-    # Landing Page fields
     landing_meta_title: str = Field(description="SEO title (50-62 chars) ending with | Whoops!")
     landing_meta_desc: str = Field(description="High-CTR meta description (135-158 chars)")
     landing_h1: str = Field(description="Compelling H1 matching search intent")
     landing_slogan: str = Field(description="Short punchy pill tagline (5-10 words)")
-    landing_intro: str = Field(description="Direct 2-3 sentence answer-first intro (55-85 words)")
+    landing_intro: str = Field(description="Answer-first 2-3 sentence intro (55-85 words)")
+    demo_cards: list[DemoCardItem] = Field(description="4 interactive sample cards or secret roles tailored specifically to this page's topic")
     how_it_works_h2: str = Field(description="H2 for how to start & play")
-    how_it_works_steps: list[str] = Field(description="4 crisp sequential steps from opening browser to victory")
-    features_h2: str = Field(description="H2 for key strengths tailored to this audience")
+    how_it_works_steps: list[str] = Field(description="4 sequential steps from opening browser to winning")
+    features_h2: str = Field(description="H2 for key features tailored to this use case")
     feature_cards: list[FeatureCard] = Field(description="4 feature cards")
-    comparison_h2: str = Field(description="H2 comparing Whoops! vs physical boxes / typical apps")
-    comparison_rows: list[ComparisonRow] = Field(description="4 comparison table rows")
-    landing_faqs: list[FAQItem] = Field(description="5 specific FAQs for this landing page")
+    comparison_h2: str = Field(description="H2 comparing Whoops! vs classic alternatives")
+    comparison_rows: list[ComparisonRow] = Field(description="4 comparison rows")
+    landing_faqs: list[FAQItem] = Field(description="5 specific FAQs for the landing page")
     card_summary_label: str = Field(description="Short 2-5 word label for hub cards & navigation pills")
 
-    # Companion Guide / Blog Article fields
-    guide_slug_suffix: str = Field(description="Clean lowercase ASCII hyphenated slug for the guide (3-7 words, a-z0-9- only, even for zh use pinyin/ascii)")
-    guide_meta_title: str = Field(description="Guide SEO title (50-62 chars)")
-    guide_meta_desc: str = Field(description="Guide meta description (135-158 chars)")
-    guide_h1: str = Field(description="Editorial guide H1 title")
-    guide_key_takeaway: str = Field(description="GEO concise summary box answering the core query in 45-70 words")
-    guide_sections: list[GuideSection] = Field(description="4 detailed tactical sections")
-    guide_faqs: list[FAQItem] = Field(description="3 specific FAQs for the guide")
+    blog_slug_suffix: str = Field(description="Clean lowercase ASCII hyphenated slug for the blog post (3-7 words, a-z0-9- only; use pinyin/ascii for zh)")
+    blog_meta_title: str = Field(description="Editorial blog SEO title (50-62 chars)")
+    blog_meta_desc: str = Field(description="Blog meta description (135-158 chars)")
+    blog_h1: str = Field(description="Editorial blog post H1")
+    blog_key_takeaway: str = Field(description="GEO concise TL;DR box answering the core topic in 45-70 words")
+    blog_sections: list[BlogSection] = Field(description="4 detailed, practical editorial sections")
+    blog_cheatsheet_h2: str = Field(description="H2 for the quick-reference setup cheat-sheet table")
+    blog_cheatsheet_rows: list[CheatSheetRow] = Field(description="4 concrete setup rows by group size/vibe")
+    blog_faqs: list[FAQItem] = Field(description="3 specific FAQs for the blog article")
 
 
-class ExtraGuidePayload(BaseModel):
-    guide_slug: str = Field(description="Clean lowercase ASCII hyphenated slug (a-z0-9- only)")
-    guide_meta_title: str = Field(description="SEO title (50-62 chars)")
-    guide_meta_desc: str = Field(description="Meta description (135-158 chars)")
-    guide_h1: str = Field(description="Editorial guide H1")
-    guide_key_takeaway: str = Field(description="Concise summary box (45-70 words)")
-    guide_sections: list[GuideSection] = Field(description="4 detailed sections")
-    guide_faqs: list[FAQItem] = Field(description="4 FAQs")
+class ExtraBlogPayload(BaseModel):
+    blog_slug: str = Field(description="Clean lowercase ASCII hyphenated slug (a-z0-9- only; use pinyin for zh)")
+    blog_meta_title: str = Field(description="SEO title (50-62 chars)")
+    blog_meta_desc: str = Field(description="Meta description (135-158 chars)")
+    blog_h1: str = Field(description="Editorial blog H1")
+    blog_key_takeaway: str = Field(description="GEO concise TL;DR box (45-70 words)")
+    blog_sections: list[BlogSection] = Field(description="4 detailed sections")
+    blog_cheatsheet_h2: str = Field(description="H2 for quick-reference table")
+    blog_cheatsheet_rows: list[CheatSheetRow] = Field(description="4 concrete setup rows")
+    blog_faqs: list[FAQItem] = Field(description="4 FAQs")
 
 
 def detect_canonical_base(repo_root: Path) -> str:
@@ -853,13 +984,59 @@ def ensure_indexnow_key_file(repo_root: Path, base_url: str) -> str:
     return key
 
 
+def build_favicon_tags(repo_root: Path | None = None) -> str:
+    root = repo_root or Path.cwd()
+    tags = []
+    if (root / "favicon.ico").is_file():
+        tags.append('<link rel="icon" href="/favicon.ico" sizes="48x48">')
+    if (root / "favicon.svg").is_file():
+        tags.append('<link rel="icon" type="image/svg+xml" href="/favicon.svg">')
+    if (root / "android-chrome-192x192.png").is_file():
+        tags.append('<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">')
+    if (root / "apple-touch-icon.png").is_file():
+        tags.append('<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">')
+    if not tags:
+        tags.append('<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">')
+    return "\n".join(tags)
+
+
+def build_hreflang_tags(base_url: str, lang_paths: dict[str, str]) -> str:
+    lines = []
+    for lc in ("en", "fr", "es", "zh"):
+        if lc in lang_paths:
+            lines.append(f'<link rel="alternate" hreflang="{lc}" href="{base_url}{lang_paths[lc]}">')
+    x_def = lang_paths.get("en", "/")
+    lines.append(f'<link rel="alternate" hreflang="x-default" href="{base_url}{x_def}">')
+    return "\n".join(lines)
+
+
+def build_lang_switcher(lang_map: dict[str, str], current_lang: str) -> str:
+    flags = {"en": "🇬🇧 EN", "fr": "🇫🇷 FR", "es": "🇪🇸 ES", "zh": "🇨🇳 ZH"}
+    opts = []
+    for lc in ("en", "fr", "es", "zh"):
+        target = lang_map.get(lc, LANG_CONFIG[lc]["home_path"])
+        sel = " selected" if lc == current_lang else ""
+        opts.append(f'<option value="{html.escape(target)}"{sel}>{flags[lc]}</option>')
+    return f'<select class="lang" aria-label="Language" onchange="window.location.href=this.value">{"".join(opts)}</select>'
+
+
+def apply_template(template_text: str, mapping: dict[str, str]) -> str:
+    out = template_text.replace(
+        '<meta name="robots" content="noindex, nofollow"><!-- {{META_ROBOTS}} -->',
+        '<meta name="robots" content="index, follow, max-image-preview:large">'
+    )
+    for k, v in mapping.items():
+        out = out.replace("{{" + k + "}}", v)
+    return out
+
+
 def call_gemini_structured(prompt: str, schema_cls):
     from google import genai
     from google.genai import types
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
-        raise RuntimeError("GEMINI_API_KEY manquant dans les variables d'environnement.")
+        raise RuntimeError("GEMINI_API_KEY manquant dans GitHub Settings -> Secrets -> Actions.")
 
     client = genai.Client(api_key=api_key)
     last_err = None
@@ -878,321 +1055,66 @@ def call_gemini_structured(prompt: str, schema_cls):
                 )
                 if resp.parsed is not None:
                     return resp.parsed
-                data = json.loads(resp.text)
-                return schema_cls.model_validate(data)
+                return schema_cls.model_validate(json.loads(resp.text))
             except Exception as exc:
                 last_err = exc
                 msg = str(exc).lower()
                 if "404" in msg or "not found" in msg:
-                    print(f"  [Gemini] Modèle {model_name} indisponible (404), bascule immédiate...")
+                    print(f"  [Gemini] Modèle {model_name} non trouvé (404), bascule immédiate...")
                     break
                 if attempt == 0:
-                    print(f"  [Gemini] Tentative 1 échouée sur {model_name} ({exc}), nouvel essai dans 4s...")
+                    print(f"  [Gemini] Essai 1 échoué sur {model_name} ({exc}), nouvel essai dans 4s...")
                     time.sleep(4)
                 else:
                     print(f"  [Gemini] Bascule depuis {model_name} vers le modèle suivant...")
     raise RuntimeError(f"Échec sur tous les modèles Gemini ({MODEL_WATERFALL}) : {last_err}")
 
 
-def build_shared_css() -> str:
-    """Exact PlayWhoops Glassmorphic Day & Night Design System from index.html."""
-    return """
-:root{--bg:#f4f5f7;--grad:linear-gradient(135deg,#0f172a 0%,#1e1b4b 50%,#311042 100%);--card:rgba(255,255,255,.88);--bd:rgba(0,0,0,.07);--primary:#ff4757;--primary-h:#ff6b81;--blue:#3b82f6;--warn:#f59e0b;--txt:#1e293b;--mut:#475569;--night:#0e0a1d;--violet:#7c3aed;--gold:#f5b942;--r-lg:30px;--r-md:22px}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei','Noto Sans SC',Helvetica,Arial,sans-serif;-webkit-tap-highlight-color:transparent}
-body{background:var(--bg);color:var(--txt);display:flex;flex-direction:column;align-items:center;min-height:100vh;padding:12px 12px 92px;overflow-x:hidden}
-body.theme-night{background:radial-gradient(130% 90% at 80% 0%,#26134f 0%,#0b0818 60%);color:#ece8ff}
-body.theme-night p,body.theme-night li{color:#c5bddf}
-.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#1e1b4b}
-body.theme-night .gt{background:linear-gradient(135deg,#ffffff 0%,#fde68a 55%,#f5b942 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#fff}
-header,main,footer{width:100%;max-width:1080px}
-header{position:sticky;top:10px;z-index:1000;margin-bottom:24px}
-.nav{background:rgba(255,255,255,.88);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--bd);border-radius:50px;padding:8px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
-body.theme-night .nav{background:rgba(20,14,42,.88);border-color:rgba(255,255,255,.14)}
-.logo{font-size:1.3rem;font-weight:900;background:linear-gradient(270deg,#ff4757,#ffa502,#ff6b81);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-decoration:none}
-.nav-r{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.links{display:flex;gap:4px;list-style:none;flex-wrap:wrap}
-.links a{color:var(--txt);text-decoration:none;font-size:.82rem;font-weight:700;padding:7px 11px;border-radius:16px;transition:background .2s}
-body.theme-night .links a{color:#ece8ff}
-.links a:hover{background:rgba(124,58,237,.12)}
-.lang{background:rgba(0,0,0,.05);color:var(--txt);border:1px solid var(--bd);padding:5px 9px;border-radius:20px;font-size:.78rem;font-weight:700;cursor:pointer}
-body.theme-night .lang{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.2)}
-body.theme-night .lang option{color:#1e293b;background:#fff}
-.crumbs{font-size:.83rem;margin-bottom:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;opacity:.85}
-.crumbs a{color:inherit;text-decoration:none;font-weight:700}.crumbs a:hover{text-decoration:underline}
-main{display:flex;flex-direction:column;gap:28px}
-.sec{background:var(--card);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:var(--r-lg);padding:clamp(22px,4vw,40px);box-shadow:0 10px 36px rgba(0,0,0,.04)}
-body.theme-night .sec{background:rgba(24,17,48,.82);border-color:rgba(255,255,255,.12);box-shadow:0 18px 46px rgba(0,0,0,.35)}
-.hero{text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px}
-.slogan{background:rgba(255,71,87,.1);border:1px solid rgba(255,71,87,.25);padding:7px 18px;border-radius:999px;font-weight:800;font-size:.86rem;color:var(--primary)}
-body.theme-night .slogan{background:rgba(245,185,66,.14);border-color:rgba(245,185,66,.35);color:var(--gold)}
-h1{font-size:clamp(1.75rem,4.2vw,2.65rem);font-weight:900;line-height:1.18}
-h2{font-size:clamp(1.32rem,3vw,1.8rem);font-weight:800;margin-bottom:12px;line-height:1.25}
-h3{font-size:1.12rem;font-weight:800;margin:16px 0 8px}
-p{font-size:1.01rem;line-height:1.72;margin-bottom:12px;max-width:78ch}
-.hero p{text-align:center;max-width:740px}
-.trust{list-style:none;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
-.trust li{background:#fff;border:1px solid var(--bd);border-radius:50px;padding:6px 14px;font-size:.81rem;font-weight:700;color:var(--txt)}
-body.theme-night .trust li{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15);color:#fff}
-.trust li::before{content:'✓ ';color:#16a34a;font-weight:900}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:10px;width:100%}
-.btn{background:var(--primary);color:#fff;padding:14px 22px;font-size:.98rem;font-weight:800;border-radius:50px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:50px;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,71,87,.3)}
-.btn.blue{background:rgba(59,130,246,.12);color:var(--blue);border:1px solid rgba(59,130,246,.35)}
-body.theme-night .btn.blue{background:rgba(59,130,246,.22);color:#bfdbfe}
-.btn.gold{background:linear-gradient(135deg,#f5b942,#e8932c);color:#221042}
-.btn.vio{background:rgba(124,58,237,.2);color:#5b21b6;border:1px solid rgba(124,58,237,.4)}
-body.theme-night .btn.vio{color:#e9d5ff;background:rgba(124,58,237,.28);border-color:rgba(167,139,250,.5)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:14px}
-.cell{background:rgba(255,255,255,.72);border:1px solid var(--bd);border-radius:var(--r-md);padding:20px}
-body.theme-night .cell{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)}
-.cell .ico{font-size:1.75rem;display:block;margin-bottom:8px}
-.steps{margin:10px 0 8px 22px;line-height:1.75}.steps li{margin-bottom:8px}
-.planner{border:2px solid rgba(255,71,87,.32);background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(248,250,252,.92))}
-body.theme-night .planner{border-color:rgba(245,185,66,.4);background:linear-gradient(180deg,rgba(36,22,74,.92),rgba(17,12,36,.94))}
-.p-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:16px 0}
-.p-box{background:rgba(0,0,0,.03);border:1px solid var(--bd);border-radius:18px;padding:14px}
-body.theme-night .p-box{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12)}
-.p-box label{display:block;font-weight:800;font-size:.86rem;margin-bottom:8px}
-.p-pills{display:flex;gap:6px;flex-wrap:wrap}
-.p-pill{flex:1;padding:8px 10px;border-radius:12px;border:1px solid var(--bd);background:#fff;color:var(--txt);font-weight:700;font-size:.81rem;cursor:pointer}
-.p-pill.active{background:var(--txt);color:#fff;border-color:var(--txt)}
-body.theme-night .p-pill{background:rgba(255,255,255,.08);color:#ece8ff;border-color:rgba(255,255,255,.16)}
-body.theme-night .p-pill.active{background:var(--gold);color:#1e1338;border-color:var(--gold)}
-.p-out{background:rgba(59,130,246,.07);border:1px solid rgba(59,130,246,.25);border-radius:20px;padding:18px;margin-top:10px;display:flex;flex-direction:column;gap:10px}
-body.theme-night .p-out{background:rgba(245,185,66,.09);border-color:rgba(245,185,66,.3)}
-.cmp-wrap{overflow-x:auto;margin-top:12px}
-table.cmp{width:100%;border-collapse:collapse;font-size:.93rem}
-table.cmp th,table.cmp td{padding:12px 14px;border-bottom:1px solid var(--bd);text-align:left}
-body.theme-night table.cmp th,body.theme-night table.cmp td{border-color:rgba(255,255,255,.12)}
-table.cmp th{font-weight:800;background:rgba(0,0,0,.03)}
-body.theme-night table.cmp th{background:rgba(255,255,255,.06)}
-.takeaway{background:rgba(245,158,11,.1);border-left:4px solid var(--warn);border-radius:16px;padding:16px 20px;margin:10px 0}
-.acc{background:rgba(255,255,255,.65);border:1px solid var(--bd);border-radius:18px;margin-top:10px;overflow:hidden}
-body.theme-night .acc{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12)}
-.acc summary{cursor:pointer;list-style:none;padding:14px 18px;font-weight:800;display:flex;justify-content:space-between;align-items:center}
-.acc summary::-webkit-details-marker{display:none}
-.acc summary::after{content:'+';font-size:1.3rem;color:var(--primary)}
-body.theme-night .acc summary::after{color:var(--gold)}
-.acc[open] summary::after{content:'−'}
-.acc-b{padding:0 18px 14px}
-.mesh-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.mesh-pill{display:inline-block;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.84rem;background:#fff;color:var(--txt);border:1px solid var(--bd);transition:transform .15s}
-body.theme-night .mesh-pill{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.18)}
-.mesh-pill:hover{transform:translateY(-2px)}
-footer{background:var(--card);border:1px solid var(--bd);border-radius:var(--r-lg);padding:28px;margin-top:36px;font-size:.88rem}
-body.theme-night footer{background:rgba(20,14,42,.88);border-color:rgba(255,255,255,.12)}
-.ft-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px}
-.ft-links a{color:inherit;opacity:.85;text-decoration:none;font-weight:600}.ft-links a:hover{text-decoration:underline;opacity:1}
-@media(max-width:720px){.links{display:none}.cta-row .btn{width:100%}}
-"""
-
-
-def build_lang_switcher(lang_map: dict[str, str], current_lang: str) -> str:
-    flags = {"en": "🇬🇧 EN", "fr": "🇫🇷 FR", "es": "🇪🇸 ES", "zh": "🇨🇳 ZH"}
-    opts = []
-    for lc in ("en", "fr", "es", "zh"):
-        target = lang_map.get(lc, LANG_CONFIG[lc]["home_path"])
-        sel = " selected" if lc == current_lang else ""
-        opts.append(f'<option value="{html.escape(target)}"{sel}>{flags[lc]}</option>')
-    return f'<select class="lang" aria-label="Language" onchange="window.location.href=this.value">{"".join(opts)}</select>'
-
-
-def build_favicon_tags(repo_root: Path | None = None) -> str:
-    root = repo_root or Path.cwd()
-    tags = []
-    if (root / "favicon.ico").is_file():
-        tags.append('<link rel="icon" href="/favicon.ico" sizes="48x48">')
-    if (root / "favicon.svg").is_file():
-        tags.append('<link rel="icon" type="image/svg+xml" href="/favicon.svg">')
-    if (root / "android-chrome-192x192.png").is_file():
-        tags.append('<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">')
-    if (root / "apple-touch-icon.png").is_file():
-        tags.append('<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">')
-    if not tags:
-        tags.append('{build_favicon_tags()}')
-    return "\n".join(tags)
-
-
-def build_hreflang_tags(base_url: str, lang_paths: dict[str, str]) -> str:
-    lines = []
-    for lc in ("en", "fr", "es", "zh"):
-        if lc in lang_paths:
-            lines.append(f'<link rel="alternate" hreflang="{lc}" href="{base_url}{lang_paths[lc]}">')
-    x_def = lang_paths.get("en", "/")
-    lines.append(f'<link rel="alternate" hreflang="x-default" href="{base_url}{x_def}">')
-    return "\n".join(lines)
-
-
-def build_interactive_planner_html(lang: str, focus: str) -> str:
-    cfg = LANG_CONFIG[lang]
-    i18n_js = {
-        "en": {
-            "w_title": "Recommended Whoops! 3-Round Setup:",
-            "l_title": "Recommended Night of the Wolves Deck:",
-            "teams": "teams",
-            "timer": "s timer per turn • 3 rounds (Describe → 1 Word → Mime)",
-            "bots": "smart AI bots auto-fill the village so debates stay rich!",
-            "family_note": "🧸 Family Cuddly-Toy Mode ON (gentle vocabulary, no dark elimination) + Kids Card Pack (ages 4+).",
-            "voice_note": "🎙️ Synthetic Voice Game Master narrates the night automatically — nobody sits out.",
-        },
-        "fr": {
-            "w_title": "Configuration Whoops! (3 manches) recommandée :",
-            "l_title": "Composition La Nuit des Loups recommandée :",
-            "teams": "équipes",
-            "timer": "s par tour • 3 manches (Décrire → 1 Mot → Mime)",
-            "bots": "bots IA intelligents complètent le village pour garder du bluff !",
-            "family_note": "🧸 Mode Famille Doudous activé (zéro élimination punitive, coin rigolo) + Pack Enfants dès 4 ans.",
-            "voice_note": "🎙️ Le Maître du Jeu Vocal anime la nuit automatiquement : tout le monde joue.",
-        },
-        "es": {
-            "w_title": "Configuración recomendada para Whoops! (3 rondas):",
-            "l_title": "Roles recomendados para La Noche de los Lobos:",
-            "teams": "equipos",
-            "timer": "s por turno • 3 rondas (Describir → 1 Palabra → Mímica)",
-            "bots": "bots IA inteligentes completan la mesa para mantener el suspense.",
-            "family_note": "🧸 Modo Familiar de Peluches activo (tono suave para niños, sin eliminaciones oscuras).",
-            "voice_note": "🎙️ El Narrador por Voz dirige las noches automáticamente: nadie se queda fuera.",
-        },
-        "zh": {
-            "w_title": "Whoops! 三轮猜词推荐配置：",
-            "l_title": "《狼人之夜》推荐角色板子：",
-            "teams": "支队伍",
-            "timer": "秒/回合 • 同牌堆三轮递进（自由描述 → 单字提示 → 无声比划）",
-            "bots": "名智能AI机器人自动补位，照样发言推理与投票！",
-            "family_note": "🧸 已开启亲子毛绒玩具温和模式（无恐怖淘汰，老少咸宜）+ 4岁以上儿童词库。",
-            "voice_note": "🎙️ 内置合成语音法官自动主持天黑闭眼，无需真人牺牲游戏体验当裁判。",
-        },
-    }[lang]
-
-    return f"""
-<section id="whoops-party-planner" class="sec planner" aria-labelledby="h-planner">
-  <h2 id="h-planner">{html.escape(cfg["planner_title"])}</h2>
-  <p>{html.escape(cfg["planner_sub"])}</p>
-  <div class="p-controls">
-    <div class="p-box">
-      <label for="pw-count">{html.escape(cfg["planner_players"])} : <strong id="pw-count-val">6</strong></label>
-      <input type="range" id="pw-count" min="1" max="16" value="6" style="width:100%;accent-color:#ff4757;cursor:pointer">
-    </div>
-    <div class="p-box">
-      <label>{html.escape(cfg["planner_setting"])}</label>
-      <div class="p-pills" id="pw-mode-grp">
-        <button type="button" class="p-pill active" data-mode="local">{html.escape(cfg["planner_same_room"])}</button>
-        <button type="button" class="p-pill" data-mode="online">{html.escape(cfg["planner_video"])}</button>
-      </div>
-    </div>
-    <div class="p-box">
-      <label>{html.escape(cfg["planner_vibe"])}</label>
-      <div class="p-pills" id="pw-vibe-grp">
-        <button type="button" class="p-pill active" data-vibe="adults">{html.escape(cfg["planner_adults"])}</button>
-        <button type="button" class="p-pill" data-vibe="family">{html.escape(cfg["planner_family"])}</button>
-      </div>
-    </div>
-  </div>
-  <div class="p-out" id="pw-result" aria-live="polite"></div>
-  <div class="cta-row" style="margin-top:14px">
-    <a id="pw-cta-whoops" class="btn" href="/localgame/">{html.escape(cfg["cta_whoops_local"])}</a>
-    <a id="pw-cta-wolf" class="btn gold" href="/wolf/">{html.escape(cfg["cta_wolf_local"])}</a>
-  </div>
-</section>
-<script>
-(function(){{
-  var T={json.dumps(i18n_js, ensure_ascii=False)};
-  var cEl=document.getElementById('pw-count'),cVal=document.getElementById('pw-count-val'),out=document.getElementById('pw-result');
-  var btnW=document.getElementById('pw-cta-whoops'),btnL=document.getElementById('pw-cta-wolf');
-  var mode='local',vibe='adults';
-  function upd(){{
-    var n=parseInt(cEl.value,10)||6;cVal.textContent=n>=16?'16+':String(n);
-    var teams=n<4?2:(n>=10?3:2);var timer=vibe==='family'?60:45;
-    var bots=n<5?(6-n):0;
-    var roles=n<=5?'1-2 🐺 + 🔮 + 🧙‍♀️':(n<=8?'2 🐺 + 🔮 + 🧙‍♀️ + 🏹':(n<=11?'3 🐺 + 🔮 + 🧙‍♀️ + 🏹 + 💘':'4 🐺 + 🔮 + 🧙‍♀️ + 🏹 + 💘 + 👑 + 👼'));
-    var wLine='<strong>🎯 '+T.w_title+'</strong> '+(n<4?'2v2 / solo warmup • ':teams+' '+T.teams+' • ')+timer+T.timer;
-    var lLine='<strong>🐺 '+T.l_title+'</strong> '+roles+(bots>0?' (+ '+bots+' '+T.bots+')':'');
-    var note=vibe==='family'?T.family_note:T.voice_note;
-    out.innerHTML='<div>'+wLine+'</div><div>'+lLine+'</div><div style="font-size:.88rem;opacity:.92">'+note+'</div>';
-    btnW.href=mode==='online'?'/onlinegame/':'/localgame/';
-    btnL.href=mode==='online'?'/wolfonline/':'/wolf/';
-  }}
-  cEl.addEventListener('input',upd);
-  document.getElementById('pw-mode-grp').addEventListener('click',function(e){{
-    var b=e.target.closest('button[data-mode]');if(!b)return;
-    mode=b.getAttribute('data-mode');
-    this.querySelectorAll('.p-pill').forEach(function(x){{x.classList.toggle('active',x===b)}});upd();
-  }});
-  document.getElementById('pw-vibe-grp').addEventListener('click',function(e){{
-    var b=e.target.closest('button[data-vibe]');if(!b)return;
-    vibe=b.getAttribute('data-vibe');
-    this.querySelectorAll('.p-pill').forEach(function(x){{x.classList.toggle('active',x===b)}});upd();
-  }});
-  upd();
-}})();
-</script>
-"""
-
-
-def render_landing_html(
+def render_landing_from_template(
+    repo_root: Path,
     base_url: str,
     cluster_meta: dict,
     lang: str,
     payload: LocalizedClusterPayload,
     landing_paths: dict[str, str],
-    guide_path: str,
+    blog_path: str,
     neighbor_links: list[tuple[str, str]],
 ) -> str:
+    tpl = (repo_root / SEO_TEMPLATE_FILE).read_text(encoding="utf-8")
     cfg = LANG_CONFIG[lang]
     page_path = landing_paths[lang]
     canonical_url = f"{base_url}{page_path}"
-    body_cls = ' class="theme-night"' if cluster_meta["theme"] == "night" else ""
+    is_night = cluster_meta["theme"] == "night"
     focus = cluster_meta["focus"]
 
     if focus == "wolves":
+        primary_play_href = "/wolfonline/"
         primary_ctas = (
-            f'<a class="btn gold" href="/wolfonline/">{html.escape(cfg["cta_wolf_online"])}</a>'
+            f'<a class="btn gold pulse" href="/wolfonline/">{html.escape(cfg["cta_wolf_online"])}</a>'
             f'<a class="btn vio" href="/wolf/">{html.escape(cfg["cta_wolf_local"])}</a>'
             f'<a class="btn blue" href="/onlinegame/">{html.escape(cfg["cta_whoops_online"])}</a>'
         )
     elif focus == "whoops":
+        primary_play_href = "/localgame/"
         primary_ctas = (
-            f'<a class="btn" href="/localgame/">{html.escape(cfg["cta_whoops_local"])}</a>'
+            f'<a class="btn pulse" href="/localgame/">{html.escape(cfg["cta_whoops_local"])}</a>'
             f'<a class="btn blue" href="/onlinegame/">{html.escape(cfg["cta_whoops_online"])}</a>'
             f'<a class="btn gold" href="/wolfonline/">{html.escape(cfg["cta_wolf_online"])}</a>'
         )
     else:
+        primary_play_href = "/localgame/"
         primary_ctas = (
-            f'<a class="btn" href="/localgame/">{html.escape(cfg["cta_whoops_local"])}</a>'
+            f'<a class="btn pulse" href="/localgame/">{html.escape(cfg["cta_whoops_local"])}</a>'
             f'<a class="btn blue" href="/onlinegame/">{html.escape(cfg["cta_whoops_online"])}</a>'
             f'<a class="btn gold" href="/wolf/">{html.escape(cfg["cta_wolf_local"])}</a>'
             f'<a class="btn vio" href="/wolfonline/">{html.escape(cfg["cta_wolf_online"])}</a>'
         )
 
-    badges_html = "".join(f"<li>{html.escape(b)}</li>" for b in cfg["badges"])
-    steps_html = "".join(f"<li>{html.escape(st)}</li>" for st in payload.how_it_works_steps)
-    cards_html = "".join(
-        f'<article class="cell"><span class="ico">{html.escape(c.emoji)}</span>'
-        f'<h3>{html.escape(c.title)}</h3><p>{html.escape(c.body)}</p></article>'
-        for c in payload.feature_cards
-    )
-    cmp_rows_html = "".join(
-        f"<tr><td><strong>{html.escape(r.criterion)}</strong></td>"
-        f"<td>✅ {html.escape(r.whoops_advantage)}</td>"
-        f"<td>{html.escape(r.classic_alternative)}</td></tr>"
-        for r in payload.comparison_rows
-    )
-    faqs_html = "".join(
-        f'<details class="acc"><summary>{html.escape(f.question)}</summary>'
-        f'<div class="acc-b"><p>{html.escape(f.answer)}</p></div></details>'
-        for f in payload.landing_faqs
-    )
-
     mesh_items = [
         (f"📂 {cfg['breadcrumb_games']}", f"{cfg['landing_prefix']}/"),
-        (f"📘 {cfg['breadcrumb_guides']}", f"{cfg['guide_prefix']}/"),
-        (f"📖 {payload.guide_h1[:52]}", guide_path),
+        (f"📘 {cfg['breadcrumb_blog']}", f"{cfg['blog_prefix']}/"),
+        (f"📖 {payload.blog_h1[:52]}", blog_path),
     ] + neighbor_links
-    mesh_html = "".join(
-        f'<a class="mesh-pill" href="{html.escape(href)}">{html.escape(lbl)}</a>'
-        for lbl, href in mesh_items
-    )
 
     json_ld = {
         "@context": "https://schema.org",
@@ -1227,112 +1149,102 @@ def render_landing_html(
         ],
     }
 
-    return f"""<!DOCTYPE html>
-<html lang="{cfg['html_lang']}" dir="ltr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{html.escape(payload.landing_meta_title)}</title>
-<meta name="description" content="{html.escape(payload.landing_meta_desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="{canonical_url}">
-{build_hreflang_tags(base_url, landing_paths)}
-{build_favicon_tags()}
-<meta property="og:type" content="website">
-<meta property="og:url" content="{canonical_url}">
-<meta property="og:title" content="{html.escape(payload.landing_meta_title)}">
-<meta property="og:description" content="{html.escape(payload.landing_meta_desc)}">
-<meta property="og:image" content="{base_url}/og-image.jpg">
-<meta property="og:locale" content="{cfg['og_locale']}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{html.escape(payload.landing_meta_title)}">
-<meta name="twitter:description" content="{html.escape(payload.landing_meta_desc)}">
-<script type="application/ld+json">{json.dumps(json_ld, ensure_ascii=False)}</script>
-<style>{build_shared_css()}</style>
-</head>
-<body{body_cls}>
-<header>
-  <nav class="nav" aria-label="Main navigation">
-    <a href="{cfg['home_path']}" class="logo">Whoops!</a>
-    <div class="nav-r">
-      <ul class="links">
-        <li><a href="{cfg['home_path']}#whoops">{html.escape(cfg['nav_whoops'])}</a></li>
-        <li><a href="{cfg['home_path']}#loups">{html.escape(cfg['nav_wolves'])}</a></li>
-        <li><a href="{cfg['landing_prefix']}/">{html.escape(cfg['nav_games_hub'])}</a></li>
-        <li><a href="{cfg['guide_prefix']}/">{html.escape(cfg['nav_guides_hub'])}</a></li>
-      </ul>
-      {build_lang_switcher(landing_paths, lang)}
-    </div>
-  </nav>
-</header>
-<main>
-  <nav class="crumbs" aria-label="Breadcrumb">
-    <a href="{cfg['home_path']}">{html.escape(cfg['breadcrumb_home'])}</a> <span>›</span>
-    <a href="{cfg['landing_prefix']}/">{html.escape(cfg['breadcrumb_games'])}</a> <span>›</span>
-    <span>{html.escape(payload.card_summary_label)}</span>
-  </nav>
+    invite_msg = cfg["invite_msg_tpl"].format(title=payload.card_summary_label, url=canonical_url)
 
-  <section class="sec hero">
-    <span class="slogan">{html.escape(payload.landing_slogan)}</span>
-    <h1 class="gt">{html.escape(payload.landing_h1)}</h1>
-    <p>{html.escape(payload.landing_intro)}</p>
-    <ul class="trust">{badges_html}</ul>
-    <div class="cta-row">{primary_ctas}</div>
-  </section>
-
-  {build_interactive_planner_html(lang, focus)}
-
-  <section class="sec">
-    <h2 class="gt">{html.escape(payload.how_it_works_h2)}</h2>
-    <ol class="steps">{steps_html}</ol>
-    <p style="margin-top:14px"><strong>{html.escape(cfg['read_guide_cta'])}</strong> <a href="{html.escape(guide_path)}" style="color:inherit;font-weight:800">{html.escape(payload.guide_h1)}</a></p>
-  </section>
-
-  <section class="sec">
-    <h2 class="gt">{html.escape(payload.features_h2)}</h2>
-    <div class="grid">{cards_html}</div>
-  </section>
-
-  <section class="sec">
-    <h2 class="gt">{html.escape(payload.comparison_h2)}</h2>
-    <div class="cmp-wrap">
-      <table class="cmp">
-        <thead><tr><th>#</th><th>Whoops! &amp; Night of the Wolves</th><th>Classic Apps / Boxes</th></tr></thead>
-        <tbody>{cmp_rows_html}</tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="sec">
-    <h2 class="gt">{html.escape(cfg['faq_heading'])}</h2>
-    {faqs_html}
-  </section>
-
-  <!-- MESH-START -->
-  <section class="sec" aria-label="Internal navigation">
-    <h2>{html.escape(cfg['related_heading'])}</h2>
-    <div class="mesh-pills">{mesh_html}</div>
-  </section>
-  <!-- MESH-END -->
-</main>
-<footer>
-  <div><strong>Whoops!</strong> — {html.escape(cfg['footer_tagline'])}</div>
-  <div class="ft-links">
-    <a href="{cfg['home_path']}">{html.escape(cfg['breadcrumb_home'])}</a>
-    <a href="{cfg['landing_prefix']}/">{html.escape(cfg['breadcrumb_games'])}</a>
-    <a href="{cfg['guide_prefix']}/">{html.escape(cfg['breadcrumb_guides'])}</a>
-    <a href="/localgame/">Whoops! Local</a>
-    <a href="/onlinegame/">Whoops! Online</a>
-    <a href="/wolf/">Werewolf Local</a>
-    <a href="/wolfonline/">Werewolf Online</a>
-  </div>
-</footer>
-</body>
-</html>
-"""
+    mapping = {
+        "HTML_LANG": cfg["html_lang"],
+        "META_TITLE": html.escape(payload.landing_meta_title),
+        "META_DESC": html.escape(payload.landing_meta_desc),
+        "META_ROBOTS": "index, follow, max-image-preview:large",
+        "CANONICAL_URL": canonical_url,
+        "HREFLANG_TAGS": build_hreflang_tags(base_url, landing_paths),
+        "FAVICON_TAGS": build_favicon_tags(repo_root),
+        "BASE_URL": base_url,
+        "OG_LOCALE": cfg["og_locale"],
+        "THEME_COLOR": "#0e0a1d" if is_night else "#ffffff",
+        "JSON_LD": json.dumps(json_ld, ensure_ascii=False),
+        "BODY_CLASS": "theme-night" if is_night else "theme-day",
+        "HOME_PATH": cfg["home_path"],
+        "GAMES_HUB_PATH": f"{cfg['landing_prefix']}/",
+        "BLOG_HUB_PATH": f"{cfg['blog_prefix']}/",
+        "NAV_WHOOPS": html.escape(cfg["nav_whoops"]),
+        "NAV_WOLVES": html.escape(cfg["nav_wolves"]),
+        "NAV_GAMES_HUB": html.escape(cfg["nav_games_hub"]),
+        "NAV_BLOG_HUB": html.escape(cfg["nav_blog_hub"]),
+        "LANG_SWITCHER": build_lang_switcher(landing_paths, lang),
+        "BREADCRUMB_HOME": html.escape(cfg["breadcrumb_home"]),
+        "BREADCRUMB_GAMES": html.escape(cfg["breadcrumb_games"]),
+        "CARD_LABEL": html.escape(payload.card_summary_label),
+        "SLOGAN": html.escape(payload.landing_slogan),
+        "H1_TITLE": html.escape(payload.landing_h1),
+        "HERO_INTRO": html.escape(payload.landing_intro),
+        "TRUST_BADGES_HTML": "".join(f"<li>{html.escape(b)}</li>" for b in cfg["badges"]),
+        "PRIMARY_CTAS_HTML": primary_ctas,
+        "STAT_PLAYERS": html.escape(cfg["stat_players"]),
+        "STAT_ADS": html.escape(cfg["stat_ads"]),
+        "STAT_GROUP": html.escape(cfg["stat_group"]),
+        "DEMO_HEADING": html.escape(cfg["demo_heading"]),
+        "DEMO_SUBTITLE": html.escape(cfg["demo_sub"]),
+        "BTN_NEXT_CARD": html.escape(cfg["btn_next_card"]),
+        "BTN_LAUNCH_GAME": html.escape(cfg["btn_launch_game"]),
+        "PRIMARY_PLAY_HREF": primary_play_href,
+        "PLANNER_PLAYERS_LABEL": html.escape(cfg["planner_players"]),
+        "PLANNER_SETTING_LABEL": html.escape(cfg["planner_setting"]),
+        "PLANNER_SAME_ROOM": html.escape(cfg["planner_same_room"]),
+        "PLANNER_VIDEO": html.escape(cfg["planner_video"]),
+        "PLANNER_VIBE_LABEL": html.escape(cfg["planner_vibe"]),
+        "PLANNER_ADULTS": html.escape(cfg["planner_adults"]),
+        "PLANNER_FAMILY": html.escape(cfg["planner_family"]),
+        "HOW_IT_WORKS_H2": html.escape(payload.how_it_works_h2),
+        "HOW_IT_WORKS_STEPS_HTML": "".join(f"<li>{html.escape(s)}</li>" for s in payload.how_it_works_steps),
+        "READ_BLOG_CTA": html.escape(cfg["read_blog_cta"]),
+        "SIBLING_BLOG_PATH": html.escape(blog_path),
+        "SIBLING_BLOG_TITLE": html.escape(payload.blog_h1),
+        "FEATURES_H2": html.escape(payload.features_h2),
+        "FEATURE_CARDS_HTML": "".join(
+            f'<article class="cell"><span class="ico">{html.escape(c.emoji)}</span>'
+            f'<h3>{html.escape(c.title)}</h3><p>{html.escape(c.body)}</p></article>'
+            for c in payload.feature_cards
+        ),
+        "COMPARISON_H2": html.escape(payload.comparison_h2),
+        "CMP_COL_CRITERION": html.escape(cfg["cmp_criterion"]),
+        "CMP_COL_CLASSIC": html.escape(cfg["cmp_classic"]),
+        "COMPARISON_ROWS_HTML": "".join(
+            f"<tr><td><strong>{html.escape(r.criterion)}</strong></td>"
+            f"<td>✅ {html.escape(r.whoops_advantage)}</td>"
+            f"<td>{html.escape(r.classic_alternative)}</td></tr>"
+            for r in payload.comparison_rows
+        ),
+        "INVITE_HEADING": html.escape(cfg["invite_heading"]),
+        "INVITE_SUBTITLE": html.escape(cfg["invite_sub"]),
+        "INVITE_MESSAGE_ATTR": html.escape(invite_msg, quote=True),
+        "INVITE_BTN_LABEL": html.escape(cfg["invite_btn"]),
+        "FAQ_HEADING": html.escape(cfg["faq_heading"]),
+        "FAQS_HTML": "".join(
+            f'<details class="acc"><summary>{html.escape(f.question)}</summary>'
+            f'<div class="acc-b"><p>{html.escape(f.answer)}</p></div></details>'
+            for f in payload.landing_faqs
+        ),
+        "RELATED_HEADING": html.escape(cfg["related_heading"]),
+        "MESH_PILLS_HTML": "".join(
+            f'<a class="mesh-pill" href="{html.escape(href)}">{html.escape(lbl)}</a>'
+            for lbl, href in mesh_items
+        ),
+        "FOOTER_TAGLINE": html.escape(cfg["footer_tagline"]),
+        "CTA_WHOOPS_LOCAL": html.escape(cfg["cta_whoops_local"]),
+        "CTA_WHOOPS_ONLINE": html.escape(cfg["cta_whoops_online"]),
+        "CTA_WOLF_LOCAL": html.escape(cfg["cta_wolf_local"]),
+        "CTA_WOLF_ONLINE": html.escape(cfg["cta_wolf_online"]),
+        "SUPPORT_LABEL": html.escape(cfg["support_label"]),
+        "LEGAL_LABEL": html.escape(cfg["legal_label"]),
+        "DEMO_CARDS_JSON": json.dumps([c.model_dump() for c in payload.demo_cards], ensure_ascii=False),
+        "PLANNER_I18N_JSON": json.dumps(PLANNER_I18N[lang], ensure_ascii=False),
+    }
+    return apply_template(tpl, mapping)
 
 
-def render_guide_html(
+def render_blog_from_template(
+    repo_root: Path,
     base_url: str,
     theme: str,
     lang: str,
@@ -1340,55 +1252,51 @@ def render_guide_html(
     meta_desc: str,
     h1_title: str,
     key_takeaway: str,
-    sections: list[GuideSection],
+    sections: list[BlogSection],
+    cheatsheet_h2: str,
+    cheatsheet_rows: list[CheatSheetRow],
     faqs: list[FAQItem],
-    guide_paths: dict[str, str],
+    blog_paths: dict[str, str],
     parent_landing_path: str,
     parent_landing_label: str,
     neighbor_links: list[tuple[str, str]],
 ) -> str:
+    tpl = (repo_root / BLOG_TEMPLATE_FILE).read_text(encoding="utf-8")
     cfg = LANG_CONFIG[lang]
-    page_path = guide_paths[lang]
+    page_path = blog_paths[lang]
     canonical_url = f"{base_url}{page_path}"
-    body_cls = ' class="theme-night"' if theme == "night" else ""
+    is_night = theme == "night"
     today_iso = date.today().isoformat()
 
-    sections_html = []
-    for sec in sections:
+    toc_links = []
+    sec_blocks = []
+    for idx, sec in enumerate(sections, start=1):
+        sec_id = f"sec-{idx}"
+        toc_links.append(f'<a href="#{sec_id}">{idx}. {html.escape(sec.heading[:42])}</a>')
         paras = "".join(f"<p>{html.escape(p)}</p>" for p in sec.paragraphs)
         tips = "".join(f"<li>{html.escape(t)}</li>" for t in sec.bullet_tips)
-        sections_html.append(
-            f'<section class="sec"><h2 class="gt">{html.escape(sec.heading)}</h2>'
-            f'{paras}<ul class="steps">{tips}</ul></section>'
+        sec_blocks.append(
+            f'<section id="{sec_id}" class="sec"><h2 class="gt">{html.escape(sec.heading)}</h2>'
+            f'{paras}<div class="tips-box"><ul>{tips}</ul></div></section>'
         )
-
-    faqs_html = "".join(
-        f'<details class="acc"><summary>{html.escape(f.question)}</summary>'
-        f'<div class="acc-b"><p>{html.escape(f.answer)}</p></div></details>'
-        for f in faqs
-    )
 
     mesh_items = [
         (f"🎮 {parent_landing_label}", parent_landing_path),
         (f"📂 {cfg['breadcrumb_games']}", f"{cfg['landing_prefix']}/"),
-        (f"📘 {cfg['breadcrumb_guides']}", f"{cfg['guide_prefix']}/"),
+        (f"📘 {cfg['breadcrumb_blog']}", f"{cfg['blog_prefix']}/"),
     ] + neighbor_links
-    mesh_html = "".join(
-        f'<a class="mesh-pill" href="{html.escape(href)}">{html.escape(lbl)}</a>'
-        for lbl, href in mesh_items
-    )
 
     json_ld = {
         "@context": "https://schema.org",
         "@graph": [
             {
-                "@type": "Article",
+                "@type": "BlogPosting",
                 "headline": h1_title,
                 "description": meta_desc,
                 "datePublished": today_iso,
                 "dateModified": today_iso,
                 "inLanguage": cfg["html_lang"],
-                "author": {"@type": "Organization", "name": "Whoops!", "url": base_url},
+                "author": {"@type": "Organization", "name": "Whoops! Editorial Team", "url": base_url},
                 "publisher": {"@type": "Organization", "name": "Whoops!", "url": base_url},
                 "mainEntityOfPage": canonical_url,
             },
@@ -1396,8 +1304,8 @@ def render_guide_html(
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": cfg["breadcrumb_home"], "item": f"{base_url}{cfg['home_path']}"},
-                    {"@type": "ListItem", "position": 2, "name": cfg["breadcrumb_guides"], "item": f"{base_url}{cfg['guide_prefix']}/"},
-                    {"@type": "ListItem", "position": 3, "name": h1_title[:55], "item": canonical_url},
+                    {"@type": "ListItem", "position": 2, "name": cfg["breadcrumb_blog"], "item": f"{base_url}{cfg['blog_prefix']}/"},
+                    {"@type": "ListItem", "position": 3, "name": h1_title[:52], "item": canonical_url},
                 ],
             },
             {
@@ -1411,112 +1319,124 @@ def render_guide_html(
         ],
     }
 
-    return f"""<!DOCTYPE html>
-<html lang="{cfg['html_lang']}" dir="ltr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{html.escape(meta_title)}</title>
-<meta name="description" content="{html.escape(meta_desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="{canonical_url}">
-{build_hreflang_tags(base_url, guide_paths)}
-{build_favicon_tags()}
-<meta property="og:type" content="article">
-<meta property="og:url" content="{canonical_url}">
-<meta property="og:title" content="{html.escape(meta_title)}">
-<meta property="og:description" content="{html.escape(meta_desc)}">
-<meta property="og:image" content="{base_url}/og-image.jpg">
-<meta property="og:locale" content="{cfg['og_locale']}">
-<script type="application/ld+json">{json.dumps(json_ld, ensure_ascii=False)}</script>
-<style>{build_shared_css()}</style>
-</head>
-<body{body_cls}>
-<header>
-  <nav class="nav" aria-label="Main navigation">
-    <a href="{cfg['home_path']}" class="logo">Whoops!</a>
-    <div class="nav-r">
-      <ul class="links">
-        <li><a href="{cfg['home_path']}#whoops">{html.escape(cfg['nav_whoops'])}</a></li>
-        <li><a href="{cfg['home_path']}#loups">{html.escape(cfg['nav_wolves'])}</a></li>
-        <li><a href="{cfg['landing_prefix']}/">{html.escape(cfg['nav_games_hub'])}</a></li>
-        <li><a href="{cfg['guide_prefix']}/">{html.escape(cfg['nav_guides_hub'])}</a></li>
-      </ul>
-      {build_lang_switcher(guide_paths, lang)}
-    </div>
-  </nav>
-</header>
-<main>
-  <nav class="crumbs" aria-label="Breadcrumb">
-    <a href="{cfg['home_path']}">{html.escape(cfg['breadcrumb_home'])}</a> <span>›</span>
-    <a href="{cfg['guide_prefix']}/">{html.escape(cfg['breadcrumb_guides'])}</a> <span>›</span>
-    <span>{html.escape(h1_title[:48])}</span>
-  </nav>
-
-  <article class="sec">
-    <h1 class="gt">{html.escape(h1_title)}</h1>
-    <div class="takeaway"><strong>⚡ TL;DR :</strong> {html.escape(key_takeaway)}</div>
-    <p style="margin-top:14px"><strong>{html.escape(cfg['play_banner_cta'])}</strong></p>
-    <div class="cta-row" style="justify-content:flex-start">
-      <a class="btn" href="/localgame/">{html.escape(cfg['cta_whoops_local'])}</a>
-      <a class="btn blue" href="/onlinegame/">{html.escape(cfg['cta_whoops_online'])}</a>
-      <a class="btn gold" href="/wolfonline/">{html.escape(cfg['cta_wolf_online'])}</a>
-      <a class="btn vio" href="{html.escape(parent_landing_path)}">🎮 {html.escape(parent_landing_label)}</a>
-    </div>
-  </article>
-
-  {"".join(sections_html)}
-
-  <section class="sec">
-    <h2 class="gt">{html.escape(cfg['faq_heading'])}</h2>
-    {faqs_html}
-  </section>
-
-  <!-- MESH-START -->
-  <section class="sec" aria-label="Internal navigation">
-    <h2>{html.escape(cfg['related_heading'])}</h2>
-    <div class="mesh-pills">{mesh_html}</div>
-  </section>
-  <!-- MESH-END -->
-</main>
-<footer>
-  <div><strong>Whoops!</strong> — {html.escape(cfg['footer_tagline'])}</div>
-  <div class="ft-links">
-    <a href="{cfg['home_path']}">{html.escape(cfg['breadcrumb_home'])}</a>
-    <a href="{cfg['landing_prefix']}/">{html.escape(cfg['breadcrumb_games'])}</a>
-    <a href="{cfg['guide_prefix']}/">{html.escape(cfg['breadcrumb_guides'])}</a>
-    <a href="/localgame/">Whoops! Local</a>
-    <a href="/onlinegame/">Whoops! Online</a>
-    <a href="/wolf/">Werewolf Local</a>
-    <a href="/wolfonline/">Werewolf Online</a>
-  </div>
-</footer>
-</body>
-</html>
-"""
+    mapping = {
+        "HTML_LANG": cfg["html_lang"],
+        "META_TITLE": html.escape(meta_title),
+        "META_DESC": html.escape(meta_desc),
+        "META_ROBOTS": "index, follow, max-image-preview:large",
+        "CANONICAL_URL": canonical_url,
+        "HREFLANG_TAGS": build_hreflang_tags(base_url, blog_paths),
+        "FAVICON_TAGS": build_favicon_tags(repo_root),
+        "BASE_URL": base_url,
+        "OG_LOCALE": cfg["og_locale"],
+        "THEME_COLOR": "#0e0a1d" if is_night else "#ffffff",
+        "JSON_LD": json.dumps(json_ld, ensure_ascii=False),
+        "BODY_CLASS": "theme-night" if is_night else "theme-day",
+        "HOME_PATH": cfg["home_path"],
+        "GAMES_HUB_PATH": f"{cfg['landing_prefix']}/",
+        "BLOG_HUB_PATH": f"{cfg['blog_prefix']}/",
+        "NAV_WHOOPS": html.escape(cfg["nav_whoops"]),
+        "NAV_WOLVES": html.escape(cfg["nav_wolves"]),
+        "NAV_GAMES_HUB": html.escape(cfg["nav_games_hub"]),
+        "NAV_BLOG_HUB": html.escape(cfg["nav_blog_hub"]),
+        "LANG_SWITCHER": build_lang_switcher(blog_paths, lang),
+        "BREADCRUMB_HOME": html.escape(cfg["breadcrumb_home"]),
+        "BREADCRUMB_BLOG": html.escape(cfg["breadcrumb_blog"]),
+        "SHORT_CRUMB_TITLE": html.escape(h1_title[:46]),
+        "CATEGORY_BADGE": html.escape(cfg["cat_badge"]),
+        "READING_TIME": html.escape(cfg["read_min"]),
+        "PUBLISHED_ISO": today_iso,
+        "H1_TITLE": html.escape(h1_title),
+        "KEY_TAKEAWAY": html.escape(key_takeaway),
+        "TOC_HTML": "".join(toc_links),
+        "ARTICLE_SECTIONS_HTML": "".join(sec_blocks),
+        "CHEATSHEET_H2": html.escape(cheatsheet_h2),
+        "SHEET_COL_1": html.escape(cfg["sheet_col_1"]),
+        "SHEET_COL_2": html.escape(cfg["sheet_col_2"]),
+        "SHEET_COL_3": html.escape(cfg["sheet_col_3"]),
+        "CHEATSHEET_ROWS_HTML": "".join(
+            f"<tr><td><strong>{html.escape(r.scenario)}</strong></td>"
+            f"<td>{html.escape(r.recommended_setup)}</td>"
+            f"<td>{html.escape(r.pro_tip)}</td></tr>"
+            for r in cheatsheet_rows
+        ),
+        "PLAY_BANNER_HEADING": html.escape(cfg["play_banner_heading"]),
+        "PLAY_BANNER_SUB": html.escape(cfg["play_banner_sub"]),
+        "CTA_WHOOPS_LOCAL": html.escape(cfg["cta_whoops_local"]),
+        "CTA_WHOOPS_ONLINE": html.escape(cfg["cta_whoops_online"]),
+        "CTA_WOLF_ONLINE": html.escape(cfg["cta_wolf_online"]),
+        "PARENT_LANDING_PATH": html.escape(parent_landing_path),
+        "PARENT_LANDING_LABEL": html.escape(parent_landing_label),
+        "FAQ_HEADING": html.escape(cfg["faq_heading"]),
+        "FAQS_HTML": "".join(
+            f'<details class="acc"><summary>{html.escape(f.question)}</summary>'
+            f'<div class="acc-b"><p>{html.escape(f.answer)}</p></div></details>'
+            for f in faqs
+        ),
+        "RELATED_HEADING": html.escape(cfg["related_heading"]),
+        "MESH_PILLS_HTML": "".join(
+            f'<a class="mesh-pill" href="{html.escape(href)}">{html.escape(lbl)}</a>'
+            for lbl, href in mesh_items
+        ),
+        "FOOTER_TAGLINE": html.escape(cfg["footer_tagline"]),
+        "SUPPORT_LABEL": html.escape(cfg["support_label"]),
+        "LEGAL_LABEL": html.escape(cfg["legal_label"]),
+    }
+    return apply_template(tpl, mapping)
 
 
 def rebuild_all_hubs(repo_root: Path, base_url: str, state: dict) -> list[str]:
-    """Rebuilds the 8 localized hub directories (/games/, /guides/, /fr/jeux/, /fr/guides/, /es/juegos/, /es/guias/, /zh/games/, /zh/guides/)."""
+    """Rebuilds the 8 localized Hub pages: /games/, /blog/, /fr/jeux/, /fr/blog/, /es/juegos/, /es/blog/, /zh/games/, /zh/blog/."""
     landing_hub_paths = {lc: f"{LANG_CONFIG[lc]['landing_prefix']}/" for lc in ("en", "fr", "es", "zh")}
-    guide_hub_paths = {lc: f"{LANG_CONFIG[lc]['guide_prefix']}/" for lc in ("en", "fr", "es", "zh")}
+    blog_hub_paths = {lc: f"{LANG_CONFIG[lc]['blog_prefix']}/" for lc in ("en", "fr", "es", "zh")}
     touched_urls: list[str] = []
+
+    hub_css = """
+:root{--bg:#f4f5f7;--grad:linear-gradient(135deg,#0f172a 0%,#1e1b4b 50%,#311042 100%);--card:rgba(255,255,255,.88);--bd:rgba(0,0,0,.07);--primary:#ff4757;--blue:#3b82f6;--gold:#f5b942;--txt:#1e293b;--mut:#475569;--r-lg:30px;--r-md:22px}
+*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',sans-serif}
+body{background:var(--bg);color:var(--txt);display:flex;flex-direction:column;align-items:center;min-height:100vh;padding:12px 12px 48px}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+header,main,footer{width:100%;max-width:1100px}
+header{position:sticky;top:8px;z-index:1000;margin-bottom:24px}
+.nav{background:rgba(255,255,255,.9);backdrop-filter:blur(20px);border:1px solid var(--bd);border-radius:50px;padding:8px 18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.logo{font-size:1.3rem;font-weight:900;background:linear-gradient(270deg,#ff4757,#ffa502,#ff6b81);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-decoration:none}
+.nav-r{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.links{display:flex;gap:4px;list-style:none;flex-wrap:wrap}.links a{color:var(--txt);text-decoration:none;font-size:.84rem;font-weight:700;padding:7px 12px;border-radius:16px}.links a:hover{background:rgba(0,0,0,.05)}
+.lang{background:rgba(0,0,0,.05);color:var(--txt);border:1px solid var(--bd);padding:6px 10px;border-radius:20px;font-size:.78rem;font-weight:700;cursor:pointer}
+main{display:flex;flex-direction:column;gap:26px}
+.sec{background:var(--card);backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:var(--r-lg);padding:clamp(22px,4vw,40px);box-shadow:0 10px 36px rgba(0,0,0,.04)}
+.hero{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+h1{font-size:clamp(1.75rem,4vw,2.55rem);font-weight:900;line-height:1.18}
+p{color:var(--mut);font-size:1.02rem;line-height:1.7;max-width:740px}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:6px}
+.btn{background:var(--primary);color:#fff;padding:13px 22px;font-size:.95rem;font-weight:800;border-radius:50px;text-decoration:none;display:inline-flex;align-items:center}
+.btn.blue{background:rgba(59,130,246,.12);color:var(--blue);border:1px solid rgba(59,130,246,.32)}
+.btn.gold{background:linear-gradient(135deg,#f5b942,#e8932c);color:#221042}
+.btn.vio{background:rgba(124,58,237,.14);color:#5b21b6;border:1px solid rgba(124,58,237,.35)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:18px}
+.cell{background:#fff;border:1px solid var(--bd);border-radius:var(--r-md);padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:transform .2s,box-shadow .2s}
+.cell:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(0,0,0,.08)}
+.cell h2{font-size:1.12rem;font-weight:800;line-height:1.3}.cell h2 a{color:var(--txt);text-decoration:none}
+.cell p{font-size:.92rem;line-height:1.58;margin:0}
+.go{font-size:.86rem;font-weight:800;color:var(--primary);text-decoration:none}
+footer{background:var(--card);border:1px solid var(--bd);border-radius:var(--r-lg);padding:26px;margin-top:36px;font-size:.88rem;color:var(--mut)}
+"""
 
     for lc in ("en", "fr", "es", "zh"):
         cfg = LANG_CONFIG[lc]
+        favs = build_favicon_tags(repo_root)
 
-        # 1. Landing Hub
         l_cards = []
         for cl in reversed(state.get("clusters", [])):
             info = cl.get("langs", {}).get(lc)
             if not info:
                 continue
-            icon = "🐺" if cl.get("theme") == "night" else "🎯"
+            ico = "🐺" if cl.get("theme") == "night" else "🎯"
             l_cards.append(
-                f'<article class="cell"><span class="ico">{icon}</span>'
-                f'<h3><a href="{html.escape(info["landing_path"])}" style="color:inherit;text-decoration:none">{html.escape(info["label"])}</a></h3>'
-                f'<p style="font-size:.92rem">{html.escape(info["meta_desc"])}</p>'
-                f'<p style="margin-top:10px;margin-bottom:0"><a href="{html.escape(info["landing_path"])}" style="font-weight:800;color:var(--primary)">→ {html.escape(info["h1"][:46])}</a></p></article>'
+                f'<article class="cell"><div><div style="font-size:1.6rem;margin-bottom:6px">{ico}</div>'
+                f'<h2><a href="{html.escape(info["landing_path"])}">{html.escape(info["label"])}</a></h2>'
+                f'<p style="margin-top:6px">{html.escape(info["meta_desc"])}</p></div>'
+                f'<a class="go" href="{html.escape(info["landing_path"])}">→ {html.escape(info["h1"][:48])}</a></article>'
             )
         l_hub_url = f"{base_url}{landing_hub_paths[lc]}"
         l_html = f"""<!DOCTYPE html>
@@ -1528,15 +1448,15 @@ def rebuild_all_hubs(repo_root: Path, base_url: str, state: dict) -> list[str]:
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="{l_hub_url}">
 {build_hreflang_tags(base_url, landing_hub_paths)}
-{build_favicon_tags(repo_root)}
-<style>{build_shared_css()}</style>
+{favs}
+<style>{hub_css}</style>
 </head>
 <body>
 <header><nav class="nav"><a href="{cfg['home_path']}" class="logo">Whoops!</a>
 <div class="nav-r"><ul class="links">
 <li><a href="{cfg['home_path']}">{html.escape(cfg['breadcrumb_home'])}</a></li>
 <li><a href="{cfg['landing_prefix']}/">{html.escape(cfg['nav_games_hub'])}</a></li>
-<li><a href="{cfg['guide_prefix']}/">{html.escape(cfg['nav_guides_hub'])}</a></li>
+<li><a href="{cfg['blog_prefix']}/">{html.escape(cfg['nav_blog_hub'])}</a></li>
 </ul>{build_lang_switcher(landing_hub_paths, lc)}</div></nav></header>
 <main>
   <section class="sec hero">
@@ -1549,116 +1469,116 @@ def rebuild_all_hubs(repo_root: Path, base_url: str, state: dict) -> list[str]:
       <a class="btn vio" href="/wolfonline/">{html.escape(cfg['cta_wolf_online'])}</a>
     </div>
   </section>
-  <section class="sec">
-    <div class="grid">{"".join(l_cards) if l_cards else "<p>Loading modes...</p>"}</div>
-  </section>
+  <section class="sec"><div class="grid">{"".join(l_cards)}</div></section>
 </main>
-<footer><div><strong>Whoops!</strong> — {html.escape(cfg['footer_tagline'])}</div></footer>
+<footer><strong>Whoops!</strong> — {html.escape(cfg['footer_tagline'])}</footer>
 </body></html>
 """
         atomic_write(repo_root / landing_hub_paths[lc].strip("/") / "index.html", l_html)
         touched_urls.append(l_hub_url)
 
-        # 2. Guides Hub
-        g_cards = []
+        b_cards = []
+        for eb in reversed(state.get("extra_blogs", [])):
+            e_info = eb.get("langs", {}).get(lc)
+            if not e_info:
+                continue
+            b_cards.append(
+                f'<article class="cell"><div><div style="font-size:.78rem;font-weight:800;color:var(--primary);margin-bottom:6px">⚡ {html.escape(cfg["cat_badge"])}</div>'
+                f'<h2><a href="{html.escape(e_info["blog_path"])}">{html.escape(e_info["blog_title"])}</a></h2>'
+                f'<p style="margin-top:6px">{html.escape(e_info.get("blog_desc", ""))}</p></div>'
+                f'<a class="go" href="{html.escape(e_info["blog_path"])}">→ {html.escape(cfg["read_min"])}</a></article>'
+            )
         for cl in reversed(state.get("clusters", [])):
             info = cl.get("langs", {}).get(lc)
             if not info:
                 continue
-            g_cards.append(
-                f'<article class="cell"><span class="ico">📘</span>'
-                f'<h3><a href="{html.escape(info["guide_path"])}" style="color:inherit;text-decoration:none">{html.escape(info["guide_title"])}</a></h3>'
-                f'<p style="font-size:.92rem">{html.escape(info.get("guide_desc", ""))}</p></article>'
+            b_path = info.get("blog_path") or info.get("guide_path", "")
+            b_title = info.get("blog_title") or info.get("guide_title", "")
+            b_desc = info.get("blog_desc") or info.get("guide_desc", "")
+            b_cards.append(
+                f'<article class="cell"><div><div style="font-size:.78rem;font-weight:800;color:var(--primary);margin-bottom:6px">📘 {html.escape(cfg["cat_badge"])}</div>'
+                f'<h2><a href="{html.escape(b_path)}">{html.escape(b_title)}</a></h2>'
+                f'<p style="margin-top:6px">{html.escape(b_desc)}</p></div>'
+                f'<a class="go" href="{html.escape(b_path)}">→ {html.escape(cfg["read_min"])}</a></article>'
             )
-        for eb in reversed(state.get("extra_guides", [])):
-            e_info = eb.get("langs", {}).get(lc)
-            if not e_info:
-                continue
-            g_cards.append(
-                f'<article class="cell"><span class="ico">⚡</span>'
-                f'<h3><a href="{html.escape(e_info["guide_path"])}" style="color:inherit;text-decoration:none">{html.escape(e_info["guide_title"])}</a></h3>'
-                f'<p style="font-size:.92rem">{html.escape(e_info.get("guide_desc", ""))}</p></article>'
-            )
-
-        g_hub_url = f"{base_url}{guide_hub_paths[lc]}"
-        g_html = f"""<!DOCTYPE html>
+        b_hub_url = f"{base_url}{blog_hub_paths[lc]}"
+        b_html = f"""<!DOCTYPE html>
 <html lang="{cfg['html_lang']}" dir="ltr">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{html.escape(cfg['hub_guide_title'])}</title>
-<meta name="description" content="{html.escape(cfg['hub_guide_desc'])}">
+<title>{html.escape(cfg['hub_blog_title'])}</title>
+<meta name="description" content="{html.escape(cfg['hub_blog_desc'])}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="{g_hub_url}">
-{build_hreflang_tags(base_url, guide_hub_paths)}
-{build_favicon_tags(repo_root)}
-<style>{build_shared_css()}</style>
+<link rel="canonical" href="{b_hub_url}">
+{build_hreflang_tags(base_url, blog_hub_paths)}
+{favs}
+<style>{hub_css}</style>
 </head>
 <body>
 <header><nav class="nav"><a href="{cfg['home_path']}" class="logo">Whoops!</a>
 <div class="nav-r"><ul class="links">
 <li><a href="{cfg['home_path']}">{html.escape(cfg['breadcrumb_home'])}</a></li>
 <li><a href="{cfg['landing_prefix']}/">{html.escape(cfg['nav_games_hub'])}</a></li>
-<li><a href="{cfg['guide_prefix']}/">{html.escape(cfg['nav_guides_hub'])}</a></li>
-</ul>{build_lang_switcher(guide_hub_paths, lc)}</div></nav></header>
+<li><a href="{cfg['blog_prefix']}/">{html.escape(cfg['nav_blog_hub'])}</a></li>
+</ul>{build_lang_switcher(blog_hub_paths, lc)}</div></nav></header>
 <main>
   <section class="sec hero">
-    <h1 class="gt">{html.escape(cfg['hub_guide_h1'])}</h1>
-    <p>{html.escape(cfg['hub_guide_desc'])}</p>
+    <h1 class="gt">{html.escape(cfg['hub_blog_h1'])}</h1>
+    <p>{html.escape(cfg['hub_blog_desc'])}</p>
     <div class="cta-row">
       <a class="btn" href="{cfg['landing_prefix']}/">{html.escape(cfg['nav_games_hub'])}</a>
       <a class="btn gold" href="/wolfonline/">{html.escape(cfg['cta_wolf_online'])}</a>
     </div>
   </section>
-  <section class="sec">
-    <div class="grid">{"".join(g_cards) if g_cards else "<p>Loading playbooks...</p>"}</div>
-  </section>
+  <section class="sec"><div class="grid">{"".join(b_cards)}</div></section>
 </main>
-<footer><div><strong>Whoops!</strong> — {html.escape(cfg['footer_tagline'])}</div></footer>
+<footer><strong>Whoops!</strong> — {html.escape(cfg['footer_tagline'])}</footer>
 </body></html>
 """
-        atomic_write(repo_root / guide_hub_paths[lc].strip("/") / "index.html", g_html)
-        touched_urls.append(g_hub_url)
+        atomic_write(repo_root / blog_hub_paths[lc].strip("/") / "index.html", b_html)
+        touched_urls.append(b_hub_url)
 
     return touched_urls
 
 
 def build_cluster_prompt(cluster: dict, lang: str) -> str:
     cfg = LANG_CONFIG[lang]
-    return f"""You are a senior gaming SEO & GEO strategist writing native, engaging, accurate content in {cfg['lang_label']} for Whoops! (https://www.playwhoops.com).
+    return f"""You are an elite gaming UX/SEO/GEO copywriter writing 100% native, vivid, high-converting content in {cfg['lang_label']} for Whoops! (https://www.playwhoops.com).
 
-VERIFIED PRODUCT FACTS ABOUT WHOOPS! (DO NOT INVENT FAKE FEATURES):
-- Two free, ad-free browser games playable on iPhone, Android, Mac & PC with zero app download and zero account creation (12M+ players, 4 languages: EN, FR, ES, ZH):
-  1) "Whoops!" (Guessing & Mime Party Game): 1 card deck played across 3 hilarious rounds — Round 1: free description, Round 2: single clue word, Round 3: silent mime & sound effects. 25+ card themes (Movies/TV/Pop culture, Video games/Anime/Manga, History & Geography, Kids pack ages 4+). Playable in Local mode on 1 shared phone (/localgame/) or Online mode with built-in browser video cameras (/onlinegame/).
-  2) "The Night of the Wolves" (Français: "La Nuit des Loups", Español: "La Noche de los Lobos", 中文: "狼人之夜"): Online (/wolfonline/) and local (/wolf/) Werewolf social deduction game featuring:
-     - Synthetic Voice Game Master (male/female voice narrator + ambient night sound, so nobody sacrifices their game to moderate).
-     - Smart AI Bots that debate, accuse, defend and vote (play solo or fill missing seats from 1 to 16 players; VIP mode for the largest online tables).
-     - Rich customizable roles: Seer, Witch (life & death potions), Hunter, Cupid, Thief, Little Girl, Elder, Angel.
-     - 3 game modes: Standard Werewolf, One Night Werewolf (fast 5-min single-night bluff), and Family Mode (gentle cuddly-toy story for children: Cunning Wolves hide toys, Magician potions, go to the corner instead of dark elimination).
+VERIFIED PRODUCT FACTS (DO NOT INVENT FEATURES):
+- Whoops! hosts 2 free, zero-ad browser party games playable on iPhone, Android, Mac & PC with zero download and zero account (12M+ players, 4 languages: EN, FR, ES, ZH):
+  1) "Whoops!" (3-Round Guessing & Mime Party Game): 1 shared deck played across 3 escalating rounds — Round 1: free description, Round 2: single clue word, Round 3: silent mime & sound effects. 25+ themes (Movies/TV/Pop culture, Video games/Anime/Manga, History & Geography, Kids pack ages 4+). Modes: Local on 1 passed phone (/localgame/) or Online with built-in browser video cameras (/onlinegame/).
+  2) "The Night of the Wolves" (FR: "La Nuit des Loups", ES: "La Noche de los Lobos", ZH: "狼人之夜"): Online (/wolfonline/) and local (/wolf/) Werewolf social deduction game featuring:
+     - Synthetic Voice Game Master (male/female voice narrator + ambient night audio, so nobody sits out to moderate).
+     - Smart AI Bots that debate, bluff, accuse and vote (play solo or fill empty seats from 1 to 16 players; VIP option for the largest online video tables).
+     - Custom roles: Seer, Witch (life & death potions), Hunter, Cupid, Thief, Little Girl, Elder, Angel.
+     - 3 modes: Standard Werewolf, One Night Werewolf (5-min single-night bluff), and Family Mode (gentle cuddly-toy story for children: Cunning Wolves hide toys, Magician potions, going to the corner instead of dark elimination).
 
-TARGET CLUSTER TOPIC:
+TARGET CLUSTER:
 - Cluster ID: {cluster['id']}
 - Focus game(s): {cluster['focus']}
-- Core search intent & scenario: {cluster['topic']}
-- Target language: {cfg['lang_label']} (write 100% naturally in {cfg['lang_label']}; for guide_slug_suffix ONLY, use clean lowercase ASCII a-z0-9- words/pinyin).
+- Search intent & audience scenario: {cluster['topic']}
+- Language: {cfg['lang_label']} (write naturally in {cfg['lang_label']}; for blog_slug_suffix ONLY, output lowercase ASCII a-z0-9- words, using pinyin for Chinese).
 
-ANTI-THIN-CONTENT & GSC INDEXATION REQUIREMENT: Google flags generic pages as 'Crawled - currently not indexed'. Make both the Landing Page and Companion Guide unmistakably distinct and information-dense: include exact player-count thresholds, specific round-by-round timer recommendations (e.g. 45s vs 60s), concrete Werewolf role combinations (Seer/Witch/Hunter/Cupid/Bots), and scenario-specific hosting tips tailored strictly to this cluster's audience.
+ANTI-THIN-CONTENT & GEO REQUIREMENT:
+- Make the Landing Page conversion-focused (with 4 realistic interactive demo_cards matching this exact theme/mode!) AND make the Companion Blog Article a genuinely distinct, information-dense editorial guide with exact player-count rules, turn timer advice (e.g. 45s vs 60s), role combinations, and a 4-row quick-reference cheat-sheet table.
 """
 
 
 def generate_one_cluster(repo_root: Path, base_url: str, cluster: dict, state: dict) -> list[str]:
-    print(f"\n=== Génération Cluster 4 langues : {cluster['id']} ({cluster['theme']}) ===")
+    print(f"\n=== Génération Cluster + Blog (4 langues) : {cluster['id']} ({cluster['theme']}) ===")
     payloads: dict[str, LocalizedClusterPayload] = {}
     landing_paths: dict[str, str] = {}
-    guide_paths: dict[str, str] = {}
+    blog_paths: dict[str, str] = {}
 
     for lc in ("en", "fr", "es", "zh"):
         print(f"  -> Appel Gemini [{lc.upper()}]...")
         p = call_gemini_structured(build_cluster_prompt(cluster, lc), LocalizedClusterPayload)
         payloads[lc] = p
         l_slug = cluster["slugs"][lc]
-        g_slug = sanitize_ascii_slug(p.guide_slug_suffix, f"{l_slug}-guide")
+        b_slug = sanitize_ascii_slug(p.blog_slug_suffix, f"{l_slug}-guide")
         landing_paths[lc] = f"{LANG_CONFIG[lc]['landing_prefix']}/{l_slug}/"
-        guide_paths[lc] = f"{LANG_CONFIG[lc]['guide_prefix']}/{g_slug}/"
+        blog_paths[lc] = f"{LANG_CONFIG[lc]['blog_prefix']}/{b_slug}/"
 
     existing_clusters = state.get("clusters", [])
     created_urls: list[str] = []
@@ -1669,36 +1589,43 @@ def generate_one_cluster(repo_root: Path, base_url: str, cluster: dict, state: d
             p_info = prev.get("langs", {}).get(lc)
             if p_info and p_info["landing_path"] != landing_paths[lc]:
                 neighbors.append((f"🎮 {p_info['label']}", p_info["landing_path"]))
+                b_prev = p_info.get("blog_path")
+                if b_prev and len(neighbors) < 6:
+                    neighbors.append((f"📘 {p_info['blog_title'][:38]}", b_prev))
 
-        l_html = render_landing_html(
+        l_html = render_landing_from_template(
+            repo_root=repo_root,
             base_url=base_url,
             cluster_meta=cluster,
             lang=lc,
             payload=payloads[lc],
             landing_paths=landing_paths,
-            guide_path=guide_paths[lc],
-            neighbor_links=neighbors,
+            blog_path=blog_paths[lc],
+            neighbor_links=neighbors[:5],
         )
-        g_html = render_guide_html(
+        b_html = render_blog_from_template(
+            repo_root=repo_root,
             base_url=base_url,
             theme=cluster["theme"],
             lang=lc,
-            meta_title=payloads[lc].guide_meta_title,
-            meta_desc=payloads[lc].guide_meta_desc,
-            h1_title=payloads[lc].guide_h1,
-            key_takeaway=payloads[lc].guide_key_takeaway,
-            sections=payloads[lc].guide_sections,
-            faqs=payloads[lc].guide_faqs,
-            guide_paths=guide_paths,
+            meta_title=payloads[lc].blog_meta_title,
+            meta_desc=payloads[lc].blog_meta_desc,
+            h1_title=payloads[lc].blog_h1,
+            key_takeaway=payloads[lc].blog_key_takeaway,
+            sections=payloads[lc].blog_sections,
+            cheatsheet_h2=payloads[lc].blog_cheatsheet_h2,
+            cheatsheet_rows=payloads[lc].blog_cheatsheet_rows,
+            faqs=payloads[lc].blog_faqs,
+            blog_paths=blog_paths,
             parent_landing_path=landing_paths[lc],
             parent_landing_label=payloads[lc].card_summary_label,
-            neighbor_links=neighbors,
+            neighbor_links=neighbors[:5],
         )
 
         atomic_write(repo_root / landing_paths[lc].strip("/") / "index.html", l_html)
-        atomic_write(repo_root / guide_paths[lc].strip("/") / "index.html", g_html)
+        atomic_write(repo_root / blog_paths[lc].strip("/") / "index.html", b_html)
         created_urls.append(f"{base_url}{landing_paths[lc]}")
-        created_urls.append(f"{base_url}{guide_paths[lc]}")
+        created_urls.append(f"{base_url}{blog_paths[lc]}")
 
     record = {
         "id": cluster["id"],
@@ -1713,10 +1640,10 @@ def generate_one_cluster(repo_root: Path, base_url: str, cluster: dict, state: d
                 "meta_desc": payloads[lc].landing_meta_desc,
                 "landing_path": landing_paths[lc],
                 "landing_url": f"{base_url}{landing_paths[lc]}",
-                "guide_title": payloads[lc].guide_h1,
-                "guide_desc": payloads[lc].guide_meta_desc,
-                "guide_path": guide_paths[lc],
-                "guide_url": f"{base_url}{guide_paths[lc]}",
+                "blog_title": payloads[lc].blog_h1,
+                "blog_desc": payloads[lc].blog_meta_desc,
+                "blog_path": blog_paths[lc],
+                "blog_url": f"{base_url}{blog_paths[lc]}",
             }
             for lc in ("en", "fr", "es", "zh")
         },
@@ -1726,12 +1653,12 @@ def generate_one_cluster(repo_root: Path, base_url: str, cluster: dict, state: d
     return created_urls
 
 
-def generate_one_extra_guide_round(repo_root: Path, base_url: str, state: dict) -> list[str]:
-    done_keys = {e.get("key") for e in state.get("extra_guides", [])}
+def generate_one_extra_blog_round(repo_root: Path, base_url: str, state: dict) -> list[str]:
+    done_keys = {e.get("key") for e in state.get("extra_blogs", [])}
     target_cluster = None
     target_angle = None
 
-    for angle_id, angle_desc in CONTINUOUS_GUIDE_ANGLES:
+    for angle_id, angle_desc in CONTINUOUS_BLOG_ANGLES:
         for cl in state.get("clusters", []):
             k = f"{cl['id']}::{angle_id}"
             if k not in done_keys:
@@ -1742,58 +1669,61 @@ def generate_one_extra_guide_round(repo_root: Path, base_url: str, state: dict) 
             break
 
     if not target_cluster or not target_angle:
-        print("[Mode Croisière] Tous les angles éditoriaux longue traîne ont été publiés.")
+        print("[Mode Blog Continu] Tous les articles longue traîne ont été publiés.")
         return []
 
     angle_id, angle_desc = target_angle
     roadmap_item = next((x for x in CLUSTERS_ROADMAP if x["id"] == target_cluster["id"]), CLUSTERS_ROADMAP[0])
-    print(f"\n=== Guide Longue Traîne 4 langues : {target_cluster['id']} [{angle_id}] ===")
+    print(f"\n=== Blog Continu 4 langues : {target_cluster['id']} [{angle_id}] ===")
 
-    payloads: dict[str, ExtraGuidePayload] = {}
-    guide_paths: dict[str, str] = {}
+    payloads: dict[str, ExtraBlogPayload] = {}
+    blog_paths: dict[str, str] = {}
 
     for lc in ("en", "fr", "es", "zh"):
         cfg = LANG_CONFIG[lc]
-        prompt = f"""Write an advanced, non-duplicative long-tail party game guide in {cfg['lang_label']} for Whoops! (https://www.playwhoops.com).
-Base topic: {roadmap_item['topic']}
-Specific editorial angle to cover deeply: {angle_desc}
-Include concrete role setups, round pacing, or remote video facilitation tips. For guide_slug ONLY, output lowercase ASCII a-z0-9- (use pinyin for Chinese)."""
-        p = call_gemini_structured(prompt, ExtraGuidePayload)
+        prompt = f"""Write an original, deeply tactical long-tail blog article in {cfg['lang_label']} for the Whoops! Blog (https://www.playwhoops.com).
+Parent topic: {roadmap_item['topic']}
+Specific editorial angle: {angle_desc}
+Include exact player counts, role/timer tweaks, and a 4-row quick-reference cheat-sheet table. For blog_slug ONLY, output lowercase ASCII a-z0-9- (use pinyin for Chinese)."""
+        p = call_gemini_structured(prompt, ExtraBlogPayload)
         payloads[lc] = p
-        slug = sanitize_ascii_slug(p.guide_slug, f"{target_cluster['id']}-{angle_id}")
-        guide_paths[lc] = f"{cfg['guide_prefix']}/{slug}/"
+        slug = sanitize_ascii_slug(p.blog_slug, f"{target_cluster['id']}-{angle_id}")
+        blog_paths[lc] = f"{cfg['blog_prefix']}/{slug}/"
 
     created_urls: list[str] = []
     for lc in ("en", "fr", "es", "zh"):
         p_info = target_cluster["langs"][lc]
-        g_html = render_guide_html(
+        b_html = render_blog_from_template(
+            repo_root=repo_root,
             base_url=base_url,
             theme=target_cluster.get("theme", "day"),
             lang=lc,
-            meta_title=payloads[lc].guide_meta_title,
-            meta_desc=payloads[lc].guide_meta_desc,
-            h1_title=payloads[lc].guide_h1,
-            key_takeaway=payloads[lc].guide_key_takeaway,
-            sections=payloads[lc].guide_sections,
-            faqs=payloads[lc].guide_faqs,
-            guide_paths=guide_paths,
+            meta_title=payloads[lc].blog_meta_title,
+            meta_desc=payloads[lc].blog_meta_desc,
+            h1_title=payloads[lc].blog_h1,
+            key_takeaway=payloads[lc].blog_key_takeaway,
+            sections=payloads[lc].blog_sections,
+            cheatsheet_h2=payloads[lc].blog_cheatsheet_h2,
+            cheatsheet_rows=payloads[lc].blog_cheatsheet_rows,
+            faqs=payloads[lc].blog_faqs,
+            blog_paths=blog_paths,
             parent_landing_path=p_info["landing_path"],
             parent_landing_label=p_info["label"],
-            neighbor_links=[],
+            neighbor_links=[(f"📘 {p_info['blog_title'][:40]}", p_info["blog_path"])],
         )
-        atomic_write(repo_root / guide_paths[lc].strip("/") / "index.html", g_html)
-        created_urls.append(f"{base_url}{guide_paths[lc]}")
+        atomic_write(repo_root / blog_paths[lc].strip("/") / "index.html", b_html)
+        created_urls.append(f"{base_url}{blog_paths[lc]}")
 
-    state.setdefault("extra_guides", []).append({
+    state.setdefault("extra_blogs", []).append({
         "key": f"{target_cluster['id']}::{angle_id}",
         "cluster_id": target_cluster["id"],
         "updated_at": date.today().isoformat(),
         "langs": {
             lc: {
-                "guide_title": payloads[lc].guide_h1,
-                "guide_desc": payloads[lc].guide_meta_desc,
-                "guide_path": guide_paths[lc],
-                "guide_url": f"{base_url}{guide_paths[lc]}",
+                "blog_title": payloads[lc].blog_h1,
+                "blog_desc": payloads[lc].blog_meta_desc,
+                "blog_path": blog_paths[lc],
+                "blog_url": f"{base_url}{blog_paths[lc]}",
             }
             for lc in ("en", "fr", "es", "zh")
         },
@@ -1817,7 +1747,7 @@ def run_pings_only(repo_root: Path):
         print(f"[Ping] Vérification mise en ligne HTTP 200 sur {check_url}...")
         for _ in range(12):
             try:
-                req = urllib.request.Request(check_url, headers={"User-Agent": "PlayWhoops-SEO-Bot/1.0"})
+                req = urllib.request.Request(check_url, headers={"User-Agent": "PlayWhoops-SEO-Bot/2.0"})
                 with urllib.request.urlopen(req, timeout=10) as r:
                     if r.status == 200:
                         break
@@ -1843,7 +1773,6 @@ def run_pings_only(repo_root: Path):
         except Exception as exc:
             print(f"[IndexNow] Info: {exc}")
 
-    # WebSub notification for sitemap
     try:
         data = urllib.parse.urlencode({"hub.mode": "publish", "hub.url": f"{base_url}/sitemap.xml"}).encode("utf-8")
         req = urllib.request.Request("https://pubsubhubbub.appspot.com/", data=data, method="POST")
@@ -1859,38 +1788,42 @@ def main():
         run_pings_only(repo_root)
         return
 
+    for req_tpl in (SEO_TEMPLATE_FILE, BLOG_TEMPLATE_FILE):
+        if not (repo_root / req_tpl).is_file():
+            raise FileNotFoundError(f"Template manquant à la racine du dépôt : {req_tpl}")
+
     base_url = detect_canonical_base(repo_root)
     ensure_indexnow_key_file(repo_root, base_url)
 
-    state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.is_file() else {"clusters": [], "extra_guides": []}
+    state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.is_file() else {"clusters": [], "extra_blogs": []}
     runs_count = int(os.environ.get("RUNS_COUNT", "1") or "1")
     force_ids = [s.strip() for s in os.environ.get("FORCE_REFRESH_NICHE", "").split(",") if s.strip()]
 
     done_ids = {c.get("id") for c in state.get("clusters", [])}
-    queue_Urls: list[str] = []
+    queue_urls: list[str] = []
 
     if force_ids:
         targets = [c for c in CLUSTERS_ROADMAP if c["id"] in force_ids or any(s in force_ids for s in c["slugs"].values())]
         for cl in targets:
-            queue_Urls.extend(generate_one_cluster(repo_root, base_url, cl, state))
+            queue_urls.extend(generate_one_cluster(repo_root, base_url, cl, state))
     else:
         pending = [c for c in CLUSTERS_ROADMAP if c["id"] not in done_ids]
         for _ in range(max(0, runs_count)):
             if pending:
                 nxt = pending.pop(0)
-                queue_Urls.extend(generate_one_cluster(repo_root, base_url, nxt, state))
+                queue_urls.extend(generate_one_cluster(repo_root, base_url, nxt, state))
             else:
-                queue_Urls.extend(generate_one_extra_guide_round(repo_root, base_url, state))
+                queue_urls.extend(generate_one_extra_blog_round(repo_root, base_url, state))
 
     hub_urls = rebuild_all_hubs(repo_root, base_url, state)
-    queue_Urls.extend(hub_urls)
+    queue_urls.extend(hub_urls)
 
     state["last_run_date"] = date.today().isoformat()
     atomic_write(STATE_FILE, json.dumps(state, indent=2, ensure_ascii=False))
 
-    merged = list(dict.fromkeys(queue_Urls))
+    merged = list(dict.fromkeys(queue_urls))
     TMP_INDEXNOW_QUEUE.write_text(json.dumps(merged, ensure_ascii=False), encoding="utf-8")
-    print(f"\n[PlayWhoops SEO Agent] Terminé : {len(merged)} URLs générées/mises à jour.")
+    print(f"\n[PlayWhoops SEO & Blog Agent v2.0] Terminé : {len(merged)} URLs générées/mises à jour.")
 
 
 if __name__ == "__main__":
