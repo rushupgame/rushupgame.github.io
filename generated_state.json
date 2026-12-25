@@ -1,0 +1,60 @@
+{
+  "gsc_quota_date": "2026-12-25",
+  "gsc_quota_count": 1,
+  "clusters": [
+    {
+      "id": "new-years-eve-party-countdown-games",
+      "theme": "night",
+      "focus": "both",
+      "legacy_fr_html": "",
+      "updated_at": "2026-12-25",
+      "langs": {
+        "en": {
+          "label": "New Year's Eve Games",
+          "h1": "Epic New Year's Eve Party Games Before the Midnight Countdown",
+          "meta_desc": "Electrify your New Year's Eve party before midnight! Play Whoops! and Werewolf right in your phone's browser with 4 to 16 guests. No apps or cleanup.",
+          "landing_path": "/games/new-years-eve-party-games-for-groups/",
+          "landing_url": "https://www.playwhoops.com/games/new-years-eve-party-games-for-groups/",
+          "blog_title": "The Ultimate New Year's Eve Countdown Game Guide: From Drinks to Midnight",
+          "blog_desc": "Host the ultimate New Year's Eve countdown with fast browser party games. Step-by-step setups, timer pacing, and role combos for 4 to 16 players.",
+          "blog_path": "/blog/new-years-eve-party-countdown-games/",
+          "blog_url": "https://www.playwhoops.com/blog/new-years-eve-party-countdown-games/"
+        },
+        "fr": {
+          "label": "Jeux Réveillon Nouvel An",
+          "h1": "Les Meilleurs Jeux de Soirée pour le Réveillon du Nouvel An",
+          "meta_desc": "Animez votre réveillon du 31 décembre avec nos jeux festifs gratuits sur navigateur. Mimes, devinettes ou Loup-Garou : zéro appli, ambiance garantie !",
+          "landing_path": "/fr/jeux/jeux-soiree-nouvel-an-reveillon/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/jeux-soiree-nouvel-an-reveillon/",
+          "blog_title": "Le Guide Ultime des Jeux de Soirée pour Dynamiser le Réveillon du Nouvel An",
+          "blog_desc": "Découvrez comment orchestrer vos jeux de réveillon du Nouvel An : configurations de 4 à 16 joueurs, chrono idéal et astuces pour une soirée inoubliable.",
+          "blog_path": "/fr/blog/jeux-soiree-nouvel-an-reveillon-minuit/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/jeux-soiree-nouvel-an-reveillon-minuit/"
+        },
+        "es": {
+          "label": "Juegos Fin de Año",
+          "h1": "Juegos de Nochevieja para jugar antes de las uvas",
+          "meta_desc": "Anima tu fiesta de Fin de Año con juegos de mímica y deducción en el navegador. Para 4 a 16 jugadores, sin apps, sin registros y sin anuncios.",
+          "landing_path": "/es/juegos/juegos-nochevieja-ano-nuevo-amigos/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/juegos-nochevieja-ano-nuevo-amigos/",
+          "blog_title": "Guía de juegos de Nochevieja: dinámicas sin pausas antes de medianoche",
+          "blog_desc": "Descubre cómo organizar juegos rápidos antes de las uvas de Nochevieja para grupos de 4 a 16 personas. Sin descargas, sin esperas y sin anuncios.",
+          "blog_path": "/es/blog/juegos-fiesta-nochevieja-cuenta-atras/",
+          "blog_url": "https://www.playwhoops.com/es/blog/juegos-fiesta-nochevieja-cuenta-atras/"
+        },
+        "zh": {
+          "label": "跨年派对游戏",
+          "h1": "2025跨年夜派对游戏：免下载4-16人互动热场与倒计时游戏",
+          "meta_desc": "跨年夜聚会不知玩什么？Whoops! 带来零广告、免下载的线上与单手机跨年派对游戏！包含三轮递进式比划猜词与AI语音法官狼人杀，支持4至16人同步联机或单手机传递。无需道具与整理，一键在手机浏览器打开即可让全场爆笑连连，轻松把除夕与跨年夜倒计时气氛推向最高潮！",
+          "landing_path": "/zh/games/kuanian-paidui-daojishi-youxi/",
+          "landing_url": "https://www.playwhoops.com/zh/games/kuanian-paidui-daojishi-youxi/",
+          "blog_title": "2025跨年派对游戏终极指南：4至16人免准备热场与零点倒计时玩法全解析",
+          "blog_desc": "跨年夜聚会不知道玩什么？本指南为你精选无需下载与实体道具的跨年派对游戏方案！从单手机传递的三轮递进比划猜词，到支持智能AI补位与合成语音法官的狼人杀模式，针对4到16人不同规模提供最详细的轮次计时、语音比划技巧与角色配置建议。无需繁琐清理，轻松让全场亲友在倒计时前彻底嗨翻！",
+          "blog_path": "/zh/blog/new-years-eve-party-countdown-games/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/new-years-eve-party-countdown-games/"
+        }
+      }
+    }
+  ],
+  "last_run_date": "2026-12-25"
+}
