@@ -1,1 +1,90 @@
+name: PlayWhoops Autonomous SEO & Blog Agent
 
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'agent_seo.py'
+      - 'seo_template.html'
+      - 'blog_template.html'
+      - '.github/workflows/seo_agent.yml'
+  schedule:
+    - cron: '17 */4 * * *'
+  workflow_dispatch:
+    inputs:
+      runs_count:
+        description: 'auto (3 clusters/jour en phase Fetes+Legacy, puis 2/jour, puis blog continu), ou 0 pour correcteur GSC seul'
+        required: false
+        default: 'auto'
+      force_refresh_niche:
+        description: 'Optionnel : forcer un cluster precis (ex: werewolf-online-free-browser)'
+        required: false
+        default: ''
+      daily_guard:
+        description: 'Gere automatiquement par gsc_fixer.py (compatibilite Google Apps Script)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playwhoops-seo-agent
+  cancel-in-progress: false
+
+jobs:
+  autonomous-seo-and-blog:
+    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'feat(seo):')
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Récupérer le dépôt complet (avec historique Git pour le sitemap)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installer les dépendances Python (Gemini SDK & Pydantic)
+        run: pip install --prefer-binary --quiet google-genai pydantic
+
+      - name: Réguler le budget de crawl Google (Pre-Check GSC)
+        env:
+          RAW_RUNS_COUNT: ${{ github.event.inputs.runs_count }}
+          FORCE_REFRESH_NICHE: ${{ github.event.inputs.force_refresh_niche }}
+        run: python gsc_fixer.py --pre-check
+
+      - name: Générer Landing Pages + Articles de Blog (EN, FR, ES, ZH) via Gemini
+        if: env.SKIP_SEO_GEN != 'true' && env.SMART_RUNS_COUNT != '0'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          RUNS_COUNT: ${{ env.SMART_RUNS_COUNT }}
+          FORCE_REFRESH_NICHE: ${{ github.event.inputs.force_refresh_niche }}
+        run: python agent_seo.py
+
+      - name: Corriger les balises GSC (Canonicals, Hreflang, Maillage Accueils, Legacy FR & Sitemap)
+        if: env.SKIP_SEO_GEN != 'true'
+        run: python gsc_fixer.py
+
+      - name: Publier sur GitHub Pages
+        id: publish
+        run: |
+          git config user.name "PlayWhoops SEO Bot"
+          git config user.email "bot@playwhoops.com"
+          git add -A
+          if ! git diff --staged --quiet; then
+            git commit -m "feat(seo): generation autonome pages + blog EN/FR/ES/ZH & sitemap GSC"
+            git pull --rebase -X theirs origin main
+            git push origin main
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Vérifier HTTP 200 en direct puis notifier IndexNow + Google WebSub
+        if: steps.publish.outputs.pushed == 'true'
+        run: python agent_seo.py --ping-only
