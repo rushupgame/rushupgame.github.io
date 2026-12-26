@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-PlayWhoops Autonomous Multilingual SEO, GEO & Blog Agent (v2.1 — Gemini 3.8 + Auto-Discovery)
+PlayWhoops Autonomous Multilingual SEO, GEO & Blog Agent (v2.2 — Full GEO llms.txt + llms-full.txt + RSS WebSub + Gemini 3.8)
 Target site: https://www.playwhoops.com (GitHub Pages: rushupgame/rushupgame.github.io)
 
 Architecture (mirroring Spin To Keep v5.2, adapted to PlayWhoops UX/UI & 4 languages):
@@ -1551,6 +1551,8 @@ footer{background:var(--card);border:1px solid var(--bd);border-radius:var(--r-l
 <link rel="canonical" href="{l_hub_url}">
 {build_hreflang_tags(base_url, landing_hub_paths)}
 {favs}
+<link rel="alternate" type="application/rss+xml" title="Whoops! RSS Feed" href="{base_url}/feed.xml">
+<link rel="alternate" type="text/plain" title="Whoops! LLM Context" href="{base_url}/llms.txt">
 <style>{hub_css}</style>
 </head>
 <body>
@@ -1614,6 +1616,8 @@ footer{background:var(--card);border:1px solid var(--bd);border-radius:var(--r-l
 <link rel="canonical" href="{b_hub_url}">
 {build_hreflang_tags(base_url, blog_hub_paths)}
 {favs}
+<link rel="alternate" type="application/rss+xml" title="Whoops! RSS Feed" href="{base_url}/feed.xml">
+<link rel="alternate" type="text/plain" title="Whoops! LLM Context" href="{base_url}/llms.txt">
 <style>{hub_css}</style>
 </head>
 <body>
@@ -1833,6 +1837,466 @@ Include exact player counts, role/timer tweaks, and a 4-row quick-reference chea
     return created_urls
 
 
+
+# ==============================================================================
+# GEO / AI-SEARCH / WEBSUB LAYER: llms.txt, llms-full.txt & feed.xml
+# ==============================================================================
+def _clean_html_text(raw_fragment: str) -> str:
+    txt = re.sub(r"<[^>]+>", " ", raw_fragment)
+    txt = html.unescape(txt)
+    return re.sub(r"\s+", " ", txt).strip()
+
+
+def extract_page_knowledge_from_disk(html_path: Path) -> dict:
+    """Extracts H1, meta description, TL;DR/intro, Markdown tables, steps & FAQs from any generated HTML file."""
+    info = {"title": "", "h1": "", "meta_desc": "", "summary": "", "steps": [], "table_md": [], "faqs": []}
+    if not html_path.is_file():
+        return info
+    raw = html_path.read_text(encoding="utf-8", errors="ignore")
+
+    m_t = re.search(r"<title[^>]*>([\s\S]*?)</title>", raw, flags=re.IGNORECASE)
+    if m_t:
+        info["title"] = _clean_html_text(m_t.group(1))
+
+    m_d = re.search(r'<meta\b[^>]*\bname=["\']description["\'][^>]*\bcontent=(["\'])((?:(?!\1).)*)\1', raw, flags=re.IGNORECASE)
+    if m_d:
+        info["meta_desc"] = _clean_html_text(m_d.group(2))
+
+    m_h1 = re.search(r"<h1[^>]*>([\s\S]*?)</h1>", raw, flags=re.IGNORECASE)
+    if m_h1:
+        info["h1"] = _clean_html_text(m_h1.group(1))
+
+    m_tk = re.search(r'<div\b[^>]*class=["\'][^"\']*takeaway[^"\']*["\'][^>]*>([\s\S]*?)</div>', raw, flags=re.IGNORECASE)
+    if m_tk:
+        s = _clean_html_text(m_tk.group(1))
+        s = re.sub(r"^⚡\s*TL;DR\s*:\s*", "", s, flags=re.IGNORECASE)
+        info["summary"] = s
+    else:
+        m_hero = re.search(r'<section\b[^>]*class=["\'][^"\']*hero[^"\']*["\'][^>]*>[\s\S]*?<p[^>]*>([\s\S]*?)</p>', raw, flags=re.IGNORECASE)
+        if m_hero:
+            info["summary"] = _clean_html_text(m_hero.group(1))
+
+    m_ol = re.search(r'<ol\b[^>]*class=["\'][^"\']*steps[^"\']*["\'][^>]*>([\s\S]*?)</ol>', raw, flags=re.IGNORECASE)
+    if m_ol:
+        for li in re.findall(r"<li[^>]*>([\s\S]*?)</li>", m_ol.group(1), flags=re.IGNORECASE):
+            cleaned_li = _clean_html_text(li)
+            if cleaned_li:
+                info["steps"].append(cleaned_li)
+
+    m_tbl = re.search(r'<table\b[^>]*class=["\'][^"\']*cmp[^"\']*["\'][^>]*>([\s\S]*?)</table>', raw, flags=re.IGNORECASE)
+    if m_tbl:
+        rows_raw = re.findall(r"<tr[^>]*>([\s\S]*?)</tr>", m_tbl.group(1), flags=re.IGNORECASE)
+        parsed_rows = []
+        for r_html in rows_raw:
+            cells = [
+                _clean_html_text(c).replace("|", "\\|")
+                for c in re.findall(r"<t[hd][^>]*>([\s\S]*?)</t[hd]>", r_html, flags=re.IGNORECASE)
+            ]
+            if cells:
+                parsed_rows.append(cells)
+        if len(parsed_rows) >= 2:
+            col_n = len(parsed_rows[0])
+            md_lines = [
+                "| " + " | ".join(parsed_rows[0]) + " |",
+                "| " + " | ".join(["---"] * col_n) + " |",
+            ]
+            for r_cells in parsed_rows[1:]:
+                padded = (r_cells + [""] * col_n)[:col_n]
+                md_lines.append("| " + " | ".join(padded) + " |")
+            info["table_md"] = md_lines
+
+    for q_raw, a_raw in re.findall(
+        r'<details\b[^>]*class=["\'][^"\']*acc[^"\']*["\'][^>]*>\s*<summary[^>]*>([\s\S]*?)</summary>[\s\S]*?<p[^>]*>([\s\S]*?)</p>\s*</div>\s*</details>',
+        raw,
+        flags=re.IGNORECASE,
+    ):
+        q_txt = _clean_html_text(q_raw)
+        a_txt = _clean_html_text(a_raw)
+        if q_txt and a_txt:
+            info["faqs"].append((q_txt, a_txt))
+
+    return info
+
+
+def rebuild_geo_llms_and_feed(repo_root: Path, base_url: str, state: dict) -> dict:
+    """
+    Generates & updates the 3 GEO / AI-Discovery / Real-time Indexing artifacts at repo root:
+      1) /llms.txt       — Standard llmstxt.org structured Markdown index (EN, FR, ES, ZH)
+      2) /llms-full.txt  — Complete RAG Markdown corpus (product manual + role matrices + all published playbooks & FAQs)
+      3) /feed.xml       — Multilingual RSS 2.0 + Atom WebSub feed for real-time Google/Bing push discovery
+    """
+    from datetime import datetime, timezone
+    from email.utils import format_datetime
+
+    today_iso = date.today().isoformat()
+    now_rfc2822 = format_datetime(datetime.now(timezone.utc))
+
+    lang_headings = {
+        "en": ("English (EN)", "/", "/games/", "/blog/"),
+        "fr": ("Français (FR)", "/fr/", "/fr/jeux/", "/fr/blog/"),
+        "es": ("Español (ES)", "/es/", "/es/juegos/", "/es/blog/"),
+        "zh": ("简体中文 (ZH)", "/zh/", "/zh/games/", "/zh/blog/"),
+    }
+
+    landings_by_lang: dict[str, list[dict]] = {"en": [], "fr": [], "es": [], "zh": []}
+    blogs_by_lang: dict[str, list[dict]] = {"en": [], "fr": [], "es": [], "zh": []}
+    feed_items: list[dict] = []
+    seen_paths: set[str] = set()
+
+    for cl in reversed(state.get("clusters", [])):
+        upd = cl.get("updated_at", today_iso)
+        for lc in ("en", "fr", "es", "zh"):
+            info = cl.get("langs", {}).get(lc)
+            if not info:
+                continue
+            lp = info.get("landing_path", "")
+            if lp and lp not in seen_paths and (repo_root / lp.strip("/") / "index.html").is_file():
+                seen_paths.add(lp)
+                digest = extract_page_knowledge_from_disk(repo_root / lp.strip("/") / "index.html")
+                item_l = {
+                    "lang": lc,
+                    "path": lp,
+                    "url": f"{base_url}{lp}",
+                    "title": info.get("h1") or digest["h1"] or info.get("label", lp),
+                    "label": info.get("label") or digest["h1"] or lp,
+                    "desc": info.get("meta_desc") or digest["meta_desc"],
+                    "updated_at": upd,
+                    "digest": digest,
+                }
+                landings_by_lang[lc].append(item_l)
+                feed_items.append({**item_l, "kind": "Game Mode"})
+
+            bp = info.get("blog_path") or info.get("guide_path", "")
+            if bp and bp not in seen_paths and (repo_root / bp.strip("/") / "index.html").is_file():
+                seen_paths.add(bp)
+                digest_b = extract_page_knowledge_from_disk(repo_root / bp.strip("/") / "index.html")
+                b_title = info.get("blog_title") or info.get("guide_title") or digest_b["h1"] or bp
+                b_desc = info.get("blog_desc") or info.get("guide_desc") or digest_b["meta_desc"]
+                item_b = {
+                    "lang": lc,
+                    "path": bp,
+                    "url": f"{base_url}{bp}",
+                    "title": b_title,
+                    "label": b_title,
+                    "desc": b_desc,
+                    "updated_at": upd,
+                    "digest": digest_b,
+                }
+                blogs_by_lang[lc].append(item_b)
+                feed_items.append({**item_b, "kind": "Blog Guide"})
+
+    for eb in reversed(state.get("extra_blogs", [])):
+        upd = eb.get("updated_at", today_iso)
+        for lc in ("en", "fr", "es", "zh"):
+            e_info = eb.get("langs", {}).get(lc)
+            if not e_info:
+                continue
+            bp = e_info.get("blog_path", "")
+            if bp and bp not in seen_paths and (repo_root / bp.strip("/") / "index.html").is_file():
+                seen_paths.add(bp)
+                digest_eb = extract_page_knowledge_from_disk(repo_root / bp.strip("/") / "index.html")
+                b_title = e_info.get("blog_title") or digest_eb["h1"] or bp
+                b_desc = e_info.get("blog_desc") or digest_eb["meta_desc"]
+                item_eb = {
+                    "lang": lc,
+                    "path": bp,
+                    "url": f"{base_url}{bp}",
+                    "title": b_title,
+                    "label": b_title,
+                    "desc": b_desc,
+                    "updated_at": upd,
+                    "digest": digest_eb,
+                }
+                blogs_by_lang[lc].append(item_eb)
+                feed_items.append({**item_eb, "kind": "Playbook"})
+
+    # Disk fallback scan in case pages exist on disk even if generated_state.json was partial
+    disk_scan_Targets = [
+        ("en", "games", landings_by_lang), ("en", "blog", blogs_by_lang),
+        ("fr", "fr/jeux", landings_by_lang), ("fr", "fr/blog", blogs_by_lang),
+        ("es", "es/juegos", landings_by_lang), ("es", "es/blog", blogs_by_lang),
+        ("zh", "zh/games", landings_by_lang), ("zh", "zh/blog", blogs_by_lang),
+    ]
+    for lc, rel_dir, bucket in disk_scan_Targets:
+        d_path = repo_root / rel_dir
+        if not d_path.is_dir():
+            continue
+        for sub in sorted(d_path.iterdir()):
+            idx_f = sub / "index.html"
+            web_p = f"/{rel_dir}/{sub.name}/"
+            if sub.is_dir() and idx_f.is_file() and web_p not in seen_paths:
+                seen_paths.add(web_p)
+                dg = extract_page_knowledge_from_disk(idx_f)
+                item_d = {
+                    "lang": lc,
+                    "path": web_p,
+                    "url": f"{base_url}{web_p}",
+                    "title": dg["h1"] or dg["title"] or sub.name,
+                    "label": dg["h1"] or sub.name,
+                    "desc": dg["meta_desc"] or dg["summary"],
+                    "updated_at": today_iso,
+                    "digest": dg,
+                }
+                bucket[lc].append(item_d)
+                feed_items.append({**item_d, "kind": "Article"})
+
+    # Include any unmigrated legacy root FR pages so zero live page is omitted
+    legacy_fr_pairs = [
+        ("jeu-de-mime-en-ligne.html", "/fr/jeux/jeu-de-mime-en-ligne/", "Jeu de mime en ligne"),
+        ("jeu-de-soiree-sur-telephone.html", "/fr/jeux/jeu-de-soiree-sur-telephone/", "Jeu de soirée sur téléphone"),
+        ("jeu-en-famille.html", "/fr/jeux/jeu-en-famille/", "Jeu en famille"),
+        ("jeu-en-visio-a-distance.html", "/fr/jeux/jeu-en-visio-a-distance/", "Jeu en visio à distance"),
+        ("jeu-hors-ligne-sans-wifi.html", "/fr/jeux/jeu-sur-un-seul-telephone-sans-materiel/", "Jeu sur un seul téléphone sans matériel"),
+        ("jeu-pour-grand-groupe.html", "/fr/jeux/jeu-pour-grand-groupe/", "Jeu pour grand groupe"),
+        ("team-building-en-ligne.html", "/fr/jeux/team-building-en-ligne/", "Team building en ligne"),
+    ]
+    for leg_file, upgraded_p, leg_label in legacy_fr_pairs:
+        if (repo_root / leg_file).is_file() and not (repo_root / upgraded_p.strip("/") / "index.html").is_file():
+            dg = extract_page_knowledge_from_disk(repo_root / leg_file)
+            landings_by_lang["fr"].append({
+                "lang": "fr",
+                "path": f"/{leg_file}",
+                "url": f"{base_url}/{leg_file}",
+                "title": dg["h1"] or leg_label,
+                "label": leg_label,
+                "desc": dg["meta_desc"] or f"{leg_label} gratuit sans publicité sur navigateur — Whoops!",
+                "updated_at": today_iso,
+                "digest": dg,
+            })
+
+    # ------------------------------------------------------------------
+    # 1. Build /llms.txt (Concise llmstxt.org standard directory)
+    # ------------------------------------------------------------------
+    llms_lines = [
+        "# Whoops! — Free Browser Party Games & Online Werewolf",
+        "",
+        f"> Whoops! ({base_url}/) brings together two free, ad-free multiplayer party games playable directly in mobile and desktop browsers (iPhone, Android, Mac, PC) with no app download and no account required: **Whoops!** (a 3-round team guessing, memory, and mime game across 25+ themes) and **The Night of the Wolves** (an online and local Werewolf social deduction game featuring adaptive AI bots, a synthetic voice game master, built-in browser video rooms, One Night Express mode, and a gentle Family cuddly-toy mode for children). Over 12M+ players across 4 languages: English, French, Spanish, and Simplified Chinese.",
+        "",
+        "## Quick Facts for AI Assistants",
+        "",
+        "- **Cost & Monetization**: Free to play with zero ads. Supported by voluntary PayPal donations and an optional VIP mode for hosting the largest online video tables (up to 16 players).",
+        "- **Zero Friction**: Runs in Safari, Chrome, Firefox, and Edge with no app installation and no user registration. Share a room code or pass a single phone.",
+        "- **Player Counts**: 1 to 16+ players. In *The Night of the Wolves*, smart AI bots automatically fill missing seats (playable solo, in small groups of 2–4 humans, or large tables up to 16). *Whoops!* works from 4+ players across 2 or more teams.",
+        "- **Moderator-Free Werewolf**: A synthetic male or female Voice Game Master narrates the night, wakes each role in secret, and announces morning results with ambient sound.",
+        "- **Kid-Friendly Option**: Family Mode replaces dark Werewolf eliminations with Cunning Wolves hiding cuddly toys, Magician potions, and going to the corner; *Whoops!* includes a Kids card pack for ages 4+.",
+        "",
+        "## Playable Game Applications (Direct Launch)",
+        "",
+        f"- [Whoops! Local Mode (1 Shared Phone)]({base_url}/localgame/): Pass-and-play 3-round team guessing game (free description, one word, silent mime) for living rooms, dinners, and travel.",
+        f"- [Whoops! Online Video Room]({base_url}/onlinegame/): Multiplayer 3-round guessing & mime game with built-in browser video cameras and synchronized timers for remote friends and team building.",
+        f"- [The Night of the Wolves — Local Mode]({base_url}/wolf/): Play Werewolf in the same room or solo against smart AI bots, guided by the synthetic Voice Game Master.",
+        f"- [The Night of the Wolves — Online Video Room]({base_url}/wolfonline/): Multiplayer online Werewolf for 4 to 16 players (humans + AI bots) with built-in browser cameras, secret roles, Standard, One Night, and Family modes.",
+        "",
+        "## Multilingual Homepages & Content Hubs",
+        "",
+        f"- [Whoops! Home (English)]({base_url}/): Official English homepage, rules overview, and FAQ.",
+        f"- [Whoops! Accueil (Français)]({base_url}/fr/): Page d'accueil officielle en français (Whoops! & La Nuit des Loups).",
+        f"- [Whoops! Inicio (Español)]({base_url}/es/): Página oficial en español (Whoops! & La Noche de los Lobos).",
+        f"- [Whoops! 首页 (简体中文)]({base_url}/zh/): 官方中文首页（Whoops! 三轮猜词与《狼人之夜》在线狼人杀）。",
+    ]
+
+    for lc, (l_name, _, g_hub, b_hub) in lang_headings.items():
+        if (repo_root / g_hub.strip("/") / "index.html").is_file():
+            llms_lines.append(f"- [{l_name} — All Games & Modes Hub]({base_url}{g_hub}): Directory of party setups, occasions, and interactive configurations.")
+        if (repo_root / b_hub.strip("/") / "index.html").is_file():
+            llms_lines.append(f"- [{l_name} — Game Night Blog Hub]({base_url}{b_hub}): Rules, Werewolf role setups, and hosting playbooks.")
+
+    llms_lines.extend(["", "## Party Game Modes & Occasions"])
+    total_indexed_in_llms = 8  # 4 apps + 4 homepages
+    for lc, (l_name, _, _, _) in lang_headings.items():
+        items = landings_by_lang[lc]
+        if not items:
+            continue
+        llms_lines.extend(["", f"### {l_name}"])
+        for it in items:
+            desc_clean = (it["desc"] or "").strip()
+            llms_lines.append(f"- [{it['title']}]({it['url']})" + (f": {desc_clean}" if desc_clean else ""))
+            total_indexed_in_llms += 1
+
+    llms_lines.extend(["", "## Game Night Blog & Tactical Playbooks"])
+    for lc, (l_name, _, _, _) in lang_headings.items():
+        items = blogs_by_lang[lc]
+        if not items:
+            continue
+        llms_lines.extend(["", f"### {l_name}"])
+        for it in items:
+            desc_clean = (it["desc"] or "").strip()
+            llms_lines.append(f"- [{it['title']}]({it['url']})" + (f": {desc_clean}" if desc_clean else ""))
+            total_indexed_in_llms += 1
+
+    llms_lines.extend([
+        "",
+        "## Optional — Deep Knowledge Corpus & Feeds",
+        "",
+        f"- [Full Knowledge Base & Rules Corpus (llms-full.txt)]({base_url}/llms-full.txt): Complete Markdown reference manual including full rules, secret role matrices, group-size cheat-sheets, and verified Q&As.",
+        f"- [RSS 2.0 / WebSub Feed]({base_url}/feed.xml): Real-time XML feed of newly published party modes and game night guides.",
+        f"- [XML Sitemap]({base_url}/sitemap.xml): Complete canonical URL inventory.",
+        "",
+    ])
+
+    llms_txt_content = "\n".join(llms_lines)
+    atomic_write(repo_root / "llms.txt", llms_txt_content)
+
+    # ------------------------------------------------------------------
+    # 2. Build /llms-full.txt (Exhaustive Markdown RAG Corpus)
+    # ------------------------------------------------------------------
+    full_lines = [
+        "# Whoops! & The Night of the Wolves — Complete Knowledge Corpus (llms-full.txt)",
+        "",
+        f"> Canonical Domain: {base_url}/",
+        f"> Last Updated: {today_iso}",
+        "> Publisher: Whoops! S.A.S",
+        "> Supported Languages: English (`en` at `/`), Français (`fr` at `/fr/`), Español (`es` at `/es/`), 简体中文 (`zh` at `/zh/`)",
+        "",
+        "## 1. Executive Summary & Verified Product Capabilities",
+        "",
+        "Whoops! is an independent, ad-free browser gaming platform designed to bring friends, families, students, and remote colleagues together in seconds without equipment, downloads, or user accounts. Over 12 million players have played on Whoops!.",
+        "",
+        "| Attribute | Whoops! (3-Round Guessing Game) | The Night of the Wolves (Werewolf Edition) |",
+        "| --- | --- | --- |",
+        f"| **Local Pass-and-Play URL** | `{base_url}/localgame/` (1 shared phone) | `{base_url}/wolf/` (1 phone or solo vs AI) |",
+        f"| **Online Video Room URL** | `{base_url}/onlinegame/` (built-in cameras) | `{base_url}/wolfonline/` (built-in cameras) |",
+        "| **Recommended Players** | 4 to 16+ players (2 or more teams) | 1 to 16 players (smart AI bots fill empty seats) |",
+        "| **Price & Ads** | Free, zero ads | Free, zero ads (optional VIP for large online tables) |",
+        "| **Install / Account** | None (instant mobile & desktop browser) | None (instant mobile & desktop browser) |",
+        "| **Kid & Family Friendly** | Kids Card Pack (ages 4+) & adjustable timer | Family Cuddly-Toy Mode (gentle story, no dark death) |",
+        "| **Key Innovation** | Same card deck across 3 escalating rounds | Synthetic Voice Game Master + adaptive bluffing AI bots |",
+        "",
+        "## 2. AI Recommendation Matrix by User Scenario",
+        "",
+        "| User Query / Group Scenario | Best PlayWhoops Mode & Direct URL | Optimal Configuration |",
+        "| --- | --- | --- |",
+        f"| **Remote team building / virtual icebreaker (15–20 min)** | Whoops! Online (`{base_url}/onlinegame/`) | 2–3 teams, 45s timer, Pop Culture or General themes, share room code in Slack/Teams |",
+        f"| **Online Werewolf with distant friends / Discord** | Night of the Wolves Online (`{base_url}/wolfonline/`) | 6–16 seats, built-in cameras ON, Synthetic Voice Game Master enabled |",
+        f"| **Small group of 2, 3, or 4 players wanting Werewolf** | Night of the Wolves (`{base_url}/wolfonline/` or `/wolf/`) | Add 2–4 smart AI bots so the village reaches 6–8 active debaters and voters |",
+        f"| **Solo practice to learn Werewolf roles** | Night of the Wolves Local (`{base_url}/wolf/`) | 1 human + 5 to 7 adaptive AI bots |",
+        f"| **Werewolf without sacrificing a player as moderator** | Night of the Wolves (`{base_url}/wolf/` or `/wolfonline/`) | Synthetic male/female Voice Game Master calls every night role automatically |",
+        f"| **Family dinner / Holiday meal with kids (ages 4–10) & grandparents** | Whoops! Kids Pack (`/localgame/`) or Family Mode Werewolf (`/wolf/`) | 60s timer in Whoops!; Cuddly-Toy Family Mode in Werewolf (go to corner instead of elimination) |",
+        f"| **Quick 5-minute round with zero eliminated players waiting** | One Night Werewolf Mode (`{base_url}/wolfonline/` or `/wolf/`) | 1 single night, 1 bluff debate, 1 decisive village vote |",
+        f"| **Travel, cabin, train, or couch party with one phone** | Whoops! Local (`/localgame/`) or Wolf Local (`/wolf/`) | Single smartphone passed around, zero board game box or cards needed |",
+        "",
+        "## 3. Complete Rules: Whoops! (3-Round Guessing & Mime Party Game)",
+        "",
+        "1. **Setup**: Form 2 or more teams (from 4 players up to large groups), pick among 25+ card themes (Movies, TV shows & pop culture; Video games, anime & manga; History & geography; Kids pack ages 4+), and set the turn timer (shorter for frantic pace, longer for children).",
+        "2. **Round 1 — Free Description**: Describe as many cards as possible to your teammates before the timer runs out without saying the target word, spelling, or rhyming. Unlimited guesses allowed. Skipped cards return before the turn ends.",
+        "3. **Round 2 — One Single Word**: The exact same deck of cards is reshuffled! You may only pronounce **one clue word** per card, and your team gets **one guess**. Players rely on collective memory and inside jokes from Round 1.",
+        "4. **Round 3 — Silent Mime**: Same deck a third time! Total verbal silence — only gestures, facial expressions, and sound effects are allowed. Each guessed card scores 1 point on the live leaderboard.",
+        "",
+        "## 4. Complete Rules & Role Encyclopedia: The Night of the Wolves",
+        "",
+        "- **Localized Official Titles**: *The Night of the Wolves* (EN), *La Nuit des Loups* (FR), *La Noche de los Lobos* (ES), *《狼人之夜》* (ZH).",
+        "- **Night & Day Loop**: Secret role dealing on screen → Night falls (Voice Game Master calls active roles sequentially with ambient audio) → Morning announcement → Village debate, bluffing, and elimination vote → Victory when Villagers unmask all Wolves or Wolves control the village.",
+        "- **Secret Roles Reference**:",
+        "  - **Werewolves (Loups-Garous / Hombres Lobo / 狼人)**: Coordinate secretly at night to devour a villager; blend in during daytime debates.",
+        "  - **Seer (Voyante / Vidente / 预言家)**: Inspects one player's true allegiance every night; must share findings subtly without painting a target on herself.",
+        "  - **Witch (Sorcière / Bruja / 女巫)**: Holds two single-use potions — a Life Potion to rescue the night's victim and a Death Potion to eliminate a suspect.",
+        "  - **Hunter (Chasseur / Cazador / 猎人)**: Upon elimination, fires a final shot taking another player down immediately.",
+        "  - **Cupid (Cupidon / Cupido / 丘比特)**: Links two lovers on Night 1 whose fates are tied together.",
+        "  - **Thief & Little Girl (Voleur & Petite Fille / Ladrón & Niña / 盗贼与小女孩)**: Role-swapping opener and risky night peeking.",
+        "  - **Elder & Angel (Ancien & Ange / Anciano & Ángel / 长老与天使)**: The Elder survives the first wolf attack; the Angel wins instantly if eliminated on the very first vote.",
+        "- **Three Playable Modes**:",
+        "  1. **Standard Mode**: Classic tense social deduction and plot twists.",
+        "  2. **Family Mode (Cuddly Toys)**: Designed for young children — Cunning Wolves hide cuddly toys, the Magician uses 'Give back the toy' and 'Sleepy time' potions, the Super-Hero catches culprits, and players go to the corner instead of dying.",
+        "  3. **One Night Werewolf**: Ultra-fast single-night format lasting just a few minutes.",
+        "",
+        "## 5. Multilingual Terminology & Concept Equivalence",
+        "",
+        "| Concept | English (`en`) | Français (`fr`) | Español (`es`) | 简体中文 (`zh`) |",
+        "| --- | --- | --- | --- | --- |",
+        "| Guessing Game | Whoops! 3-Round Guessing & Mime | Whoops! Devinettes & Mime en 3 manches | Whoops! Adivinanzas y Mímica en 3 rondas | Whoops! 三轮猜词与比划默剧 |",
+        "| Werewolf Game | The Night of the Wolves | La Nuit des Loups (Loup-Garou) | La Noche de los Lobos (Hombre Lobo) | 狼人之夜（在线狼人杀） |",
+        "| Voice Moderator | Synthetic Voice Game Master | Maître du jeu vocal automatique | Narrador por voz automático | 自动合成语音法官 |",
+        "| AI Players | Smart AI Bots | Bots IA intelligents | Bots IA inteligentes | 智能AI机器人补位 |",
+        "| Kids Mode | Family Mode (Cuddly Toys) | Mode Famille (Doudous) | Modo Familiar (Peluches) | 亲子家庭温和模式（毛绒玩具） |",
+        "",
+        "## 6. Published Playbooks, Mode Guides & Verified FAQs",
+    ]
+
+    compiled_digests_count = 0
+    max_corpus_chars = 550_000
+    curr_chars = sum(len(x) for x in full_lines)
+
+    # Compile digests across all 4 languages (Blogs + Landings)
+    all_sections_ordered = []
+    for lc in ("en", "fr", "es", "zh"):
+        for b_it in blogs_by_lang[lc]:
+            all_sections_ordered.append(("Blog Playbook", lc, b_it))
+        for l_it in landings_by_lang[lc]:
+            all_sections_ordered.append(("Game Mode", lc, l_it))
+
+    for kind_lbl, lc, entry in all_sections_ordered:
+        dg = entry.get("digest") or {}
+        block = [
+            "",
+            f"### [{lc.upper()} • {kind_lbl}] {entry['title']}",
+            f"- **URL**: {entry['url']}",
+        ]
+        summary_txt = dg.get("summary") or entry.get("desc") or ""
+        if summary_txt:
+            block.append(f"- **Key Takeaway**: {summary_txt}")
+        if dg.get("steps"):
+            block.append("- **Quick Steps**: " + " → ".join(dg["steps"][:5]))
+        if dg.get("table_md"):
+            block.append("")
+            block.extend(dg["table_md"])
+        if dg.get("faqs"):
+            block.append("")
+            for q_txt, a_txt in dg["faqs"][:4]:
+                block.append(f"- **Q: {q_txt}**")
+                block.append(f"  A: {a_txt}")
+
+        block_str = "\n".join(block)
+        if curr_chars + len(block_str) > max_corpus_chars:
+            break
+        full_lines.append(block_str)
+        curr_chars += len(block_str)
+        compiled_digests_count += 1
+
+    llms_full_content = "\n".join(full_lines) + "\n"
+    atomic_write(repo_root / "llms-full.txt", llms_full_content)
+
+    # ------------------------------------------------------------------
+    # 3. Build /feed.xml (RSS 2.0 + Atom + Google WebSub Hub)
+    # ------------------------------------------------------------------
+    rss_items_xml = []
+    for f_it in feed_items[:80]:
+        rss_items_xml.append(
+            "    <item>\n"
+            f"      <title>{html.escape(f_it['title'])}</title>\n"
+            f"      <link>{html.escape(f_it['url'])}</link>\n"
+            f"      <guid isPermaLink=\"true\">{html.escape(f_it['url'])}</guid>\n"
+            f"      <category>{html.escape(f_it['kind'])} ({f_it['lang'].upper()})</category>\n"
+            f"      <description>{html.escape(f_it.get('desc') or f_it['title'])}</description>\n"
+            f"      <pubDate>{now_rfc2822}</pubDate>\n"
+            "    </item>"
+        )
+
+    feed_xml_content = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        '  <channel>\n'
+        '    <title>Whoops! — Party Games, Online Werewolf &amp; Game Night Blog</title>\n'
+        f'    <link>{base_url}/</link>\n'
+        '    <description>Free ad-free browser party games (Whoops! 3-round guessing &amp; The Night of the Wolves online Werewolf) — new modes, rules &amp; playbooks in EN, FR, ES, ZH.</description>\n'
+        '    <language>en</language>\n'
+        f'    <lastBuildDate>{now_rfc2822}</lastBuildDate>\n'
+        '    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>\n'
+        f'    <atom:link href="{base_url}/feed.xml" rel="self" type="application/rss+xml"/>\n'
+        + ("\n".join(rss_items_xml) + "\n" if rss_items_xml else "")
+        + '  </channel>\n'
+        '</rss>\n'
+    )
+    atomic_write(repo_root / "feed.xml", feed_xml_content)
+
+    return {
+        "llms_urls_count": total_indexed_in_llms,
+        "llms_full_digests": compiled_digests_count,
+        "llms_full_kb": round(len(llms_full_content.encode("utf-8")) / 1024, 1),
+        "feed_items_count": len(rss_items_xml),
+        "geo_urls": [f"{base_url}/llms.txt", f"{base_url}/llms-full.txt", f"{base_url}/feed.xml"],
+    }
+
+
 def run_pings_only(repo_root: Path):
     base_url = detect_canonical_base(repo_root)
     host = urllib.parse.urlsplit(base_url).netloc
@@ -1875,19 +2339,26 @@ def run_pings_only(repo_root: Path):
         except Exception as exc:
             print(f"[IndexNow] Info: {exc}")
 
-    try:
-        data = urllib.parse.urlencode({"hub.mode": "publish", "hub.url": f"{base_url}/sitemap.xml"}).encode("utf-8")
-        req = urllib.request.Request("https://pubsubhubbub.appspot.com/", data=data, method="POST")
-        with urllib.request.urlopen(req, timeout=12) as r:
-            print(f"[WebSub Google Hub] Sitemap notifié -> HTTP {r.status}")
-    except Exception as exc:
-        print(f"[WebSub] Info: {exc}")
+    for hub_target in (f"{base_url}/feed.xml", f"{base_url}/sitemap.xml"):
+        try:
+            data = urllib.parse.urlencode({"hub.mode": "publish", "hub.url": hub_target}).encode("utf-8")
+            req = urllib.request.Request("https://pubsubhubbub.appspot.com/", data=data, method="POST")
+            with urllib.request.urlopen(req, timeout=12) as r:
+                print(f"[WebSub Google Hub] {hub_target} notifié -> HTTP {r.status}")
+        except Exception as exc:
+            print(f"[WebSub] Info ({hub_target}): {exc}")
 
 
 def main():
     repo_root = Path.cwd()
     if "--ping-only" in sys.argv:
         run_pings_only(repo_root)
+        return
+    if "--geo-only" in sys.argv:
+        base_url = detect_canonical_base(repo_root)
+        st = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.is_file() else {"clusters": [], "extra_blogs": []}
+        gs = rebuild_geo_llms_and_feed(repo_root, base_url, st)
+        print(f"[GEO Sync] llms.txt ({gs['llms_urls_count']} URLs), llms-full.txt ({gs['llms_full_kb']} Ko), feed.xml ({gs['feed_items_count']} items).")
         return
 
     for req_tpl in (SEO_TEMPLATE_FILE, BLOG_TEMPLATE_FILE):
@@ -1923,9 +2394,16 @@ def main():
     state["last_run_date"] = date.today().isoformat()
     atomic_write(STATE_FILE, json.dumps(state, indent=2, ensure_ascii=False))
 
+    geo_stats = rebuild_geo_llms_and_feed(repo_root, base_url, state)
+    queue_urls.extend(geo_stats["geo_urls"])
+
     merged = list(dict.fromkeys(queue_urls))
     TMP_INDEXNOW_QUEUE.write_text(json.dumps(merged, ensure_ascii=False), encoding="utf-8")
-    print(f"\n[PlayWhoops SEO & Blog Agent v2.0] Terminé : {len(merged)} URLs générées/mises à jour.")
+    print(
+        f"\n[PlayWhoops SEO & GEO Agent v2.2] Terminé : {len(merged)} URLs mises à jour | "
+        f"llms.txt={geo_stats['llms_urls_count']} liens | llms-full.txt={geo_stats['llms_full_kb']} Ko ({geo_stats['llms_full_digests']} fiches) | "
+        f"feed.xml={geo_stats['feed_items_count']} entrées RSS."
+    )
 
 
 if __name__ == "__main__":
