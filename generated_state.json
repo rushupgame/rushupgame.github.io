@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2026-12-26",
-  "gsc_quota_count": 1,
+  "gsc_quota_count": 2,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -211,6 +211,59 @@
           "blog_desc": "深入解析适合朋友聚会的手机网页派对游戏！涵盖单手机传递猜词 3 轮策略、狼人杀 AI 语音主持与不同人数（4-16人）板子配置推荐。零广告免下载，让每一次聚会都充满笑声与高能推理。",
           "blog_path": "/zh/blog/shouji-paidui-youxi-juhei-zhi-nan/",
           "blog_url": "https://www.playwhoops.com/zh/blog/shouji-paidui-youxi-juhei-zhi-nan/"
+        }
+      }
+    },
+    {
+      "id": "werewolf-online-free-browser",
+      "theme": "night",
+      "focus": "wolves",
+      "legacy_fr_html": "",
+      "updated_at": "2026-12-26",
+      "langs": {
+        "en": {
+          "label": "Online Werewolf with Video",
+          "h1": "Play Werewolf Online Free in Browser with Built-in Video",
+          "meta_desc": "Play Werewolf online free in your browser with built-in video, automated voice narrator, and AI bots. Zero ads, zero apps, instant multiplayer games.",
+          "landing_path": "/games/werewolf-online-free-browser/",
+          "landing_url": "https://www.playwhoops.com/games/werewolf-online-free-browser/",
+          "blog_title": "The Complete Guide to Playing Werewolf Online in Your Browser",
+          "blog_desc": "Master Werewolf online in your browser. Learn optimal player setups, custom roles, discussion timers, and bluffing strategies with built-in video rooms.",
+          "blog_path": "/blog/play-werewolf-online-browser-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/play-werewolf-online-browser-guide/"
+        },
+        "fr": {
+          "label": "Loup-Garou En Ligne",
+          "h1": "Jouer au Loup-Garou en Ligne Gratuitement dans votre Navigateur",
+          "meta_desc": "Jouez au Loup-Garou en ligne gratuitement sur navigateur. Salons vidéo intégrés, maître du jeu vocal IA et bots intelligents sans inscription ni pub !",
+          "landing_path": "/fr/jeux/loup-garou-en-ligne-gratuit/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/loup-garou-en-ligne-gratuit/",
+          "blog_title": "Le Guide Ultime pour Jouer au Loup-Garou en Ligne Gratuitement",
+          "blog_desc": "Découvrez comment organiser la meilleure partie de Loup-Garou en ligne gratuit sur navigateur : configurations de rôles, gestion des timers et astuces de bluff.",
+          "blog_path": "/fr/blog/jouer-loup-garou-en-ligne-gratuit/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/jouer-loup-garou-en-ligne-gratuit/"
+        },
+        "es": {
+          "label": "Hombre Lobo Online Gratis",
+          "h1": "Juega al Hombre Lobo Online Gratis con Videollamada Integrada",
+          "meta_desc": "Descubre La Noche de los Lobos gratis en tu navegador. Videochat integrado, narrador por voz IA, bots inteligentes y cero anuncios. ¡Crea tu sala en 1 clic!",
+          "landing_path": "/es/juegos/hombre-lobo-online-gratis-navegador/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/hombre-lobo-online-gratis-navegador/",
+          "blog_title": "Guía Completa para Jugar al Hombre Lobo Online Gratis en tu Navegador",
+          "blog_desc": "Aprende a jugar al Hombre Lobo online en tu navegador con videollamada y voz narradora IA. Estrategias, configuración de roles y trucos para ganar.",
+          "blog_path": "/es/blog/jugar-hombre-lobo-online-gratis-navegador/",
+          "blog_url": "https://www.playwhoops.com/es/blog/jugar-hombre-lobo-online-gratis-navegador/"
+        },
+        "zh": {
+          "label": "免费视频狼人杀",
+          "h1": "在线免费玩狼人杀网页版：内置视频通话与AI语音法官，免下载即刻开杀",
+          "meta_desc": "想和朋友随时随地在线玩狼人杀？Whoops! 狼人之夜提供完全免费的网页版狼人杀体验。浏览器一键开房，内置流畅多人视频与麦克风，支持预言家、女巫、猎人等经典神职，自带AI合成语音法官全自动主持，缺人还能秒补智能AI玩家。零广告干扰，手机电脑即开即玩！",
+          "landing_path": "/zh/games/zaixian-langrensha-mianfei-wangyeban/",
+          "landing_url": "https://www.playwhoops.com/zh/games/zaixian-langrensha-mianfei-wangyeban/",
+          "blog_title": "网页版狼人杀在线玩终极指南：免下载开房、视频直连与AI法官实战攻略",
+          "blog_desc": "探索如何在线免费玩网页版狼人杀！全面解析无下载开房技巧、内置视频与AI语音法官配置、6至12人标准神职板子平衡法则以及一夜狼人速胜攻略。无论朋友远程聚会还是缺人AI填坑，都能体验零广告纯粹社交推理乐趣。",
+          "blog_path": "/zh/blog/mianfei-wangye-langrensha-shipin-zhinan/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/mianfei-wangye-langrensha-shipin-zhinan/"
         }
       }
     }
