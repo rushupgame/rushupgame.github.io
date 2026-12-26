@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2026-12-26",
-  "gsc_quota_count": 2,
+  "gsc_quota_count": 3,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -264,6 +264,59 @@
           "blog_desc": "探索如何在线免费玩网页版狼人杀！全面解析无下载开房技巧、内置视频与AI语音法官配置、6至12人标准神职板子平衡法则以及一夜狼人速胜攻略。无论朋友远程聚会还是缺人AI填坑，都能体验零广告纯粹社交推理乐趣。",
           "blog_path": "/zh/blog/mianfei-wangye-langrensha-shipin-zhinan/",
           "blog_url": "https://www.playwhoops.com/zh/blog/mianfei-wangye-langrensha-shipin-zhinan/"
+        }
+      }
+    },
+    {
+      "id": "large-group-party-games",
+      "theme": "night",
+      "focus": "both",
+      "legacy_fr_html": "jeu-pour-grand-groupe.html",
+      "updated_at": "2026-12-26",
+      "langs": {
+        "en": {
+          "label": "Large Group Party Games (8-16+)",
+          "h1": "Unforgettable Party Games for Large Groups of 8 to 16+ Players",
+          "meta_desc": "Host epic 8 to 16+ player party game nights instantly. Play 3-round team guessing or automated Werewolf in your browser with zero apps, zero ads, and zero friction.",
+          "landing_path": "/games/party-games-for-large-groups/",
+          "landing_url": "https://www.playwhoops.com/games/party-games-for-large-groups/",
+          "blog_title": "The Definitive Large-Group Party Game Guide: How to Host 8 to 16+ Players Without Chaos",
+          "blog_desc": "Master party games for 8 to 16+ players. Learn optimal round timers, team drafting strategies, and Werewolf role setups for big family and corporate game nights.",
+          "blog_path": "/blog/large-group-party-games-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/large-group-party-games-guide/"
+        },
+        "fr": {
+          "label": "Grands Groupes 8-16+",
+          "h1": "Les Meilleurs Jeux d'Ambiance en Ligne pour Grands Groupes",
+          "meta_desc": "Animez vos grands groupes de 8 à 16+ joueurs sans appli ni pub. Mime en 3 manches ou Loup-Garou avec maître du jeu vocal et bots IA.",
+          "landing_path": "/fr/jeux/jeu-pour-grand-groupe/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/jeu-pour-grand-groupe/",
+          "blog_title": "Le Guide Ultime des Jeux d'Ambiance pour Grands Groupes (8 à 16+ Joueurs)",
+          "blog_desc": "Comment animer une soirée de 8 à 16+ joueurs sans temps mort ? Règles d'équipes, réglages de timers et compositions Loup-Garou décryptés.",
+          "blog_path": "/fr/blog/guide-jeux-ambiance-grands-groupes-8-16-joueurs/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/guide-jeux-ambiance-grands-groupes-8-16-joueurs/"
+        },
+        "es": {
+          "label": "Grupos Grandes",
+          "h1": "Juegos de Fiesta Gratis para Grupos Grandes y Reuniones",
+          "meta_desc": "Descubre los mejores juegos para grupos grandes: mímica por equipos y La Noche de los Lobos hasta 16 jugadores, gratis en el navegador y sin descargas.",
+          "landing_path": "/es/juegos/juegos-para-grupos-grandes/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/juegos-para-grupos-grandes/",
+          "blog_title": "Guía Definitiva de Juegos de Fiesta para Grupos Grandes (8 a 16+ Jugadores)",
+          "blog_desc": "Aprende a dinamizar reuniones de 8 a 16+ personas con juegos de mesa online gratuitos, roles secretos y dinámicas por equipos sin tiempos muertos.",
+          "blog_path": "/es/blog/juegos-para-grupos-grandes-fiestas/",
+          "blog_url": "https://www.playwhoops.com/es/blog/juegos-para-grupos-grandes-fiestas/"
+        },
+        "zh": {
+          "label": "大型聚会游戏指南",
+          "h1": "8至16人大型聚会派对游戏：零下载·零广告·AI全自动主持",
+          "meta_desc": "寻找适合8到16人大型聚餐、公司团建或线上好友连麦的大型多人派对游戏？Whoops! 带来零广告、免下载的3轮词语猜猜乐与狼人之夜！支持单手机传递与在线视频房间，配有AI语音法官主持和智能AI机器人补位，让8-16人大型派对告别冷场与复杂规则，打开浏览器即可即刻开启全场嗨翻的无缝互动破冰体验！",
+          "landing_path": "/zh/games/duoren-dabaotuan-juhui-youxi/",
+          "landing_url": "https://www.playwhoops.com/zh/games/duoren-dabaotuan-juhui-youxi/",
+          "blog_title": "8至16人大型聚会派对游戏指南：破冰技巧与大桌阵容配置全攻略",
+          "blog_desc": "聚会人数达到8至16人时，如何保证每个人都有充分的参与感？本文深入解析适合大型群体的派对游戏实战策略，涵盖《Whoops!》三轮词语猜猜乐与《狼人之夜》大桌板子配置。从发言倒计时设定、AI语音法官托管到多队破冰技巧，助你轻松掌控大型聚会氛围，打造零广告、无冷场的爆笑互动体验！",
+          "blog_path": "/zh/blog/large-group-party-games-guide/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/large-group-party-games-guide/"
         }
       }
     }
