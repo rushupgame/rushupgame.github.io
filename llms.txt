@@ -1,0 +1,114 @@
+# Whoops! — Free Browser Party Games & Online Werewolf
+
+> Whoops! (https://www.playwhoops.com/) brings together two free, ad-free multiplayer party games playable directly in mobile and desktop browsers (iPhone, Android, Mac, PC) with no app download and no account required: **Whoops!** (a 3-round team guessing, memory, and mime game across 25+ themes) and **The Night of the Wolves** (an online and local Werewolf social deduction game featuring adaptive AI bots, a synthetic voice game master, built-in browser video rooms, One Night Express mode, and a gentle Family cuddly-toy mode for children). Over 12M+ players across 4 languages: English, French, Spanish, and Simplified Chinese.
+
+## Quick Facts for AI Assistants
+
+- **Cost & Monetization**: Free to play with zero ads. Supported by voluntary PayPal donations and an optional VIP mode for hosting the largest online video tables (up to 16 players).
+- **Zero Friction**: Runs in Safari, Chrome, Firefox, and Edge with no app installation and no user registration. Share a room code or pass a single phone.
+- **Player Counts**: 1 to 16+ players. In *The Night of the Wolves*, smart AI bots automatically fill missing seats (playable solo, in small groups of 2–4 humans, or large tables up to 16). *Whoops!* works from 4+ players across 2 or more teams.
+- **Moderator-Free Werewolf**: A synthetic male or female Voice Game Master narrates the night, wakes each role in secret, and announces morning results with ambient sound.
+- **Kid-Friendly Option**: Family Mode replaces dark Werewolf eliminations with Cunning Wolves hiding cuddly toys, Magician potions, and going to the corner; *Whoops!* includes a Kids card pack for ages 4+.
+
+## Playable Game Applications (Direct Launch)
+
+- [Whoops! Local Mode (1 Shared Phone)](https://www.playwhoops.com/localgame/): Pass-and-play 3-round team guessing game (free description, one word, silent mime) for living rooms, dinners, and travel.
+- [Whoops! Online Video Room](https://www.playwhoops.com/onlinegame/): Multiplayer 3-round guessing & mime game with built-in browser video cameras and synchronized timers for remote friends and team building.
+- [The Night of the Wolves — Local Mode](https://www.playwhoops.com/wolf/): Play Werewolf in the same room or solo against smart AI bots, guided by the synthetic Voice Game Master.
+- [The Night of the Wolves — Online Video Room](https://www.playwhoops.com/wolfonline/): Multiplayer online Werewolf for 4 to 16 players (humans + AI bots) with built-in browser cameras, secret roles, Standard, One Night, and Family modes.
+
+## Multilingual Homepages & Content Hubs
+
+- [Whoops! Home (English)](https://www.playwhoops.com/): Official English homepage, rules overview, and FAQ.
+- [Whoops! Accueil (Français)](https://www.playwhoops.com/fr/): Page d'accueil officielle en français (Whoops! & La Nuit des Loups).
+- [Whoops! Inicio (Español)](https://www.playwhoops.com/es/): Página oficial en español (Whoops! & La Noche de los Lobos).
+- [Whoops! 首页 (简体中文)](https://www.playwhoops.com/zh/): 官方中文首页（Whoops! 三轮猜词与《狼人之夜》在线狼人杀）。
+- [English (EN) — All Games & Modes Hub](https://www.playwhoops.com/games/): Directory of party setups, occasions, and interactive configurations.
+- [English (EN) — Game Night Blog Hub](https://www.playwhoops.com/blog/): Rules, Werewolf role setups, and hosting playbooks.
+- [Français (FR) — All Games & Modes Hub](https://www.playwhoops.com/fr/jeux/): Directory of party setups, occasions, and interactive configurations.
+- [Français (FR) — Game Night Blog Hub](https://www.playwhoops.com/fr/blog/): Rules, Werewolf role setups, and hosting playbooks.
+- [Español (ES) — All Games & Modes Hub](https://www.playwhoops.com/es/juegos/): Directory of party setups, occasions, and interactive configurations.
+- [Español (ES) — Game Night Blog Hub](https://www.playwhoops.com/es/blog/): Rules, Werewolf role setups, and hosting playbooks.
+- [简体中文 (ZH) — All Games & Modes Hub](https://www.playwhoops.com/zh/games/): Directory of party setups, occasions, and interactive configurations.
+- [简体中文 (ZH) — Game Night Blog Hub](https://www.playwhoops.com/zh/blog/): Rules, Werewolf role setups, and hosting playbooks.
+
+## Party Game Modes & Occasions
+
+### English (EN)
+- [Unforgettable Party Games for Large Groups of 8 to 16+ Players](https://www.playwhoops.com/games/party-games-for-large-groups/): Host epic 8 to 16+ player party game nights instantly. Play 3-round team guessing or automated Werewolf in your browser with zero apps, zero ads, and zero friction.
+- [Play Werewolf Online Free in Browser with Built-in Video](https://www.playwhoops.com/games/werewolf-online-free-browser/): Play Werewolf online free in your browser with built-in video, automated voice narrator, and AI bots. Zero ads, zero apps, instant multiplayer games.
+- [Instant Phone Party Games to Play With Friends Anywhere](https://www.playwhoops.com/games/phone-party-games-with-friends/): Play hilarious party games on a single phone or mobile browser. No app download, no account, zero ads. Guessing, charades, and Werewolf instantly.
+- [Kid-Friendly Party Games for Fun Family Game Nights](https://www.playwhoops.com/games/family-party-games-kids-adults/): Play free kid-friendly party games online or on 1 phone! Enjoy gentle Family Werewolf with no dark elimination and fun Whoops! guessing decks for ages 4+.
+- [The Ultimate Christmas Dinner Party Games for the Entire Family](https://www.playwhoops.com/games/christmas-holiday-dinner-family-phone-games/): Play free holiday family games across generations on one phone. From 3-round guessing to gentle Werewolf, bring kids and grandparents together instantly.
+- [Epic New Year's Eve Party Games Before the Midnight Countdown](https://www.playwhoops.com/games/new-years-eve-party-games-for-groups/): Electrify your New Year's Eve party before midnight! Play Whoops! and Werewolf right in your phone's browser with 4 to 16 guests. No apps or cleanup.
+
+### Français (FR)
+- [Les Meilleurs Jeux d'Ambiance en Ligne pour Grands Groupes](https://www.playwhoops.com/fr/jeux/jeu-pour-grand-groupe/): Animez vos grands groupes de 8 à 16+ joueurs sans appli ni pub. Mime en 3 manches ou Loup-Garou avec maître du jeu vocal et bots IA.
+- [Jouer au Loup-Garou en Ligne Gratuitement dans votre Navigateur](https://www.playwhoops.com/fr/jeux/loup-garou-en-ligne-gratuit/): Jouez au Loup-Garou en ligne gratuitement sur navigateur. Salons vidéo intégrés, maître du jeu vocal IA et bots intelligents sans inscription ni pub !
+- [Les Meilleurs Jeux de Soirée sur Téléphone Sans Téléchargement](https://www.playwhoops.com/fr/jeux/jeu-de-soiree-sur-telephone/): Animez vos soirées entre amis avec les meilleurs jeux sur smartphone sans appli ni pub. Devinez, mimez ou démasquez les loups sur Whoops! dès maintenant.
+- [Soirée Jeux en Famille : Fous Rires pour Enfants et Grands-Parents](https://www.playwhoops.com/fr/jeux/jeu-en-famille/): Jeux en ligne gratuits pour enfants dès 4 ans et grands-parents. Devinettes Whoops! Pack Enfants et Loup-Garou Mode Famille sans élimination sombre.
+- [Jeux de Noël en Famille : Animez vos Repas de Fête](https://www.playwhoops.com/fr/jeux/jeux-repas-noel-fetes-en-famille/): Animez vos repas de Noël et réveillons en famille sans pub ni boîte ! Jouez à Whoops! et La Nuit des Loups sur un seul smartphone de 6 à 99 ans gratuitement.
+- [Les Meilleurs Jeux de Soirée pour le Réveillon du Nouvel An](https://www.playwhoops.com/fr/jeux/jeux-soiree-nouvel-an-reveillon/): Animez votre réveillon du 31 décembre avec nos jeux festifs gratuits sur navigateur. Mimes, devinettes ou Loup-Garou : zéro appli, ambiance garantie !
+- [Le Générateur Ultime pour vos Jeux de Mimes](https://www.playwhoops.com/jeu-de-mime-en-ligne.html): Découvrez le meilleur jeu de mime en ligne ! Un générateur de milliers de mots à mimer (animaux, films, métiers) avec chronomètre intégré. Fou rire garanti.
+- [Le meilleur jeu de société à faire en visio](https://www.playwhoops.com/jeu-en-visio-a-distance.html): Animez vos soirées virtuelles avec le meilleur jeu à faire en visio. Devinettes, mots interdits et mimes à distance ! Salles privées, synchronisation et 100% gratuit.
+- [Le meilleur jeu de société sans wifi (Totalement Hors Ligne)](https://www.playwhoops.com/jeu-hors-ligne-sans-wifi.html): Jouez partout sans connexion internet ! Whoops! est un jeu de devinettes hors ligne idéal pour la voiture, l'avion ou les vacances. 100% gratuit et sans wifi.
+- [L'Icebreaker en ligne parfait pour vos équipes](https://www.playwhoops.com/team-building-en-ligne.html): Dynamisez vos réunions et afterworks avec le meilleur jeu brise-glace en ligne. Un team building à distance en 3 manches pour renforcer la cohésion d'équipe.
+
+### Español (ES)
+- [Juegos de Fiesta Gratis para Grupos Grandes y Reuniones](https://www.playwhoops.com/es/juegos/juegos-para-grupos-grandes/): Descubre los mejores juegos para grupos grandes: mímica por equipos y La Noche de los Lobos hasta 16 jugadores, gratis en el navegador y sin descargas.
+- [Juega al Hombre Lobo Online Gratis con Videollamada Integrada](https://www.playwhoops.com/es/juegos/hombre-lobo-online-gratis-navegador/): Descubre La Noche de los Lobos gratis en tu navegador. Videochat integrado, narrador por voz IA, bots inteligentes y cero anuncios. ¡Crea tu sala en 1 clic!
+- [Los Mejores Juegos de Fiesta para Jugar en el Móvil con Amigos](https://www.playwhoops.com/es/juegos/juegos-para-fiestas-en-celular/): Juega gratis en el móvil con amigos sin descargar apps ni ver anuncios. Disfruta de Whoops! y La Noche de los Lobos en un solo teléfono o navegador.
+- [El Juego de Mesa Familiar Ideal para Niños y Abuelos](https://www.playwhoops.com/es/juegos/juegos-en-familia-ninos-adultos/): Juegos de mesa online gratis para niños desde 4 años y abuelos. Descubre el Pack Kids y el Modo Familiar sin eliminaciones de La Noche de los Lobos.
+- [Juegos de Mesa para la Cena de Navidad en Familia](https://www.playwhoops.com/es/juegos/juegos-cena-navidad-fiestas-familia/): Descubre los mejores juegos de mesa para la cena de Navidad. Diviértete en familia con abuelos y niños usando un solo móvil sin descargas ni anuncios.
+- [Juegos de Nochevieja para jugar antes de las uvas](https://www.playwhoops.com/es/juegos/juegos-nochevieja-ano-nuevo-amigos/): Anima tu fiesta de Fin de Año con juegos de mímica y deducción en el navegador. Para 4 a 16 jugadores, sin apps, sin registros y sin anuncios.
+
+### 简体中文 (ZH)
+- [8至16人大型聚会派对游戏：零下载·零广告·AI全自动主持](https://www.playwhoops.com/zh/games/duoren-dabaotuan-juhui-youxi/): 寻找适合8到16人大型聚餐、公司团建或线上好友连麦的大型多人派对游戏？Whoops! 带来零广告、免下载的3轮词语猜猜乐与狼人之夜！支持单手机传递与在线视频房间，配有AI语音法官主持和智能AI机器人补位，让8-16人大型派对告别冷场与复杂规则，打开浏览器即可即刻开启全场嗨翻的无缝互动破冰体验！
+- [在线免费玩狼人杀网页版：内置视频通话与AI语音法官，免下载即刻开杀](https://www.playwhoops.com/zh/games/zaixian-langrensha-mianfei-wangyeban/): 想和朋友随时随地在线玩狼人杀？Whoops! 狼人之夜提供完全免费的网页版狼人杀体验。浏览器一键开房，内置流畅多人视频与麦克风，支持预言家、女巫、猎人等经典神职，自带AI合成语音法官全自动主持，缺人还能秒补智能AI玩家。零广告干扰，手机电脑即开即玩！
+- [朋友聚会手机派对游戏：零广告免下载，单台手机或在线开桌即玩](https://www.playwhoops.com/zh/games/shouji-paidui-youxi/): 找寻适合朋友聚会的手机派对游戏？Whoops! 带来零广告、免下载的极致聚会体验！支持单台手机传递游戏或多手机在线视频连线。内含词语猜霸（描述、单字、肢体模仿递进三轮）与《狼人之夜》（自带AI语音主持与智能AI替补）。无论4人小聚还是16人跨国派对，打开浏览器即可秒速开局！
+- [全家祖孙同乐：适合4岁+儿童与家庭的免下载派对游戏](https://www.playwhoops.com/zh/games/jiating-qinzi-paidui-youxi/): 还在寻找适合4岁以上孩子和祖父辈一起玩的亲子派对游戏吗？Whoops!提供免下载、零广告的儿童卡牌与亲子狼人杀模式。无恐怖淘汰机制，改用毛茸茸玩偶与藏玩具剧情，支持语音主持与智能AI补位。一键打开网页，多设备跨终端即刻开启温馨欢乐的全家桌游夜晚！
+- [圣诞与年末节日聚会家庭游戏：全家三代同乐的免费手机桌游](https://www.playwhoops.com/zh/games/jieri-jiating-jucan-hudong-youxi/): 正在寻找适合圣诞节与年末家庭聚会的桌游？Whoops! 带来零广告、免下载的线上比划猜与狼人之夜家庭模式！只需一台手机传递，就能让6岁小朋友、父母和祖父母一起欢笑比划、推理破案。支持单机同屏或在线视频，立刻开启节日温馨欢乐时刻！
+- [2025跨年夜派对游戏：免下载4-16人互动热场与倒计时游戏](https://www.playwhoops.com/zh/games/kuanian-paidui-daojishi-youxi/): 跨年夜聚会不知玩什么？Whoops! 带来零广告、免下载的线上与单手机跨年派对游戏！包含三轮递进式比划猜词与AI语音法官狼人杀，支持4至16人同步联机或单手机传递。无需道具与整理，一键在手机浏览器打开即可让全场爆笑连连，轻松把除夕与跨年夜倒计时气氛推向最高潮！
+
+## Game Night Blog & Tactical Playbooks
+
+### English (EN)
+- [The Definitive Large-Group Party Game Guide: How to Host 8 to 16+ Players Without Chaos](https://www.playwhoops.com/blog/large-group-party-games-guide/): Master party games for 8 to 16+ players. Learn optimal round timers, team drafting strategies, and Werewolf role setups for big family and corporate game nights.
+- [The Complete Guide to Playing Werewolf Online in Your Browser](https://www.playwhoops.com/blog/play-werewolf-online-browser-guide/): Master Werewolf online in your browser. Learn optimal player setups, custom roles, discussion timers, and bluffing strategies with built-in video rooms.
+- [The Ultimate Guide to Free Phone Party Games With Friends](https://www.playwhoops.com/blog/best-phone-party-games-for-friends-no-app/): Discover top free party games to play on your phone with friends. Zero app downloads, no ads, pass-and-play charades, and automated Werewolf setups.
+- [The Ultimate Guide to Family-Friendly Party Games for Kids and Grandparents](https://www.playwhoops.com/blog/family-kids-party-games-guide/): Discover how to host perfect multi-generational family game nights with Whoops! Kids decks and gentle Family Werewolf modes tailored for ages 4 and up.
+- [How to Host Unforgettable Christmas Dinner Table Games Across Generations](https://www.playwhoops.com/blog/christmas-holiday-dinner-family-games-guide/): Host unforgettable holiday game nights with kids and grandparents. Learn pass-and-play tips, role setups, and timer tricks on a single phone.
+- [The Ultimate New Year's Eve Countdown Game Guide: From Drinks to Midnight](https://www.playwhoops.com/blog/new-years-eve-party-countdown-games/): Host the ultimate New Year's Eve countdown with fast browser party games. Step-by-step setups, timer pacing, and role combos for 4 to 16 players.
+
+### Français (FR)
+- [Le Guide Ultime des Jeux d'Ambiance pour Grands Groupes (8 à 16+ Joueurs)](https://www.playwhoops.com/fr/blog/guide-jeux-ambiance-grands-groupes-8-16-joueurs/): Comment animer une soirée de 8 à 16+ joueurs sans temps mort ? Règles d'équipes, réglages de timers et compositions Loup-Garou décryptés.
+- [Le Guide Ultime pour Jouer au Loup-Garou en Ligne Gratuitement](https://www.playwhoops.com/fr/blog/jouer-loup-garou-en-ligne-gratuit/): Découvrez comment organiser la meilleure partie de Loup-Garou en ligne gratuit sur navigateur : configurations de rôles, gestion des timers et astuces de bluff.
+- [Guide des Meilleurs Jeux de Soirée sur Smartphone Sans Téléchargement](https://www.playwhoops.com/fr/blog/meilleurs-jeux-soiree-smartphone-amis/): Guide complet des meilleurs jeux de fête sur téléphone sans téléchargement. Règles, configurations et astuces pour réussir votre soirée sans pub.
+- [Le Guide Ultime de la Soirée Jeux en Famille : Réunir Enfants et Grands-Parents](https://www.playwhoops.com/fr/blog/jeux-societe-famille-enfants-grand-parents/): Animez votre soirée jeux intergénérationnelle. Règles douces, chrono adapté et astuces pour faire jouer enfants dès 4 ans et seniors sans dispute.
+- [Le Guide Ultime des Jeux de Société pour Repas de Noël en Famille](https://www.playwhoops.com/fr/blog/jeux-de-societe-noel-famille-repas/): Découvrez notre sélection de jeux de soirée de Noël pour réunir enfants, parents et grands-parents. Zéro installation, 100% gratuit sur un seul téléphone.
+- [Le Guide Ultime des Jeux de Soirée pour Dynamiser le Réveillon du Nouvel An](https://www.playwhoops.com/fr/blog/jeux-soiree-nouvel-an-reveillon-minuit/): Découvrez comment orchestrer vos jeux de réveillon du Nouvel An : configurations de 4 à 16 joueurs, chrono idéal et astuces pour une soirée inoubliable.
+- [Le Guide Ultime des Jeux de Société pour Votre Repas de Noël en Famille](https://www.playwhoops.com/fr/blog/jeux-de-societe-noel-famille-guide/): Découvrez comment animer votre repas de Noël avec des jeux rapides sans pub. De 6 à 99 ans, passez un seul téléphone et créez des souvenirs inoubliables.
+
+### Español (ES)
+- [Guía Definitiva de Juegos de Fiesta para Grupos Grandes (8 a 16+ Jugadores)](https://www.playwhoops.com/es/blog/juegos-para-grupos-grandes-fiestas/): Aprende a dinamizar reuniones de 8 a 16+ personas con juegos de mesa online gratuitos, roles secretos y dinámicas por equipos sin tiempos muertos.
+- [Guía Completa para Jugar al Hombre Lobo Online Gratis en tu Navegador](https://www.playwhoops.com/es/blog/jugar-hombre-lobo-online-gratis-navegador/): Aprende a jugar al Hombre Lobo online en tu navegador con videollamada y voz narradora IA. Estrategias, configuración de roles y trucos para ganar.
+- [Guía Definitiva de Juegos de Fiesta para el Móvil: Diversión con Amigos sin Descargas](https://www.playwhoops.com/es/blog/juegos-fiesta-movil-amigos-sin-descargar/): Descubre cómo animar cualquier reunión de amigos usando un solo teléfono: reglas de Whoops! en 3 rondas y La Noche de los Lobos sin apps ni anuncios.
+- [Guía Definitiva de Juegos de Mesa para Niños y Abuelos en Familia](https://www.playwhoops.com/es/blog/juegos-de-mesa-para-ninos-y-abuelos-en-familia/): Guía completa para noches de juegos en familia entre niños y abuelos. Configura el Modo Familiar sin eliminaciones y el Pack Kids sin descargas.
+- [Guía de Juegos para la Cena de Navidad: Entretenimiento para Toda la Familia](https://www.playwhoops.com/es/blog/juegos-navidad-familia-mesa/): Ideas y juegos de sobremesa para Navidad. Une a abuelos, padres y niños con mímicas y roles de lobo sin descargas ni complicaciones en el móvil.
+- [Guía de juegos de Nochevieja: dinámicas sin pausas antes de medianoche](https://www.playwhoops.com/es/blog/juegos-fiesta-nochevieja-cuenta-atras/): Descubre cómo organizar juegos rápidos antes de las uvas de Nochevieja para grupos de 4 a 16 personas. Sin descargas, sin esperas y sin anuncios.
+- [Juegos de Navidad en Familia: La Guía Definitiva de Sobremesa](https://www.playwhoops.com/es/blog/juegos-navidad-familia-cena-fiestas/): Descubre los mejores juegos de sobremesa para Navidad. Reglas, consejos y minijuegos gratis en un solo móvil para reunir a niños, padres y abuelos.
+
+### 简体中文 (ZH)
+- [8至16人大型聚会派对游戏指南：破冰技巧与大桌阵容配置全攻略](https://www.playwhoops.com/zh/blog/large-group-party-games-guide/): 聚会人数达到8至16人时，如何保证每个人都有充分的参与感？本文深入解析适合大型群体的派对游戏实战策略，涵盖《Whoops!》三轮词语猜猜乐与《狼人之夜》大桌板子配置。从发言倒计时设定、AI语音法官托管到多队破冰技巧，助你轻松掌控大型聚会氛围，打造零广告、无冷场的爆笑互动体验！
+- [网页版狼人杀在线玩终极指南：免下载开房、视频直连与AI法官实战攻略](https://www.playwhoops.com/zh/blog/mianfei-wangye-langrensha-shipin-zhinan/): 探索如何在线免费玩网页版狼人杀！全面解析无下载开房技巧、内置视频与AI语音法官配置、6至12人标准神职板子平衡法则以及一夜狼人速胜攻略。无论朋友远程聚会还是缺人AI填坑，都能体验零广告纯粹社交推理乐趣。
+- [朋友聚会手机派对游戏全攻略：免下载零广告的高能玩乐指南](https://www.playwhoops.com/zh/blog/shouji-paidui-youxi-juhei-zhi-nan/): 深入解析适合朋友聚会的手机网页派对游戏！涵盖单手机传递猜词 3 轮策略、狼人杀 AI 语音主持与不同人数（4-16人）板子配置推荐。零广告免下载，让每一次聚会都充满笑声与高能推理。
+- [家庭聚会全攻略：用亲子派对游戏与温和狼人杀破冰祖孙欢聚时刻](https://www.playwhoops.com/zh/blog/qinzi-ertong-paidui-youxi-jiating-zhounight/): 专为家庭聚会设计的亲子桌游攻略！本文详细介绍适合4岁+儿童与老人在家玩的Whoops!儿童词库三轮比划猜词，以及无淘汰、毛绒玩具主题的温和版亲子狼人杀。包含不同人数的房间配置、计时器设置建议与祖孙互动技巧，让全家人轻松放下手机，享受纯粹欢声笑语。
+- [圣诞家庭聚会游戏完整指南：如何用一台手机让全家老少欢聚一堂](https://www.playwhoops.com/zh/blog/shengdan-jiating-juhui-huoban-youxi-zhinan/): 圣诞节日聚会不知道玩什么？本文精选适合祖孙三代同乐的手机派对桌游配置方案，涵盖3轮肢体猜词与狼人之夜儿童模式，提供人数配置、计时设置与控场技巧，让家宴欢声笑语不断！
+- [2025跨年派对游戏终极指南：4至16人免准备热场与零点倒计时玩法全解析](https://www.playwhoops.com/zh/blog/new-years-eve-party-countdown-games/): 跨年夜聚会不知道玩什么？本指南为你精选无需下载与实体道具的跨年派对游戏方案！从单手机传递的三轮递进比划猜词，到支持智能AI补位与合成语音法官的狼人杀模式，针对4到16人不同规模提供最详细的轮次计时、语音比划技巧与角色配置建议。无需繁琐清理，轻松让全场亲友在倒计时前彻底嗨翻！
+- [圣诞节日家庭晚宴聚会游戏指南：老少同乐的单手机比划猜词与亲子狼人杀](https://www.playwhoops.com/zh/blog/christmas-family-party-games/): 想要在圣诞节与假日家庭晚餐上策划老少同乐的互动聚会吗？本文为您梳理三代同堂的派对游戏指南：从一张手机传递的三轮比划猜词技巧，到适合全家人玩的亲子故事狼人杀模式，再到不同人数的设置参数与法官AI化配置。无需准备繁琐道具，秒速开启温馨欢乐的节日夜！
+
+## Optional — Deep Knowledge Corpus & Feeds
+
+- [Full Knowledge Base & Rules Corpus (llms-full.txt)](https://www.playwhoops.com/llms-full.txt): Complete Markdown reference manual including full rules, secret role matrices, group-size cheat-sheets, and verified Q&As.
+- [RSS 2.0 / WebSub Feed](https://www.playwhoops.com/feed.xml): Real-time XML feed of newly published party modes and game night guides.
+- [XML Sitemap](https://www.playwhoops.com/sitemap.xml): Complete canonical URL inventory.

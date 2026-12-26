@@ -1,4 +1,20 @@
+# PlayWhoops SEO & GEO (Generative Engine Optimization) Directives
+# LLMs-Txt: https://www.playwhoops.com/llms.txt
+# LLMs-Full: https://www.playwhoops.com/llms-full.txt
+
 User-agent: *
+Allow: /
+Disallow: /cb/
+
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 Disallow: /cb/
 
