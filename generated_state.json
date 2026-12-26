@@ -1,6 +1,6 @@
 {
-  "gsc_quota_date": "2026-12-25",
-  "gsc_quota_count": 3,
+  "gsc_quota_date": "2026-12-26",
+  "gsc_quota_count": 1,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -160,7 +160,60 @@
           "blog_url": "https://www.playwhoops.com/zh/blog/qinzi-ertong-paidui-youxi-jiating-zhounight/"
         }
       }
+    },
+    {
+      "id": "phone-party-game-friends",
+      "theme": "day",
+      "focus": "both",
+      "legacy_fr_html": "jeu-de-soiree-sur-telephone.html",
+      "updated_at": "2026-12-26",
+      "langs": {
+        "en": {
+          "label": "Phone Party Games",
+          "h1": "Instant Phone Party Games to Play With Friends Anywhere",
+          "meta_desc": "Play hilarious party games on a single phone or mobile browser. No app download, no account, zero ads. Guessing, charades, and Werewolf instantly.",
+          "landing_path": "/games/phone-party-games-with-friends/",
+          "landing_url": "https://www.playwhoops.com/games/phone-party-games-with-friends/",
+          "blog_title": "The Ultimate Guide to Free Phone Party Games With Friends",
+          "blog_desc": "Discover top free party games to play on your phone with friends. Zero app downloads, no ads, pass-and-play charades, and automated Werewolf setups.",
+          "blog_path": "/blog/best-phone-party-games-for-friends-no-app/",
+          "blog_url": "https://www.playwhoops.com/blog/best-phone-party-games-for-friends-no-app/"
+        },
+        "fr": {
+          "label": "Jeux Téléphone Soirée",
+          "h1": "Les Meilleurs Jeux de Soirée sur Téléphone Sans Téléchargement",
+          "meta_desc": "Animez vos soirées entre amis avec les meilleurs jeux sur smartphone sans appli ni pub. Devinez, mimez ou démasquez les loups sur Whoops! dès maintenant.",
+          "landing_path": "/fr/jeux/jeu-de-soiree-sur-telephone/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/jeu-de-soiree-sur-telephone/",
+          "blog_title": "Guide des Meilleurs Jeux de Soirée sur Smartphone Sans Téléchargement",
+          "blog_desc": "Guide complet des meilleurs jeux de fête sur téléphone sans téléchargement. Règles, configurations et astuces pour réussir votre soirée sans pub.",
+          "blog_path": "/fr/blog/meilleurs-jeux-soiree-smartphone-amis/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/meilleurs-jeux-soiree-smartphone-amis/"
+        },
+        "es": {
+          "label": "Juegos en Móvil Gratis",
+          "h1": "Los Mejores Juegos de Fiesta para Jugar en el Móvil con Amigos",
+          "meta_desc": "Juega gratis en el móvil con amigos sin descargar apps ni ver anuncios. Disfruta de Whoops! y La Noche de los Lobos en un solo teléfono o navegador.",
+          "landing_path": "/es/juegos/juegos-para-fiestas-en-celular/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/juegos-para-fiestas-en-celular/",
+          "blog_title": "Guía Definitiva de Juegos de Fiesta para el Móvil: Diversión con Amigos sin Descargas",
+          "blog_desc": "Descubre cómo animar cualquier reunión de amigos usando un solo teléfono: reglas de Whoops! en 3 rondas y La Noche de los Lobos sin apps ni anuncios.",
+          "blog_path": "/es/blog/juegos-fiesta-movil-amigos-sin-descargar/",
+          "blog_url": "https://www.playwhoops.com/es/blog/juegos-fiesta-movil-amigos-sin-descargar/"
+        },
+        "zh": {
+          "label": "手机聚会游戏指南",
+          "h1": "朋友聚会手机派对游戏：零广告免下载，单台手机或在线开桌即玩",
+          "meta_desc": "找寻适合朋友聚会的手机派对游戏？Whoops! 带来零广告、免下载的极致聚会体验！支持单台手机传递游戏或多手机在线视频连线。内含词语猜霸（描述、单字、肢体模仿递进三轮）与《狼人之夜》（自带AI语音主持与智能AI替补）。无论4人小聚还是16人跨国派对，打开浏览器即可秒速开局！",
+          "landing_path": "/zh/games/shouji-paidui-youxi/",
+          "landing_url": "https://www.playwhoops.com/zh/games/shouji-paidui-youxi/",
+          "blog_title": "朋友聚会手机派对游戏全攻略：免下载零广告的高能玩乐指南",
+          "blog_desc": "深入解析适合朋友聚会的手机网页派对游戏！涵盖单手机传递猜词 3 轮策略、狼人杀 AI 语音主持与不同人数（4-16人）板子配置推荐。零广告免下载，让每一次聚会都充满笑声与高能推理。",
+          "blog_path": "/zh/blog/shouji-paidui-youxi-juhei-zhi-nan/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/shouji-paidui-youxi-juhei-zhi-nan/"
+        }
+      }
     }
   ],
-  "last_run_date": "2026-12-25"
+  "last_run_date": "2026-12-26"
 }
