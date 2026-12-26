@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - 'agent_seo.py'
+      - 'gsc_fixer.py'
       - 'seo_template.html'
       - 'blog_template.html'
       - '.github/workflows/seo_agent.yml'
@@ -37,7 +38,7 @@ jobs:
   autonomous-seo-and-blog:
     if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'feat(seo):')
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 50
     steps:
       - name: Récupérer le dépôt complet (avec historique Git pour le sitemap)
         uses: actions/checkout@v4
