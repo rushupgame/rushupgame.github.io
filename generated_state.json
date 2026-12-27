@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2026-12-27",
-  "gsc_quota_count": 2,
+  "gsc_quota_count": 3,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -423,6 +423,59 @@
           "blog_desc": "深度解析 Whoops! 猜词演戏派对玩法！从三轮递进规则、回合时长设定（45s对比60s）到团队分工与肢体表演秘籍，助你掌控全场气氛。",
           "blog_path": "/zh/blog/wan-zhuan-whoops-ti-yan-zai-xian-cai-ci-zhi-ti-biao-yan-you-xi/",
           "blog_url": "https://www.playwhoops.com/zh/blog/wan-zhuan-whoops-ti-yan-zai-xian-cai-ci-zhi-ti-biao-yan-you-xi/"
+        }
+      }
+    },
+    {
+      "id": "single-phone-no-equipment-game",
+      "theme": "day",
+      "focus": "both",
+      "legacy_fr_html": "jeu-hors-ligne-sans-wifi.html",
+      "updated_at": "2026-12-27",
+      "langs": {
+        "en": {
+          "label": "Single Phone Games",
+          "h1": "Pass-and-Play Party Games on One Single Phone",
+          "meta_desc": "Play hilarious pass-and-play party games on a single phone. No cards, boards, apps, or extra gear needed. Perfect for travel, cabins, and camping trips.",
+          "landing_path": "/games/pass-and-play-single-phone-games/",
+          "landing_url": "https://www.playwhoops.com/games/pass-and-play-single-phone-games/",
+          "blog_title": "The Ultimate Guide to Single-Phone Party Games for Cabins, Travel, and Camping",
+          "blog_desc": "Discover the best pass-and-play party games you can run on a single smartphone. Complete guide with rules, turn timers, and role setups for zero gear.",
+          "blog_path": "/blog/single-phone-party-games-travel-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/single-phone-party-games-travel-guide/"
+        },
+        "fr": {
+          "label": "1 Téléphone Zéro Matériel",
+          "h1": "Jeux d'Ambiance sur un Seul Téléphone : Zéro Matériel, 100% Fun",
+          "meta_desc": "Jouez sans boîte ni cartes avec un seul smartphone : mime Whoops! en 3 manches ou Loup-Garou narré par IA. Gratuit, sans pub ni appli, parfait en voyage !",
+          "landing_path": "/fr/jeux/jeu-sur-un-seul-telephone-sans-materiel/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/jeu-sur-un-seul-telephone-sans-materiel/",
+          "blog_title": "Le Guide Ultime des Jeux d'Ambiance sur un Seul Téléphone sans Matériel",
+          "blog_desc": "Comment transformer un unique smartphone en jeu de société d'ambiance complet. Règles, réglages de chrono et astuces pour animer vos vacances sans matériel.",
+          "blog_path": "/fr/blog/jeux-ambiance-un-seul-telephone-sans-materiel/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/jeux-ambiance-un-seul-telephone-sans-materiel/"
+        },
+        "es": {
+          "label": "Un Solo Móvil",
+          "h1": "Juegos de Mesa en un Solo Móvil: Sin Cartas ni Descargas",
+          "meta_desc": "Juega a Whoops! y La Noche de los Lobos pasando un único móvil. Sin descargar apps, sin cartas físicas ni tableros. ¡Diversión gratis en viajes y fiestas!",
+          "landing_path": "/es/juegos/juegos-un-solo-movil-sin-material/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/juegos-un-solo-movil-sin-material/",
+          "blog_title": "Guía Definitiva: Cómo Montar una Noche de Juegos con un Solo Móvil y Cero Cartas",
+          "blog_desc": "Guía completa para jugar en grupo pasando un único móvil. Descubre reglas de Whoops! y La Noche de los Lobos para viajes, campings y reuniones.",
+          "blog_path": "/es/blog/juegos-fiesta-solo-movil-sin-cartas/",
+          "blog_url": "https://www.playwhoops.com/es/blog/juegos-fiesta-solo-movil-sin-cartas/"
+        },
+        "zh": {
+          "label": "单手机无道具聚会",
+          "h1": "一部手机搞定全场：零道具免下载的聚会游戏神器",
+          "meta_desc": "旅行露营聚会没带卡牌？无需下载与注册，一台手机轮流传递即可畅玩Whoops!三轮猜词与狼人之夜。全员上场AI自动主持，随时开玩！",
+          "landing_path": "/zh/games/danbu-shouji-chuanwan-youxi/",
+          "landing_url": "https://www.playwhoops.com/zh/games/danbu-shouji-chuanwan-youxi/",
+          "blog_title": "单手机零道具聚会游戏完全指南：从露营帐篷到客厅沙发的派对方案",
+          "blog_desc": "旅行露营没带卡牌怎么玩？详解单手机传递猜词与狼人杀实战规则、时间节奏控制与人数阵容配置，零装备搞定高凝聚力派对。",
+          "blog_path": "/zh/blog/dan-shouji-wudaoju-juhui-youxi-zhinan/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/dan-shouji-wudaoju-juhui-youxi-zhinan/"
         }
       }
     }

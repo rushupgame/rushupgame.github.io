@@ -68,6 +68,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
 
+### [EN • Blog Playbook] The Ultimate Guide to Single-Phone Party Games for Cabins, Travel, and Camping
+- **URL**: https://www.playwhoops.com/blog/single-phone-party-games-travel-guide/
+- **Key Takeaway**: When traveling light, a single mobile browser running Whoops! replaces an entire suitcase of boxed party games. By combining pass-and-play mechanics, custom turn timers, and automated voice narration, groups of 3 to 16 players can enjoy fast-paced trivia mimes or high-stakes social deduction without apps, equipment, or rulebook arguments.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 3-5 Friends at a Remote Cabin | Night of the Wolves: Standard Mode, 4 Humans + 4 AI Bots (Seer, Witch, Werewolves). | Enable the male or female synthetic voice narrator and lay the phone face up in the middle of the dining table. |
+| Family Holiday with Kids (Ages 4-10) | Night of the Wolves: Family Mode (Cuddly Toy Rescue) or Whoops! with Kids Pack (60s timer). | Family Mode eliminates spooky night themes so youngsters can play social deduction without fear of elimination. |
+| Campfire or Tent Evening | Whoops! 3-Round Guessing: Pop Culture or History & Geography Deck (45s timer). | Round 3 sound effects and shadow mimes shine brilliantly against flickering campfire light. |
+| Airport Gate or Train Layover | Night of the Wolves: One Night Werewolf (Fast 5-minute bluff rounds). | Zero setup time allows complete high-intensity games between boarding announcements without unpacking luggage. |
+
+- **Q: How do you prevent players from peeking at secret roles on one phone?**
+  A: The interface features a shielded touch-to-reveal mechanic. The screen displays a blank prompt until the active player presses and holds the confirmation button with their palm shielding the screen. Releasing the screen hides the role instantly before passing.
+- **Q: What if our camping spot has weak cellular data?**
+  A: Whoops! runs as a lightweight progressive web application. Once the game page loads into your Safari or Chrome mobile browser cache, gameplay operates entirely client-side without consuming significant background cellular data.
+- **Q: How many teams work best for pass-and-play Whoops!?**
+  A: Two balanced teams of two to four players each provide the highest energy. Alternating turns between Team A and Team B keeps the single phone moving briskly, ensuring that no participant waits more than a minute between rounds.
+
 ### [EN • Blog Playbook] How to Play Online Charades: The Complete 3-Round Mime Guide
 - **URL**: https://www.playwhoops.com/blog/how-to-play-online-charades-3-round-mime-game/
 - **Key Takeaway**: Whoops! elevates standard charades into a fast-paced three-round party tournament played directly in your browser. By cycling the same deck through free description, single-word clues, and silent mime, teams rely on memory, inside jokes, and physical comedy. With integrated video rooms and zero downloads, it is the quickest way to organize remote or living-room game nights.
@@ -211,6 +229,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Pass-and-Play Party Games on One Single Phone
+- **URL**: https://www.playwhoops.com/games/pass-and-play-single-phone-games/
+- **Key Takeaway**: Stuck in a remote cabin, waiting at an airport gate, or gathered around a campfire with zero board games packed? Whoops! turns any single smartphone into an entire entertainment hub. Pass the phone around your circle for rapid-fire 3-round word guessing, or let our synthetic voice narrator moderate Night of the Wolves while everyone plays without sitting out. No physical cards, no app installs, and zero clutter.
+- **Quick Steps**: Open playwhoops.com in Safari or Chrome on any phone—no app download or player accounts required. → Choose your game mode: Pass-and-play Whoops! word guessing (/localgame/) or pass-and-play Night of the Wolves (/wolf/). → Select your themed decks or role setup, set your turn timer, and pass the single handset around the group. → Guess words, complete silent mimes, or follow the automated voice moderator to claim your group victory.
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Gear & Packing Space | ✅ Zero physical footprint. Runs completely in your mobile web browser on one device. | Bulky cardboard boxes, loose tokens that get lost in tents, or cards blown away by wind. |
+| Game Master Sacrifice | ✅ Automated voice narrator runs every Werewolf phase so 100% of your friends get to play. | One person must sit out every round with their eyes open reading script cards aloud. |
+| App Stores & Ads | ✅ 100% free with zero pop-up banner ads, zero logins, and zero app store installations. | Forced 30-second video ads between rounds, paywalls for extra cards, and heavy phone storage. |
+| Small Group Scaling | ✅ Intelligent AI bots round out social deduction matches when your cabin group has only 3-5 people. | Traditional Werewolf and social deduction games require an absolute minimum of 7-8 live humans. |
+
+- **Q: Can we really play party games with a whole group using only one phone?**
+  A: Yes. Whoops! features dedicated local pass-and-play modes for both games. In Whoops! word guessing, the active clue-giver holds the device for their 45 or 60-second turn before handing it to the next team. In Night of the Wolves, players pass the phone secretly to inspect their secret role or submit night actions before placing it in the center for public day debate.
+- **Q: Does everyone in the room need an internet connection?**
+  A: Only the single host phone needs web connectivity to load the browser page at playwhoops.com. None of the other players need their phones out, making it an ideal distraction-free tabletop activity for dinner tables, camping tents, vacation rentals, and long train rides.
+- **Q: How does Werewolf work on a single phone without someone moderating?**
+  A: Night of the Wolves features a synthetic voice Game Master. The automated narrator calls each character awake with ambient sound effects. During night turns, players discreetly pass the phone to perform Seer checks or Witch actions. Once day arrives, the phone announces casualties out loud, leaving the entire room free to debate.
+- **Q: What happens if we only have 3 or 4 players at our cabin?**
+  A: Both games adapt effortlessly. Whoops! guessing works wonderfully in pairs or small teams. For Night of the Wolves, you can activate smart AI bots that cast votes, simulate human bluffing, and introduce deceptive banter, allowing complete social deduction games even with small family groups.
 
 ### [EN • Game Mode] Online Charades & 3-Round Mime Party Game
 - **URL**: https://www.playwhoops.com/games/online-charades-mime-game/
@@ -380,6 +419,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Le Guide Ultime des Jeux d'Ambiance sur un Seul Téléphone sans Matériel
+- **URL**: https://www.playwhoops.com/fr/blog/jeux-ambiance-un-seul-telephone-sans-materiel/
+- **Key Takeaway**: Jouer sur un seul smartphone élimine le besoin d'emporter des boîtes encombrantes en vacances ou en bivouac. En combinant les devinettes Whoops! en trois manches et La Nuit des Loups avec narration vocale automatisée, un groupe de 3 à 16 participants profite d'une animation complète, gratuite et sans aucune application à installer.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| 3 à 5 joueurs (Chalet ou Bivouac) | La Nuit des Loups • 1 Nuit Express + 2 Bots IA | La partie se boucle en 5 minutes : le bluff est immédiat et personne n'attend son tour. |
+| 6 à 10 joueurs (Apéro ou Soirée) | Whoops! Classique • Sablier 45s • Thème Pop Culture | Deux équipes équilibrées ; faites tourner l'ordre des orateurs pour tester tous les styles de mime. |
+| Famille avec enfants (Dès 4 ans) | La Nuit des Loups • Mode Famille (Doudous cachés) | Zéro mort dramatique : les enfants envoyés au coin continuent de participer aux discussions. |
+| 11 à 16 joueurs (Grande Tablée) | Whoops! 3 Manches • Sablier 30s • 3 Équipes | Un chrono ultra-court à 30 secondes évite la baisse d'attention des joueurs assis au bout de la table. |
+
+- **Q: Peut-on jouer sans réseau cellulaire ou hors ligne ?**
+  A: Le chargement initial requiert une brève connexion internet pour afficher la page sur playwhoops.com. Toutefois, le script étant très léger, quelques secondes sous une couverture 3G minimale suffisent pour charger l'intégralité du moteur de jeu et continuer sans accroc au fond des bois.
+- **Q: Quelle est la durée moyenne d'une partie sur un seul appareil ?**
+  A: Une partie de Whoops! en trois manches dure environ 20 à 30 minutes selon la taille du groupe et la durée choisie du sablier. Une session de La Nuit des Loups oscille entre 5 minutes pour la variante 'Une Nuit' et 15 à 20 minutes pour le mode standard avec débats complets.
+- **Q: Comment éviter la triche quand on passe le téléphone la nuit ?**
+  A: Le jeu intègre un écran noir de transition demandant explicitement de toucher l'écran pour dévoiler les cartes. Le narrateur vocal dicte le rythme en invitant tout le monde à fermer les yeux ou à tapoter la table des mains pour couvrir les bruits de manipulation du smartphone.
+
 ### [FR • Blog Playbook] Guide Ultime du Jeu de Mime et Charades en 3 Manches sur Navigateur
 - **URL**: https://www.playwhoops.com/fr/blog/regles-jeu-mime-charades-en-ligne/
 - **Key Takeaway**: Le jeu de mime en 3 manches sur Whoops! repose sur un principe d'ancrage mémoriel : faire deviner la même liste de mots à travers trois niveaux de contrainte croissante (parole libre, mot unique, puis mime silencieux). En adaptant le timer (45s ou 60s) et en mémorisant les indices clés dès le premier tour, votre équipe maximise ses chances de victoire sans aucun matériel physique.
@@ -541,6 +598,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Jeux d'Ambiance sur un Seul Téléphone : Zéro Matériel, 100% Fun
+- **URL**: https://www.playwhoops.com/fr/jeux/jeu-sur-un-seul-telephone-sans-materiel/
+- **Key Takeaway**: En voyage, en refuge ou en vacances sans connexion, Whoops! transforme un unique smartphone en arène de fête instantanée. Lancez la devinette en trois manches avec un paquet de cartes partagé ou orchestrez une Nuit des Loups complète grâce au Maître du Jeu vocal automatisé. Aucun matériel encombrant à transporter, aucune application à installer et zéro publicité pour gâcher vos fous rires.
+- **Quick Steps**: Ouvrez playwhoops.com sur le navigateur de votre smartphone, sans téléchargement préalable ni compte requis. → Choisissez votre univers : les 3 manches frénétiques de Whoops! (/localgame/) ou les rôles secrets de La Nuit des Loups (/wolf/). → Ajustez vos préférences de jeu en quelques secondes : thèmes favoris, durée du sablier ou attribution des pouvoirs. → Passez l'appareil de joueur en joueur pour mimer, deviner, voter ou accomplir discrètement votre rituel nocturne !
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Matériel & Encombrement | ✅ 1 seul smartphone pour tous, zéro carte volante, zéro pion égaré | Boîtes lourdes à transporter, cartes abîmées par les boissons ou le vent |
+| Animation & Arbitrage | ✅ Chrono automatique et narrateur IA vocal pour que tout le monde joue | Un joueur exclu de l'intrigue qui passe la partie à lire un livret de règles |
+| Fluidité de la partie | ✅ 100% gratuit, aucun compte requis et zéro coupure publicitaire en jeu | Vidéos promotionnelles obligatoires et bannières qui bloquent les actions |
+| Gestion des effectifs | ✅ Bots IA intelligents pour compléter la table de 1 à 16 joueurs si besoin | Partie annulée s'il manque des participants pour équilibrer les équipes |
+
+- **Q: Comment faire pour jouer à plusieurs sur un seul smartphone sans matériel ?**
+  A: Rendez-vous simplement sur playwhoops.com avec votre navigateur mobile et lancez le mode local. Pour Whoops!, le joueur actif prend le téléphone pour faire deviner un maximum de cartes à son équipe avant la fin du sablier, puis passe l'appareil. Pour La Nuit des Loups, chaque participant consulte secrètement son rôle sur l'écran avant que la voix IA ne guide les débats.
+- **Q: Faut-il installer une application pour jouer en mode pass-and-play ?**
+  A: Non, aucune application n'est nécessaire. Whoops! fonctionne directement sur n'importe quel navigateur moderne (Safari, Chrome, Firefox) que ce soit sur iPhone ou Android. Vous n'avez pas besoin de créer de profil, de renseigner d'adresse e-mail ou de payer pour débloquer les thèmes.
+- **Q: Comment La Nuit des Loups gère-t-elle le secret des rôles sur un seul écran ?**
+  A: La distribution s'opère de façon confidentielle : le téléphone est transmis à chaque participant, qui touche l'écran pour révéler son rôle à l'abri des regards puis verrouille l'affichage avant de donner l'appareil à son voisin. Pendant la nuit, le narrateur vocal donne les ordres à voix haute et l'écran s'anime discrètement.
+- **Q: Que faire si notre groupe est impair ou s'il manque des joueurs ?**
+  A: Pour Whoops!, les équipes impaires peuvent alterner un joueur tournant qui devine avec chaque camp. Pour La Nuit des Loups, vous pouvez activer les bots IA : ils comblent les places manquantes, argumentent, bluffent et votent intelligemment, rendant le jeu accessible de 1 à 16 participants.
 
 ### [FR • Game Mode] Le Jeu de Mime et Charades en Ligne Ultime
 - **URL**: https://www.playwhoops.com/fr/jeux/jeu-de-mime-en-ligne/
@@ -710,13 +788,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
-### [FR • Game Mode] Le meilleur jeu de société sans wifi (Totalement Hors Ligne)
-- **URL**: https://www.playwhoops.com/jeu-hors-ligne-sans-wifi.html
-- **Key Takeaway**: Activez le mode avion. La partie continue !
-
 ### [FR • Game Mode] L'Icebreaker en ligne parfait pour vos équipes
 - **URL**: https://www.playwhoops.com/team-building-en-ligne.html
 - **Key Takeaway**: Soudez vos collaborateurs en 15 minutes, à distance ou au bureau.
+
+### [ES • Blog Playbook] Guía Definitiva: Cómo Montar una Noche de Juegos con un Solo Móvil y Cero Cartas
+- **URL**: https://www.playwhoops.com/es/blog/juegos-fiesta-solo-movil-sin-cartas/
+- **Key Takeaway**: No necesitas cargar con cajas pesadas ni comprar barajas para animar una reunión. Con un único smartphone y una pestaña de navegador, Whoops! y La Noche de los Lobos ofrecen horas de risas, mímica y engaños gracias a temporizadores integrados, narradores por voz y bots de IA, sin descargas ni registros.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 4 a 5 amigos en cabaña o viaje | La Noche de los Lobos: 1 Noche + 2 Bots IA | Ideal para partidas cortas de 5 minutos de deducción pura sin tiempos muertos. |
+| 6 a 10 jugadores en fiesta o camping | Whoops! Local (Mazos Cultura Pop + Cine) a 45s | Crea dos equipos enfrentados sentados en círculo alterno para maximizar el pique. |
+| Familia mixta (niños + abuelos) | Lobos Modo Familia o Whoops! Pack Infantil a 60s | El modo peluches evita llantos y el cronómetro holgado permite a los peques expresarse. |
+| Grupo grande de 10 a 16 personas | La Noche de los Lobos Estándar con Vidente y Bruja | Sube el volumen del narrador de voz para que guíe la asamblea sin gritos. |
+
+- **Q: ¿Qué pasa si alguien ve la carta de otro por accidente al pasar el móvil?**
+  A: La plataforma incluye un escudo de privacidad visual. Para consultar tu rol en La Noche de los Lobos o activar tu turno en Whoops!, debes mantener presionado un botón discreto tras verificar que nadie tiene ángulo de visión directa hacia la pantalla.
+- **Q: ¿Consume mucha batería jugar durante horas con un solo móvil?**
+  A: No. Al ejecutarse directamente en el navegador sin gráficos pesados en 3D ni motores de videojuego sobrecargados, el consumo energético es muy moderado. Puedes jugar varias partidas completas durante horas gastando apenas un 10-15% de batería.
+- **Q: ¿Se puede alternar entre Whoops! y La Noche de los Lobos en la misma velada?**
+  A: Sí, ambos títulos están alojados en la misma plataforma web playwhoops.com. Puedes comenzar calentando motores y rompiendo el hielo con la mímica de Whoops! y pasar después a la tensión social de los Lobos con un simple clic.
 
 ### [ES • Blog Playbook] Guía Definitiva de Charadas y Mímica Online: Reglas, Estrategia y Dinámicas en 3 Rondas
 - **URL**: https://www.playwhoops.com/es/blog/guia-charadas-mimica-online-reglas/
@@ -879,6 +971,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] Juegos de Mesa en un Solo Móvil: Sin Cartas ni Descargas
+- **URL**: https://www.playwhoops.com/es/juegos/juegos-un-solo-movil-sin-material/
+- **Key Takeaway**: ¿Estás de viaje, de acampada o en una cabaña sin juegos de mesa en la maleta? Con Whoops! no necesitas cartas de papel, tableros ni lápices. Pasa un único smartphone de mano en mano para jugar a adivinar personajes por turnos o vive la intriga de La Noche de los Lobos con un narrador de voz inteligente. Gratis, sin registrarte y 100% en tu navegador.
+- **Quick Steps**: Abre playwhoops.com en el navegador de cualquier teléfono sin instalar apps ni crear cuentas. → Elige tu modo: adivina y mima con Whoops! o activa La Noche de los Lobos con narrador de voz. → Pasa el móvil al siguiente jugador en cada turno o durante las fases nocturnas secretas. → Suma puntos por equipo o descubre a los lobos antes de que eliminen a toda la aldea.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Equipaje y transporte | ✅ Cero peso: juegas desde cualquier navegador sin cajas, tableros ni cartas. | Ocupa espacio en la maleta y las cartas se doblan, manchan o pierden. |
+| Moderador o árbitro | ✅ Narrador con voz IA automática para que todos los presentes jueguen. | Un jugador debe quedarse fuera de la partida para dirigir la noche. |
+| Jugadores incompletos | ✅ Bots de IA rellenan asientos vacíos de 1 a 16 jugadores al instante. | Requiere un mínimo estricto de 8 personas para funcionar bien. |
+| Anuncios y descargas | ✅ 100% gratis, sin registro, sin descargar apps y sin publicidad invasiva. | Apps móviles clásicas saturadas de banners y compras integradas. |
+
+- **Q: ¿Cómo funciona el modo pasa y juega con un solo teléfono?**
+  A: En Whoops!, el jugador de turno sostiene el móvil mientras corre el temporizador para hacer adivinar palabras a su equipo antes de pasarlo al rival. En La Noche de los Lobos local (/wolf/), el teléfono se pasa en silencio durante la noche para que cada persona mire su rol o use habilidades guiadas por la voz del narrador.
+- **Q: ¿Necesitamos conexión a internet rápida para jugar?**
+  A: Solo necesitas una conexión ligera para cargar la página web en tu navegador móvil (Safari, Chrome o Firefox). Una vez iniciada la partida, el consumo de datos es mínimo y no requiere descargas pesadas ni sincronización compleja de múltiples terminales.
+- **Q: ¿Cuántas personas pueden jugar alrededor de un solo móvil?**
+  A: En Whoops! puedes jugar desde 4 hasta más de 20 personas divididas en dos equipos dinámicos. En La Noche de los Lobos local, pueden participar de 1 a 16 jugadores gracias a la opción de integrar bots de inteligencia artificial que suplen plazas vacías.
+- **Q: ¿Es seguro pasar el móvil sin que otros vean los roles secretos?**
+  A: Sí. La interfaz cuenta con pantallas de confirmación ciegas y avisos de privacidad. Nadie ve su rol hasta pulsar 'Ver mi carta' con el móvil orientado hacia sí mismo, asegurando un secreto absoluto incluso en grupos grandes.
 
 ### [ES • Game Mode] El Juego de Mímica y Charadas Definitivo en Navegador
 - **URL**: https://www.playwhoops.com/es/juegos/juego-de-mimica-online/
@@ -1048,6 +1161,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 单手机零道具聚会游戏完全指南：从露营帐篷到客厅沙发的派对方案
+- **URL**: https://www.playwhoops.com/zh/blog/dan-shouji-wudaoju-juhui-youxi-zhinan/
+- **Key Takeaway**: 忘记带实体桌游卡牌绝非聚会灾难。利用Whoops!的单机传递机制，仅凭一部智能手机即可无缝运行三轮猜词与全语音狼人杀。掌握合理的每轮计时（45秒至60秒）、分队轮换法则与AI主持配置，就能在任何无道具场景下点燃全场气氛。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 露营帐篷 / 4-5人亲密小局 | 《狼人之夜》一夜狼模式 或 《Whoops!》精选双人轮流对决（60秒计时） | 无需复杂算分，以笑声为导向，每局5分钟快速轮转洗牌。 |
+| 度假木屋 / 6-8人熟人好友 | 《Whoops!》影视动漫词包（45秒高压计时，分2队对抗） | 第二轮与第三轮严禁任何废字，肢体动作越夸张得分率越高。 |
+| 家庭三代同堂（老少咸宜） | 《狼人之夜》家庭温情模式 + 《Whoops!》儿童家庭包（60秒计时） | 允许孩子自由加入模仿表演，弱化竞争积分，强化互动成就感。 |
+| 团队旅行长途大巴 / 高铁中途 | 《Whoops!》历史地理/流行文化卡包（纯第一轮与第二轮轻声版） | 省略大动作肢体模仿，专注单字心有灵犀猜词，文明不扰民。 |
+
+- **Q: 手机传递玩狼人杀，如何防止玩家靠拿手机的时间长短来猜身份？**
+  A: 《狼人之夜》单机模式贴心地设置了“防时差干扰逻辑”。无论该角色今夜是否有技能需释放，系统界面都会预留均等的阅读与假动作思考倒计时，平民同样需要点击确认与静候，杜绝通过传递间隔盘逻辑。
+- **Q: 单部手机传递如果电量不足怎么办，支持断点继续吗？**
+  A: 游戏基于轻量化网页技术构建，耗电量远低于重度3D手游。如果不慎息屏或刷新，只要在同一浏览器中重新激活，通常能保留当场局分。随身备一个充电宝即可支持整夜连续游玩。
+- **Q: 《Whoops!》猜词游戏必须严格按照三轮来进行吗？**
+  A: 系统默认按照经典的“自由描述 → 单字密码 → 纯肢体默剧”递进，这是乐趣最大化的黄金链条。但您也可以在房间设置中根据场地限制（如狭小车厢）自由跳过第三轮，完全由队伍自定义决定。
+
 ### [ZH • Blog Playbook] 玩转 Whoops!：从破冰到爆笑的在线猜词与无声肢体完全指南
 - **URL**: https://www.playwhoops.com/zh/blog/wan-zhuan-whoops-ti-yan-zai-xian-cai-ci-zhi-ti-biao-yan-you-xi/
 - **Key Takeaway**: Whoops! 通过“自由描述、一词锁定、全哑剧表演”的三轮递进机制，让同一套记忆卡牌在肢体与神情中不断爆发出意料之外的笑料。无论使用单手机本地击鼓传花还是开启内置视频房远程连线，合理设置倒计时和题卡都能让各类聚会瞬间沸腾。
@@ -1209,6 +1340,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 一部手机搞定全场：零道具免下载的聚会游戏神器
+- **URL**: https://www.playwhoops.com/zh/games/danbu-shouji-chuanwan-youxi/
+- **Key Takeaway**: 旅行途中、露营帐篷或是朋友小聚，发现忘带桌游卡牌？Whoops! 彻底摆脱实体道具束缚。无需下载App或注册账号，仅凭一台手机在玩家手中轮流传递，就能畅玩爆笑的三轮猜词《Whoops!》或拥有AI语音法官的《狼人之夜》。无广告打扰，哪怕身处偏远木屋也能让全场笑声不断。
+- **Quick Steps**: 任何一人使用手机浏览器打开 playwhoops.com，选择《Whoops!》单机传递或《狼人之夜》本地模式。 → 挑选心仪卡包（影视动漫、流行文化或儿童专区），自定义每轮猜词倒计时与参赛队伍。 → 屏幕朝向当前出题人，限时内尽力描述或表演，猜对轻触得分，时间结束将手机递给下一位队友。 → 若是狼人杀模式，手机在黑夜依次传递确认角色，AI合成语音自动播报控场，随后全员展开无死角辩论！
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 收纳与便携性 | ✅ 只需一台手机，随时随地在任何浏览器即开即玩，零重量负荷 | 实体卡牌盒子笨重易受潮、零件易丢，野外露营或高铁上极难展开 |
+| 准备与规则上手 | ✅ 界面直观引导，AI自动计时与算分，30秒完成队伍创建与发牌 | 需要阅读厚厚说明书，人工洗牌、发牌、记分，容易出现错漏 |
+| 裁判与人员参与度 | ✅ AI语音法官全程执裁，全员皆为玩家，支持单人练习与AI替补 | 必须牺牲一名玩家闭眼当上帝主持，凑不齐固定人数往往无法开局 |
+| 广告与打扰 | ✅ 无广告干扰，无强制内购，无须各人分别下载同款软件 | 多数免费派对App充斥开屏与悬浮视频广告，要求每人下载且版本常不兼容 |
+
+- **Q: 手机聚会游戏在没有网络信号的野外露营能玩吗？**
+  A: 只要在有网络时提前在手机浏览器中加载好页面，游戏核心逻辑与本地词库即可顺畅运行。单机传递模式无需所有玩家同时联网，是荒野露营与长途航班的绝佳伴侣。
+- **Q: 一部手机轮流传递，后排的人看不清屏幕怎么办？**
+  A: 单机传递模式专为面对面互动设计：答题阶段只有当前回合的描述者拿着手机看词，全场所有队员只需听其口述或看其肢体动作猜词，完全不需要围观屏幕，互动性极强。
+- **Q: 玩狼人杀时单机传递会不会被别人偷看身份？**
+  A: 完全不会。本地《狼人之夜》设计了防窥隐私确认机制，手机传递到玩家手中时需手动点击“确认本人”才展示角色，暗夜行动完成后点击“隐藏”，严防偷看与反光泄密。
+- **Q: 单手机模式最多可以支持多少人一起玩？**
+  A: 《Whoops!》猜词游戏支持任意人数分为2至4组对抗，哪怕二三十人的团建派对也能共用一部手机；《狼人之夜》单机模式则完美支持4至16人轮流传递与投票。
 
 ### [ZH • Game Mode] 在线猜词与无声肢体派对游戏
 - **URL**: https://www.playwhoops.com/zh/games/zaixian-bihua-caici/

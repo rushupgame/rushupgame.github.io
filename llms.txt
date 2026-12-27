@@ -35,6 +35,7 @@
 ## Party Game Modes & Occasions
 
 ### English (EN)
+- [Pass-and-Play Party Games on One Single Phone](https://www.playwhoops.com/games/pass-and-play-single-phone-games/): Play hilarious pass-and-play party games on a single phone. No cards, boards, apps, or extra gear needed. Perfect for travel, cabins, and camping trips.
 - [Online Charades & 3-Round Mime Party Game](https://www.playwhoops.com/games/online-charades-mime-game/): Play online charades and 3-round mime guessing games with friends on any phone or PC. Zero downloads, zero ads, and instant built-in video rooms.
 - [Play Party Games on Video Call with Long-Distance Friends](https://www.playwhoops.com/games/games-to-play-on-video-call/): Play party games on video call with long-distance friends and family. Built-in webcams, secret roles, synced timers, and zero downloads.
 - [Unforgettable Party Games for Large Groups of 8 to 16+ Players](https://www.playwhoops.com/games/party-games-for-large-groups/): Host epic 8 to 16+ player party game nights instantly. Play 3-round team guessing or automated Werewolf in your browser with zero apps, zero ads, and zero friction.
@@ -45,6 +46,7 @@
 - [Epic New Year's Eve Party Games Before the Midnight Countdown](https://www.playwhoops.com/games/new-years-eve-party-games-for-groups/): Electrify your New Year's Eve party before midnight! Play Whoops! and Werewolf right in your phone's browser with 4 to 16 guests. No apps or cleanup.
 
 ### Français (FR)
+- [Jeux d'Ambiance sur un Seul Téléphone : Zéro Matériel, 100% Fun](https://www.playwhoops.com/fr/jeux/jeu-sur-un-seul-telephone-sans-materiel/): Jouez sans boîte ni cartes avec un seul smartphone : mime Whoops! en 3 manches ou Loup-Garou narré par IA. Gratuit, sans pub ni appli, parfait en voyage !
 - [Le Jeu de Mime et Charades en Ligne Ultime](https://www.playwhoops.com/fr/jeux/jeu-de-mime-en-ligne/): Jouez au jeu de mime et charades en ligne sur navigateur. 3 manches explosives, visio intégrée ou 1 smartphone partagé, 100% gratuit et sans pub !
 - [Les Meilleurs Jeux en Visioconférence pour Garder le Contact à Distance](https://www.playwhoops.com/fr/jeux/jeu-en-visio-a-distance/): Jouez gratuitement en visio avec vos amis lointains ! Devinez en 3 manches ou survivez au Loup-Garou avec caméras intégrées et MJ vocal automatique.
 - [Les Meilleurs Jeux d'Ambiance en Ligne pour Grands Groupes](https://www.playwhoops.com/fr/jeux/jeu-pour-grand-groupe/): Animez vos grands groupes de 8 à 16+ joueurs sans appli ni pub. Mime en 3 manches ou Loup-Garou avec maître du jeu vocal et bots IA.
@@ -53,10 +55,10 @@
 - [Soirée Jeux en Famille : Fous Rires pour Enfants et Grands-Parents](https://www.playwhoops.com/fr/jeux/jeu-en-famille/): Jeux en ligne gratuits pour enfants dès 4 ans et grands-parents. Devinettes Whoops! Pack Enfants et Loup-Garou Mode Famille sans élimination sombre.
 - [Jeux de Noël en Famille : Animez vos Repas de Fête](https://www.playwhoops.com/fr/jeux/jeux-repas-noel-fetes-en-famille/): Animez vos repas de Noël et réveillons en famille sans pub ni boîte ! Jouez à Whoops! et La Nuit des Loups sur un seul smartphone de 6 à 99 ans gratuitement.
 - [Les Meilleurs Jeux de Soirée pour le Réveillon du Nouvel An](https://www.playwhoops.com/fr/jeux/jeux-soiree-nouvel-an-reveillon/): Animez votre réveillon du 31 décembre avec nos jeux festifs gratuits sur navigateur. Mimes, devinettes ou Loup-Garou : zéro appli, ambiance garantie !
-- [Le meilleur jeu de société sans wifi (Totalement Hors Ligne)](https://www.playwhoops.com/jeu-hors-ligne-sans-wifi.html): Jouez partout sans connexion internet ! Whoops! est un jeu de devinettes hors ligne idéal pour la voiture, l'avion ou les vacances. 100% gratuit et sans wifi.
 - [L'Icebreaker en ligne parfait pour vos équipes](https://www.playwhoops.com/team-building-en-ligne.html): Dynamisez vos réunions et afterworks avec le meilleur jeu brise-glace en ligne. Un team building à distance en 3 manches pour renforcer la cohésion d'équipe.
 
 ### Español (ES)
+- [Juegos de Mesa en un Solo Móvil: Sin Cartas ni Descargas](https://www.playwhoops.com/es/juegos/juegos-un-solo-movil-sin-material/): Juega a Whoops! y La Noche de los Lobos pasando un único móvil. Sin descargar apps, sin cartas físicas ni tableros. ¡Diversión gratis en viajes y fiestas!
 - [El Juego de Mímica y Charadas Definitivo en Navegador](https://www.playwhoops.com/es/juegos/juego-de-mimica-online/): Juega a las charadas y mímica online en 3 rondas sin descargas ni registros. Crea tu sala con videollamada web integrada o juega en 1 móvil local.
 - [Los Mejores Juegos Online para Videollamadas y Amigos a Distancia](https://www.playwhoops.com/es/juegos/juegos-por-videollamada-a-distancia/): Diviértete a distancia con amigos y familia. Juega gratis desde el navegador a juegos de adivinanzas y lobos con video integrado. ¡Sin descargas!
 - [Juegos de Fiesta Gratis para Grupos Grandes y Reuniones](https://www.playwhoops.com/es/juegos/juegos-para-grupos-grandes/): Descubre los mejores juegos para grupos grandes: mímica por equipos y La Noche de los Lobos hasta 16 jugadores, gratis en el navegador y sin descargas.
@@ -67,6 +69,7 @@
 - [Juegos de Nochevieja para jugar antes de las uvas](https://www.playwhoops.com/es/juegos/juegos-nochevieja-ano-nuevo-amigos/): Anima tu fiesta de Fin de Año con juegos de mímica y deducción en el navegador. Para 4 a 16 jugadores, sin apps, sin registros y sin anuncios.
 
 ### 简体中文 (ZH)
+- [一部手机搞定全场：零道具免下载的聚会游戏神器](https://www.playwhoops.com/zh/games/danbu-shouji-chuanwan-youxi/): 旅行露营聚会没带卡牌？无需下载与注册，一台手机轮流传递即可畅玩Whoops!三轮猜词与狼人之夜。全员上场AI自动主持，随时开玩！
 - [在线猜词与无声肢体派对游戏](https://www.playwhoops.com/zh/games/zaixian-bihua-caici/): 免费网页版猜词肢体表演游戏！跨三轮渐进挑战：自由描述、一词提示、无声肢体演绎。支持单手机传玩或内置视频远程联机，无广告无插件，即开即玩！
 - [打破屏幕阻隔：异地视频连线破冰与派对游戏](https://www.playwhoops.com/zh/games/yuancheng-shipin-lianxian-youxi/): 异地朋友视频通话不知道玩什么？Whoops! 提供免下载、带内置视频连线与自动语音法官的猜词游戏和狼人杀，支持1到16人跨国畅玩。
 - [8至16人大型聚会派对游戏：零下载·零广告·AI全自动主持](https://www.playwhoops.com/zh/games/duoren-dabaotuan-juhui-youxi/): 寻找适合8到16人大型聚餐、公司团建或线上好友连麦的大型多人派对游戏？Whoops! 带来零广告、免下载的3轮词语猜猜乐与狼人之夜！支持单手机传递与在线视频房间，配有AI语音法官主持和智能AI机器人补位，让8-16人大型派对告别冷场与复杂规则，打开浏览器即可即刻开启全场嗨翻的无缝互动破冰体验！
@@ -79,6 +82,7 @@
 ## Game Night Blog & Tactical Playbooks
 
 ### English (EN)
+- [The Ultimate Guide to Single-Phone Party Games for Cabins, Travel, and Camping](https://www.playwhoops.com/blog/single-phone-party-games-travel-guide/): Discover the best pass-and-play party games you can run on a single smartphone. Complete guide with rules, turn timers, and role setups for zero gear.
 - [How to Play Online Charades: The Complete 3-Round Mime Guide](https://www.playwhoops.com/blog/how-to-play-online-charades-3-round-mime-game/): Master online charades with our ultimate 3-round mime guide. Learn setup tips, card strategies, timer pacing, and video party hosting without apps.
 - [The Ultimate Guide to Video Call Games for Long-Distance Groups](https://www.playwhoops.com/blog/video-call-games-long-distance-guide/): Host seamless remote game nights across time zones. Master in-browser video party games, calibrated timers, and secret roles with zero lag.
 - [The Definitive Large-Group Party Game Guide: How to Host 8 to 16+ Players Without Chaos](https://www.playwhoops.com/blog/large-group-party-games-guide/): Master party games for 8 to 16+ players. Learn optimal round timers, team drafting strategies, and Werewolf role setups for big family and corporate game nights.
@@ -89,6 +93,7 @@
 - [The Ultimate New Year's Eve Countdown Game Guide: From Drinks to Midnight](https://www.playwhoops.com/blog/new-years-eve-party-countdown-games/): Host the ultimate New Year's Eve countdown with fast browser party games. Step-by-step setups, timer pacing, and role combos for 4 to 16 players.
 
 ### Français (FR)
+- [Le Guide Ultime des Jeux d'Ambiance sur un Seul Téléphone sans Matériel](https://www.playwhoops.com/fr/blog/jeux-ambiance-un-seul-telephone-sans-materiel/): Comment transformer un unique smartphone en jeu de société d'ambiance complet. Règles, réglages de chrono et astuces pour animer vos vacances sans matériel.
 - [Guide Ultime du Jeu de Mime et Charades en 3 Manches sur Navigateur](https://www.playwhoops.com/fr/blog/regles-jeu-mime-charades-en-ligne/): Découvrez comment maîtriser le jeu de mime et charades en 3 manches. Règles officielles, configuration en visio ou local et tactiques gagnantes !
 - [Animer Vos Soirées à Distance : Le Guide Ultime des Jeux en Visioconférence](https://www.playwhoops.com/fr/blog/jeux-multijoueur-visio-distance/): Découvrez comment animer vos appels vidéo et soirées à distance avec des jeux de devinettes et de déduction sociale sans téléchargement.
 - [Le Guide Ultime des Jeux d'Ambiance pour Grands Groupes (8 à 16+ Joueurs)](https://www.playwhoops.com/fr/blog/guide-jeux-ambiance-grands-groupes-8-16-joueurs/): Comment animer une soirée de 8 à 16+ joueurs sans temps mort ? Règles d'équipes, réglages de timers et compositions Loup-Garou décryptés.
@@ -100,6 +105,7 @@
 - [Le Guide Ultime des Jeux de Société pour Votre Repas de Noël en Famille](https://www.playwhoops.com/fr/blog/jeux-de-societe-noel-famille-guide/): Découvrez comment animer votre repas de Noël avec des jeux rapides sans pub. De 6 à 99 ans, passez un seul téléphone et créez des souvenirs inoubliables.
 
 ### Español (ES)
+- [Guía Definitiva: Cómo Montar una Noche de Juegos con un Solo Móvil y Cero Cartas](https://www.playwhoops.com/es/blog/juegos-fiesta-solo-movil-sin-cartas/): Guía completa para jugar en grupo pasando un único móvil. Descubre reglas de Whoops! y La Noche de los Lobos para viajes, campings y reuniones.
 - [Guía Definitiva de Charadas y Mímica Online: Reglas, Estrategia y Dinámicas en 3 Rondas](https://www.playwhoops.com/es/blog/guia-charadas-mimica-online-reglas/): Domina el juego de charadas y mímica en 3 rondas. Estrategias de comunicación, gestión de temporizadores (45s vs 60s) y mejores combinaciones de grupo.
 - [Cómo Organizar la Partida Perfecta por Videollamada con Amigos y Familia](https://www.playwhoops.com/es/blog/juegos-para-videollamada-con-amigos/): Descubre cómo organizar noches de juegos inolvidables a distancia. Consejos de temporizadores, roles y dinámicas para videollamadas con amigos.
 - [Guía Definitiva de Juegos de Fiesta para Grupos Grandes (8 a 16+ Jugadores)](https://www.playwhoops.com/es/blog/juegos-para-grupos-grandes-fiestas/): Aprende a dinamizar reuniones de 8 a 16+ personas con juegos de mesa online gratuitos, roles secretos y dinámicas por equipos sin tiempos muertos.
@@ -111,6 +117,7 @@
 - [Juegos de Navidad en Familia: La Guía Definitiva de Sobremesa](https://www.playwhoops.com/es/blog/juegos-navidad-familia-cena-fiestas/): Descubre los mejores juegos de sobremesa para Navidad. Reglas, consejos y minijuegos gratis en un solo móvil para reunir a niños, padres y abuelos.
 
 ### 简体中文 (ZH)
+- [单手机零道具聚会游戏完全指南：从露营帐篷到客厅沙发的派对方案](https://www.playwhoops.com/zh/blog/dan-shouji-wudaoju-juhui-youxi-zhinan/): 旅行露营没带卡牌怎么玩？详解单手机传递猜词与狼人杀实战规则、时间节奏控制与人数阵容配置，零装备搞定高凝聚力派对。
 - [玩转 Whoops!：从破冰到爆笑的在线猜词与无声肢体完全指南](https://www.playwhoops.com/zh/blog/wan-zhuan-whoops-ti-yan-zai-xian-cai-ci-zhi-ti-biao-yan-you-xi/): 深度解析 Whoops! 猜词演戏派对玩法！从三轮递进规则、回合时长设定（45s对比60s）到团队分工与肢体表演秘籍，助你掌控全场气氛。
 - [异地朋友视频聚会玩什么？2024年最受欢迎的远程连麦游戏指南](https://www.playwhoops.com/zh/blog/yuan-cheng-shi-pin-lian-xian-you-xi-gong-lue/): 盘点最适合异地视频连线的在线破冰与狼人杀游戏。无需下载，带内置视频、AI语音法官与计时器，让远距离友情持续升温的秘诀。
 - [8至16人大型聚会派对游戏指南：破冰技巧与大桌阵容配置全攻略](https://www.playwhoops.com/zh/blog/large-group-party-games-guide/): 聚会人数达到8至16人时，如何保证每个人都有充分的参与感？本文深入解析适合大型群体的派对游戏实战策略，涵盖《Whoops!》三轮词语猜猜乐与《狼人之夜》大桌板子配置。从发言倒计时设定、AI语音法官托管到多队破冰技巧，助你轻松掌控大型聚会氛围，打造零广告、无冷场的爆笑互动体验！
