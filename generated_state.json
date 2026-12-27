@@ -1,6 +1,6 @@
 {
-  "gsc_quota_date": "2026-12-26",
-  "gsc_quota_count": 3,
+  "gsc_quota_date": "2026-12-27",
+  "gsc_quota_count": 1,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -319,7 +319,60 @@
           "blog_url": "https://www.playwhoops.com/zh/blog/large-group-party-games-guide/"
         }
       }
+    },
+    {
+      "id": "video-call-games-long-distance",
+      "theme": "night",
+      "focus": "both",
+      "legacy_fr_html": "jeu-en-visio-a-distance.html",
+      "updated_at": "2026-12-27",
+      "langs": {
+        "en": {
+          "label": "Video Call Long Distance",
+          "h1": "Play Party Games on Video Call with Long-Distance Friends",
+          "meta_desc": "Play party games on video call with long-distance friends and family. Built-in webcams, secret roles, synced timers, and zero downloads.",
+          "landing_path": "/games/games-to-play-on-video-call/",
+          "landing_url": "https://www.playwhoops.com/games/games-to-play-on-video-call/",
+          "blog_title": "The Ultimate Guide to Video Call Games for Long-Distance Groups",
+          "blog_desc": "Host seamless remote game nights across time zones. Master in-browser video party games, calibrated timers, and secret roles with zero lag.",
+          "blog_path": "/blog/video-call-games-long-distance-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/video-call-games-long-distance-guide/"
+        },
+        "fr": {
+          "label": "Jeux en Visio",
+          "h1": "Les Meilleurs Jeux en Visioconférence pour Garder le Contact à Distance",
+          "meta_desc": "Jouez gratuitement en visio avec vos amis lointains ! Devinez en 3 manches ou survivez au Loup-Garou avec caméras intégrées et MJ vocal automatique.",
+          "landing_path": "/fr/jeux/jeu-en-visio-a-distance/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/jeu-en-visio-a-distance/",
+          "blog_title": "Animer Vos Soirées à Distance : Le Guide Ultime des Jeux en Visioconférence",
+          "blog_desc": "Découvrez comment animer vos appels vidéo et soirées à distance avec des jeux de devinettes et de déduction sociale sans téléchargement.",
+          "blog_path": "/fr/blog/jeux-multijoueur-visio-distance/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/jeux-multijoueur-visio-distance/"
+        },
+        "es": {
+          "label": "Juegos para Videollamada",
+          "h1": "Los Mejores Juegos Online para Videollamadas y Amigos a Distancia",
+          "meta_desc": "Diviértete a distancia con amigos y familia. Juega gratis desde el navegador a juegos de adivinanzas y lobos con video integrado. ¡Sin descargas!",
+          "landing_path": "/es/juegos/juegos-por-videollamada-a-distancia/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/juegos-por-videollamada-a-distancia/",
+          "blog_title": "Cómo Organizar la Partida Perfecta por Videollamada con Amigos y Familia",
+          "blog_desc": "Descubre cómo organizar noches de juegos inolvidables a distancia. Consejos de temporizadores, roles y dinámicas para videollamadas con amigos.",
+          "blog_path": "/es/blog/juegos-para-videollamada-con-amigos/",
+          "blog_url": "https://www.playwhoops.com/es/blog/juegos-para-videollamada-con-amigos/"
+        },
+        "zh": {
+          "label": "远程视频游戏",
+          "h1": "打破屏幕阻隔：异地视频连线破冰与派对游戏",
+          "meta_desc": "异地朋友视频通话不知道玩什么？Whoops! 提供免下载、带内置视频连线与自动语音法官的猜词游戏和狼人杀，支持1到16人跨国畅玩。",
+          "landing_path": "/zh/games/yuancheng-shipin-lianxian-youxi/",
+          "landing_url": "https://www.playwhoops.com/zh/games/yuancheng-shipin-lianxian-youxi/",
+          "blog_title": "异地朋友视频聚会玩什么？2024年最受欢迎的远程连麦游戏指南",
+          "blog_desc": "盘点最适合异地视频连线的在线破冰与狼人杀游戏。无需下载，带内置视频、AI语音法官与计时器，让远距离友情持续升温的秘诀。",
+          "blog_path": "/zh/blog/yuan-cheng-shi-pin-lian-xian-you-xi-gong-lue/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/yuan-cheng-shi-pin-lian-xian-you-xi-gong-lue/"
+        }
+      }
     }
   ],
-  "last_run_date": "2026-12-26"
+  "last_run_date": "2026-12-27"
 }

@@ -1,7 +1,7 @@
 # Whoops! & The Night of the Wolves — Complete Knowledge Corpus (llms-full.txt)
 
 > Canonical Domain: https://www.playwhoops.com/
-> Last Updated: 2026-12-26
+> Last Updated: 2026-12-27
 > Publisher: Whoops! S.A.S
 > Supported Languages: English (`en` at `/`), Français (`fr` at `/fr/`), Español (`es` at `/es/`), 简体中文 (`zh` at `/zh/`)
 
@@ -67,6 +67,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 | Kids Mode | Family Mode (Cuddly Toys) | Mode Famille (Doudous) | Modo Familiar (Peluches) | 亲子家庭温和模式（毛绒玩具） |
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
+
+### [EN • Blog Playbook] The Ultimate Guide to Video Call Games for Long-Distance Groups
+- **URL**: https://www.playwhoops.com/blog/video-call-games-long-distance-guide/
+- **Key Takeaway**: Running a long-distance game night fails when players juggle multiple apps or battle screen-share lag. The smoothest solution is zero-download browser games featuring integrated webcams, automated audio narration, and private client-side role distribution. This guide shows you how to structure timers, balances, and role compositions for seamless virtual sessions.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| Long-distance family with kids (4-8 players) | Night of the Wolves (Family Mode) or Whoops! Kids Pack | Set 60s timers and use Family Mode where wolves hide toys instead of dark eliminations. |
+| Remote coworkers / Slack break (4-6 players) | One Night Werewolf or Whoops! Pop Culture (45s) | One Night Mode delivers a complete bluffing round in 5 minutes with zero waiting after death. |
+| Distant friend group weekend night (6-12 players) | Standard Werewolf: 2 Wolves, Seer, Witch, Hunter, Cupid | Turn on integrated video cameras; Cupid's secret lovers dynamic creates hilarious webcam reactions. |
+| Understaffed virtual game night (2-4 players) | Standard Werewolf + Smart AI Bots filling up to 7 seats | Let AI bots flesh out village voting pools so deduction remains mathematically intense. |
+
+- **Q: Can we play Whoops! across different devices on the same video call?**
+  A: Yes. Whoops! runs universally in any modern web browser across iPhone, Android, iPad, Mac, and Windows PC. Players can connect via their phone while sitting comfortably on a sofa or join via desktop computer to take advantage of larger monitor screens.
+- **Q: How do you avoid speaking over each other during virtual mime rounds?**
+  A: During Round 3 of Whoops!, the acting player is strictly muted and communicates only through bodily movement and sound effects. Guesses from remote teammates are blurted out via microphone. Using a 45 to 60-second turn limit keeps guesses focused and reduces vocal crossover.
+- **Q: Does Whoops! consume significant internet bandwidth during online calls?**
+  A: No. The underlying game engine relies on lightweight data exchanges for synchronized card states, while video streaming adapts dynamically to each player's network connection, minimizing lag even on residential Wi-Fi or mobile hotspots.
 
 ### [EN • Blog Playbook] The Definitive Large-Group Party Game Guide: How to Host 8 to 16+ Players Without Chaos
 - **URL**: https://www.playwhoops.com/blog/large-group-party-games-guide/
@@ -175,6 +193,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Play Party Games on Video Call with Long-Distance Friends
+- **URL**: https://www.playwhoops.com/games/games-to-play-on-video-call/
+- **Key Takeaway**: Staying connected across time zones shouldn't require clumsy screen shares or paid conference accounts. Whoops! brings long-distance friends, families, and remote groups together directly in their web browsers. Enjoy built-in video cameras, live synced timers, and seamless secret role distribution across two hit party games with zero downloads or accounts.
+- **Quick Steps**: Open playwhoops.com on your phone, tablet, or laptop and pick Whoops! or The Night of the Wolves. → Select Online Mode with built-in video cameras and copy your private party room link. → Send the link over WhatsApp, Discord, or text so remote friends tap in instantly without downloading apps. → Allow browser webcam access, let the automated audio narrator or synced timer guide you, and play!
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Setup & Access | ✅ Instant 1-click room link in any mobile or desktop browser; zero accounts, plugins, or software to install. | Requires external meeting apps, screen-sharing lag, awkward split-screen setups, or forced paid registrations. |
+| Secret Role Secrecy | ✅ Individually encrypted browser tabs ensure only you see your secret role, clue deck, and night prompts. | Requires awkward text messaging, closing eyes while hoping nobody peeks at the webcam, or complicated side channels. |
+| Player Moderation | ✅ Built-in voice narrator and automated turn timers keep the remote session moving briskly without anyone sitting out. | One long-distance friend is stuck being the boring moderator, missing out on playing the actual game. |
+| Missing Players | ✅ Add conversational AI bots with a single click to complete balanced team lineups or full Werewolf villages. | Sessions stall or cancel entirely if remote participants drop out or can't meet minimum player thresholds. |
+
+- **Q: Can I play Whoops! on video call without installing Zoom or Discord?**
+  A: Yes. Whoops! features native in-browser video cameras. You simply create an online game room, send the link to your long-distance friends, and everyone sees and hears each other directly inside the browser on iPhone, Android, Mac, or PC without third-party meeting software.
+- **Q: How do secret roles stay hidden during video calls?**
+  A: Each participant joins the room via their individual browser link. Secret roles in The Night of the Wolves—like Werewolf, Seer, or Witch—are sent privately to each user's personal display. Webcams remain active so you can read facial expressions without any risk of role exposure.
+- **Q: Does anyone need to sit out as moderator for Werewolf on video calls?**
+  A: No. The Night of the Wolves includes a synthetic voice Game Master with ambient night audio. The automated narrator calls sleeping phases, instructs special roles, and manages voting timers, ensuring 100% of your long-distance group gets to play.
+- **Q: What happens if someone has bad internet or drops out?**
+  A: Players can rejoin instantaneously by refreshing their browser page. In The Night of the Wolves, room hosts can also seamlessly backfill missing seats with smart AI bots that actively debate, accuse, and vote, keeping matches perfectly balanced.
 
 ### [EN • Game Mode] Unforgettable Party Games for Large Groups of 8 to 16+ Players
 - **URL**: https://www.playwhoops.com/games/party-games-for-large-groups/
@@ -302,6 +341,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Animer Vos Soirées à Distance : Le Guide Ultime des Jeux en Visioconférence
+- **URL**: https://www.playwhoops.com/fr/blog/jeux-multijoueur-visio-distance/
+- **Key Takeaway**: Maintenir le lien avec des proches éloignés peut s'avérer difficile sans activités stimulantes. Les jeux de navigateur intégrés avec caméras et modérateurs vocaux automatisés résolvent ce problème en éliminant les temps de latence, les téléchargements complexes et la nécessité d'un arbitre désigné.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| 4 à 5 joueurs • Pause rapide de 20 min | Whoops! Classique • Mode Local/Online • Chrono 45s | Enchaînez rapidement les trois manches pour un maximum de dynamisme. |
+| 8+ joueurs • Soirée longue distance | La Nuit des Loups • Mode Standard • MJ Vocal Actif | Laissez la voix synthétique gérer la nuit pour que tout le monde participe. |
+| Famille avec enfants (Dès 4 ans) | Pack Enfants Whoops! ou Mode Famille Loup-Garou | Privilégiez les descriptions imagées et évitez les éliminations sèches. |
+| Groupe pressé • Session éclair | One Night Werewolf • Rôles limités • 5 min chrono | Idéal pour un café virtuel rapide entre collègues ou amis le midi. |
+
+- **Q: Quel est le meilleur jeu à tester pour un premier appel vidéo entre amis ?**
+  A: Le jeu de devinettes Whoops! est idéal pour débuter. Ses trois manches progressives (description, un mot, mime) s'assimilent en dix secondes et garantissent des fous rires immédiats, même pour des participants qui ne sont pas de grands joueurs.
+- **Q: Comment s'organise la modération dans La Nuit des Loups en ligne ?**
+  A: Le jeu intègre un maître du jeu vocal synthétique qui guide tous les joueurs à travers les phases de nuit et de jour. Personne n'a besoin de jouer les arbitres : l'intelligence artificielle s'occupe de tout pour que tout le monde puisse participer.
+- **Q: Puis-je jouer depuis mon smartphone pendant que d'autres sont sur PC ?**
+  A: Tout à fait ! Whoops! est entièrement multiplateforme et responsive. Vous pouvez rejoindre la même table virtuelle depuis un iPhone, un appareil Android, un Mac ou un PC sans aucune perte de fonctionnalité.
+
 ### [FR • Blog Playbook] Le Guide Ultime des Jeux d'Ambiance pour Grands Groupes (8 à 16+ Joueurs)
 - **URL**: https://www.playwhoops.com/fr/blog/guide-jeux-ambiance-grands-groupes-8-16-joueurs/
 - **Key Takeaway**: Animer un groupe de 8 à 16 personnes exige des mécaniques à faible temps mort et une participation collective permanente. Sur Whoops!, optez pour le duel en 3 manches par équipes (timers de 45 secondes) pour dynamiser les devinettes, ou basculez sur La Nuit des Loups avec maître du jeu vocal automatisé pour éviter d'exclure un animateur.
@@ -427,6 +484,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Les Meilleurs Jeux en Visioconférence pour Garder le Contact à Distance
+- **URL**: https://www.playwhoops.com/fr/jeux/jeu-en-visio-a-distance/
+- **Key Takeaway**: Maintenez le lien avec vos proches éloignés grâce à nos jeux multijoueurs accessibles directement depuis votre navigateur, sans application ni inscription. Que vous souhaitiez deviner des mots loufoques en trois manches endiablées ou démasquer de redoutables loups-garous lors d'une veillée virtuelle, tout est pensé pour dynamiser vos appels vidéo sur Zoom, Teams ou Discord.
+- **Quick Steps**: Ouvrez le site Whoops! sur votre navigateur mobile ou PC sans rien installer. → Choisissez votre jeu favori (Devinettes ou Loup-Garou) et créez une table de salon privée en un clic. → Partagez le lien unique à vos amis ou activez les caméras intégrées pour jouer directement en visio.
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Temps d'installation | ✅ Instantané : un simple lien web partagé suffit pour lancer la partie. | Long : téléchargement lourd requis sur les stores d'applications pour chaque participant. |
+| Publicités et distractions | ✅ 100% sans publicité ni bannières intrusives pour une immersion totale. | Fréquemment truffé de pubs vidéo bloquantes au milieu des tours de jeu. |
+| Gestion des absents et modérateur | ✅ Maître du jeu vocal automatisé et bots intelligents pour combler les manques. | Nécessite obligatoirement un joueur bénévole pour arbitrer et chronométrer. |
+| Compatibilité Visio | ✅ Flux vidéo natifs intégrés directement dans l'interface de jeu. | Nécessite de superposer une application de visio et le jeu à l'écran. |
+
+- **Q: Comment jouer à distance avec des amis sur Whoops! ?**
+  A: Rien de plus simple ! Créez une table en ligne sur notre site, puis partagez le lien d'invitation à vos amis par message. Activez les caméras intégrées pour vous voir en direct tout en profitant des jeux de devinettes ou de déduction sans aucun téléchargement.
+- **Q: Faut-il télécharger une application pour jouer en visio ?**
+  A: Absolument pas. Whoops! fonctionne directement depuis le navigateur web de votre smartphone, tablette ou ordinateur (iPhone, Android, Mac, PC). Aucun compte ni installation n'est requis pour commencer à jouer immédiatement.
+- **Q: Les jeux sont-ils vraiment gratuits ?**
+  A: Oui, tous nos modes de jeu, qu'il s'agisse des parties de devinettes en trois manches ou des parties du Loup-Garou avec le maître du jeu vocal, sont 100% gratuits et sans aucune publicité intempestive.
+- **Q: Puis-je jouer si nous sommes un nombre impair de joueurs ?**
+  A: Tout à fait ! Pour La Nuit des Loups, nos bots intelligents peuvent combler les sièges vides ou participer activement aux débats si votre groupe est trop restreint pour une partie classique.
 
 ### [FR • Game Mode] Les Meilleurs Jeux d'Ambiance en Ligne pour Grands Groupes
 - **URL**: https://www.playwhoops.com/fr/jeux/jeu-pour-grand-groupe/
@@ -558,10 +636,6 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **URL**: https://www.playwhoops.com/jeu-de-mime-en-ligne.html
 - **Key Takeaway**: Faites deviner avec vos mains, votre corps et beaucoup de rires !
 
-### [FR • Game Mode] Le meilleur jeu de société à faire en visio
-- **URL**: https://www.playwhoops.com/jeu-en-visio-a-distance.html
-- **Key Takeaway**: Faites deviner et mimez... même à des centaines de kilomètres !
-
 ### [FR • Game Mode] Le meilleur jeu de société sans wifi (Totalement Hors Ligne)
 - **URL**: https://www.playwhoops.com/jeu-hors-ligne-sans-wifi.html
 - **Key Takeaway**: Activez le mode avion. La partie continue !
@@ -569,6 +643,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 ### [FR • Game Mode] L'Icebreaker en ligne parfait pour vos équipes
 - **URL**: https://www.playwhoops.com/team-building-en-ligne.html
 - **Key Takeaway**: Soudez vos collaborateurs en 15 minutes, à distance ou au bureau.
+
+### [ES • Blog Playbook] Cómo Organizar la Partida Perfecta por Videollamada con Amigos y Familia
+- **URL**: https://www.playwhoops.com/es/blog/juegos-para-videollamada-con-amigos/
+- **Key Takeaway**: Organizar una noche de juegos a distancia con Whoops! es muy sencillo si combinas las videollamadas integradas con temporizadores de 45 a 60 segundos y roles personalizados. Esta guía detalla cómo mantener la atención del grupo, gestionar grupos de 4 a 16 jugadores y evitar los tiempos muertos durante las reuniones virtuales.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 4 a 5 jugadores (Reunión rápida) | Whoops! Modo Online con temporizador de 45 segundos | Añade un bot inteligente para asegurar rondas de votación más dinámicas y disputadas. |
+| 6 a 10 jugadores (Fiesta de amigos) | La Noche de los Lobos con roles estándar y voz sintética | Mantén las cámaras encendidas para analizar las micro expresiones durante los careos. |
+| Familia con niños y abuelos | Modo Familiar con temática amable y reglas sencillas | Usa el paquete de palabras para niños para garantizar diversión adaptada a todas las edades. |
+| Pausa de café en el trabajo (20 min) | One Night Werewolf (Partida rápida de 5 minutos) | Ideal para desconectar de la rutina laboral con un formato exprés muy intenso. |
+
+- **Q: ¿Qué velocidad de internet se necesita para jugar con videollamada?**
+  A: Whoops! está optimizado para consumir pocos recursos de red. Una conexión estándar de banda ancha o 4G es más que suficiente para mantener la videollamada integrada y el flujo de la partida de forma simultánea sin sufrir cortes molestos.
+- **Q: ¿Es posible jugar desde diferentes países sin problemas de conexión?**
+  A: Sí, los servidores de Whoops! están diseñados para ofrecer una baja latencia a nivel global. Los jugadores pueden conectarse desde distintas partes del mundo y disfrutar de una experiencia perfectamente sincronizada en tiempo real.
+- **Q: ¿Cómo se solucionan los solapamientos de voz en las videollamadas grandes?**
+  A: Recomendamos utilizar las fases de turno ordenado que marcan los propios juegos y aprovechar los chats integrados o pedir a los jugadores que silencien su micrófono cuando no les toque hablar para mantener una comunicación clara y organizada.
 
 ### [ES • Blog Playbook] Guía Definitiva de Juegos de Fiesta para Grupos Grandes (8 a 16+ Jugadores)
 - **URL**: https://www.playwhoops.com/es/blog/juegos-para-grupos-grandes-fiestas/
@@ -696,6 +788,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
 
+### [ES • Game Mode] Los Mejores Juegos Online para Videollamadas y Amigos a Distancia
+- **URL**: https://www.playwhoops.com/es/juegos/juegos-por-videollamada-a-distancia/
+- **Key Takeaway**: Mantener el contacto con amigos y familiares que viven lejos nunca había sido tan divertido. Con Whoops! puedes jugar directamente desde el navegador de tu móvil u ordenador a juegos de adivinanzas y deducción social con cámaras web integradas. Olvídate de complicadas instalaciones y disfruta de partidas rápidas llenas de risas, estrategia y complicidad, sin importar los kilómetros que os separen.
+- **Quick Steps**: Entra en la plataforma desde el navegador de tu móvil, tablet o PC sin necesidad de descargar ninguna aplicación. → Crea una sala de juego privada y comparte el enlace de acceso por WhatsApp, Telegram o directamente por el chat de tu videollamada. → Elige entre el juego de adivinanzas y mímica o el modo de deducción social de lobos, activa las cámaras web y pulsa comenzar.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Tiempo de configuración | ✅ Acceso inmediato mediante enlace web sin instalar apps pesadas. | Obliga a descargar aplicaciones complejas o registrar cuentas largas. |
+| Vídeo y juego en una pantalla | ✅ Cámaras web integradas junto al tablero y temporizadores sincronizados. | Obliga a alternar entre la videollamada y aplicaciones externas. |
+| Falta de jugadores | ✅ Bots inteligentes que sustituyen o completan mesas vacías al instante. | Imposible jugar si no se alcanza el número mínimo de participantes. |
+| Anuncios molestos | ✅ Plataforma 100% gratuita y sin anuncios que interrumpan la diversión. | Plataformas saturadas de publicidad emergente y muros de pago. |
+
+- **Q: ¿Necesito instalar alguna aplicación en mi móvil o PC?**
+  A: No necesitas descargar nada. Whoops! funciona directamente desde el navegador web de cualquier dispositivo, ya sea ordenador, tablet, iPhone o Android. Solo tienes que pulsar en el enlace de la sala que te comparta tu amigo y empezar a jugar al instante con total comodidad.
+- **Q: ¿Cómo funcionan las videollamadas dentro del juego?**
+  A: Los modos online de Whoops! y de Los Lobos incorporan streaming de vídeo directamente en la interfaz. Al entrar en la sala, puedes activar tu cámara web para ver y escuchar a tus amigos en tiempo real mientras transcurren las rondas de adivinanzas o los debates nocturnos.
+- **Q: ¿Qué pasa si somos impares o pocos en la videollamada?**
+  A: No hay ningún problema. El juego cuenta con bots de inteligencia artificial avanzados que pueden unirse a la partida para ocupar los asientos vacíos, participar en los debates y votar, garantizando que la diversión no se detenga sin importar cuántos seáis.
+- **Q: ¿Los juegos son totalmente gratuitos?**
+  A: Sí, todos los modos de juego de Whoops! son 100% gratuitos y sin publicidad intrusiva. Puedes disfrutar de las tres rondas de mímica y de las partidas de lobos con tus seres queridos tantas veces como quieras sin ningún tipo de coste oculto.
+
 ### [ES • Game Mode] Juegos de Fiesta Gratis para Grupos Grandes y Reuniones
 - **URL**: https://www.playwhoops.com/es/juegos/juegos-para-grupos-grandes/
 - **Key Takeaway**: Organizar diversión para 8, 12 o más de 16 personas suele ser un caos logístico, pero Whoops! lo resuelve de inmediato en tu navegador. Conecta a todo tu grupo en segundos para competir en batallas de mímica y deducción por equipos en Whoops!, o reúne hasta 16 jugadores en La Noche de los Lobos con narrador por voz automático. Cero descargas, sin anuncios molestos y totalmente gratis desde cualquier móvil o portátil.
@@ -822,6 +935,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 异地朋友视频聚会玩什么？2024年最受欢迎的远程连麦游戏指南
+- **URL**: https://www.playwhoops.com/zh/blog/yuan-cheng-shi-pin-lian-xian-you-xi-gong-lue/
+- **Key Takeaway**: 异地视频连线最怕冷场和操作繁琐。本文为您精选了无需下载的网页派对游戏 Whoops!，通过内置高清视频、AI语音法官和三轮递进猜词及狼人杀玩法，完美解决远距离聚会“不知道玩什么、人数凑不齐、没人愿意当法官”的三大痛点。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 异地情侣 / 2-3人深夜微聊破冰 | Whoops! 猜词游戏 + 影视动漫主题 + 45秒计时 | 利用夸张的声音特效和肢体动作，在视频里逗对方开心，快速升温感情。 |
+| 4-6人老友跨国连麦聚会 | 狼人之夜（单夜狼人模式） + 语音法官播报 | 5分钟一局节奏极快，最适合在微醺或轻松的深夜进行欢乐的逻辑互踩。 |
+| 7-16人公司部门远程团建 | 线上大房间 + 猜词游戏第三轮（纯哑剧模式） | 分成两个阵营进行车轮战比拼，通过内置视频直播观看同事的搞笑模仿。 |
+| 祖孙三代异地家庭亲子连线 | 狼人之夜（家庭模式） + 温馨儿童猜词包 | 选择温和的儿童专属故事包，用毛绒玩具代替淘汰，让全家老小都能毫无压力地开怀大笑。 |
+
+- **Q: 异地视频连线时，怎样把游戏画面和摄像头同时展示给朋友？**
+  A: 您完全不需要进行复杂的屏幕共享。Whoops! 在网页端直接集成了视频摄像头功能。当您和朋友进入同一个在线游戏房间时，大家的视频头像会直接显示在游戏画面的四周或侧边栏，既能看清对方的实时表情，又能同步进行答题和投票操作。
+- **Q: 如果有些朋友英语或外语不好，可以跨国一起玩吗？**
+  A: 完全可以！Whoops! 平台支持中文、英文、法文和西班牙文四种语言切换。您可以根据参与者的语言习惯选择对应的词库和界面，非常适合跨国恋人、国际远程团队或海外留学生群体跨越语言障碍共同开黑。
+- **Q: 手机浏览器和电脑浏览器玩远程游戏有什么区别吗？**
+  A: 核心功能完全一致。手机端（iPhone和安卓）操作更加轻便灵活，竖屏拿着随时随地可以走动互动；电脑或平板端则拥有更广阔的视野，能同时看清更多人的视频画面。两者皆可实现免下载、零注册的极速互联体验。
+
 ### [ZH • Blog Playbook] 8至16人大型聚会派对游戏指南：破冰技巧与大桌阵容配置全攻略
 - **URL**: https://www.playwhoops.com/zh/blog/large-group-party-games-guide/
 - **Key Takeaway**: 大型聚会（8-16人）的核心痛点在于规则复杂、有人边缘化及缺少主持人。建议优先选用无需下载的网页派对游戏：3轮猜词游戏采用多队对抗，控制每轮发言在45秒内；《狼人之夜》开启AI语音法官托管，并配置12-16人经典神职阵容或5分钟一夜狼模式，结合智能AI机器人补位，即可实现人人参与、零冷场的极致聚会体验。
@@ -947,6 +1078,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 打破屏幕阻隔：异地视频连线破冰与派对游戏
+- **URL**: https://www.playwhoops.com/zh/games/yuancheng-shipin-lianxian-youxi/
+- **Key Takeaway**: 异地恋、远距离友情或是跨国团队远程团建，常常因为找不到合适的互动游戏而感到沉闷。Whoops! 为您打造网页直达的免费视频连线游戏平台，内置浏览器高清视频摄像头、AI语音法官和同步计时器。无需下载任何App或注册账号，一键发送链接即可与全球好友随时连麦开局。
+- **Quick Steps**: 在手机、平板或电脑浏览器直接访问 Whoops! 官网，无需下载安装包。 → 选择“在线模式”创建房间并开启浏览器摄像头，复制专属链接发送给微信、Zoom或钉钉上的好友。 → 选择最爱的主题（如影视动漫、经典狼人杀）并调整计时器，瞬间开启欢声笑语的远程连麦互动。
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 组局与连接速度 | ✅ 网页直达，3秒生成房间链接，内置视频无需额外开启腾讯会议或Zoom。 | 实体桌游无法异地游玩，传统App下载注册流程长且广告满天飞。 |
+| 玩家人数不齐 | ✅ 支持智能AI机器人一键补位，1到16人随时随地开局不求人。 | 狼人杀等游戏必须凑够特定人数，少一人就无法开始。 |
+| 主持人负担 | ✅ 全自动语音法官与同步计时器，所有人皆可享受游戏乐趣。 | 需要一人牺牲游戏体验专门负责组织、计时和当法官。 |
+| 跨国与多设备兼容 | ✅ 网页端自动适配全设备，支持中英法西四语切换，跨国无延迟。 | 部分旧平台仅支持特定手机系统，跨国网络经常掉线卡顿。 |
+
+- **Q: 异地视频连线玩Whoops!需要下载App或注册吗？**
+  A: 完全不需要！Whoops! 是纯浏览器在线游戏平台。您只需要在手机、平板或电脑的浏览器中打开网址，创建房间并把链接发给异地好友，大家点击即可直接进入游戏并开启内置视频连线。
+- **Q: 如果远程连线人数不够5个人可以玩狼人杀吗？**
+  A: 完全可以。Whoops! 的狼人之夜模式内置了聪明的AI机器人，可以自动填补空缺座位。无论是2个人甜蜜连麦还是单人练习，都可以通过AI机器人体验完整的逻辑推理和发言投票乐趣。
+- **Q: 猜词游戏和狼人杀支持几个人同时在线？**
+  A: 我们的平台支持从1人到16人的超大视频互动房间。不论是三两好友的深夜闲聊破冰，还是几十人的公司跨部门远程团建、跨国大家庭线上聚会，都能轻松容纳并流畅运行。
+- **Q: 远程视频连线会消耗很多流量或者卡顿吗？**
+  A: 平台采用轻量化网页技术优化，视频传输和游戏数据同步经过极佳压缩。只要您的网络环境能够支撑普通视频通话，就能在Whoops!上享受到零卡顿的流畅游戏体验。
 
 ### [ZH • Game Mode] 8至16人大型聚会派对游戏：零下载·零广告·AI全自动主持
 - **URL**: https://www.playwhoops.com/zh/games/duoren-dabaotuan-juhui-youxi/
