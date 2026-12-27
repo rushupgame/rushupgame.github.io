@@ -68,6 +68,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
 
+### [EN • Blog Playbook] How to Play Online Charades: The Complete 3-Round Mime Guide
+- **URL**: https://www.playwhoops.com/blog/how-to-play-online-charades-3-round-mime-game/
+- **Key Takeaway**: Whoops! elevates standard charades into a fast-paced three-round party tournament played directly in your browser. By cycling the same deck through free description, single-word clues, and silent mime, teams rely on memory, inside jokes, and physical comedy. With integrated video rooms and zero downloads, it is the quickest way to organize remote or living-room game nights.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 4-5 Players (Living Room Couch) | Local Pass-and-Play mode, 60s timer, Cinema & Pop Culture pack | Pass a single phone clockwise; team with lowest score picks the next deck theme. |
+| 6-12 Players (Remote Video Party) | Online Video Room (/onlinegame/), 45s timer, 2 balanced teams | Pin the active performer to full screen so everyone catches rapid subtle hand motions. |
+| Kids + Grandparents Family Night | Local or Online mode, 60s timer, Kids 4+ Animals & Fairy Tales pack | Allow sound effects in Round 3 for younger children to build confidence and laughter. |
+| 20-Min Slack or Remote Work Break | Online Video Room, 30s timer, Video Games or General Knowledge | Short timers force hilarious panic; ideal for quick corporate icebreakers without setup friction. |
+
+- **Q: What happens if a player accidentally says two words in Round 2?**
+  A: Round 2 strictly permits only one single clue word per card. If a player speaks more than one word, uses filler sounds like 'uh' or 'um', or accidentally says the card title, they must skip the card or surrender their turn according to house rules, passing play to the next squad.
+- **Q: Can you use sound effects during Round 3 of Whoops?**
+  A: Yes. While spoken language and articulate words are strictly forbidden in Round 3, non-verbal sound effects, rhythmic humming, whistling, and creature noises are completely allowed. These audio cues combine with body pantomime to help your teammates trigger card memory quickly.
+- **Q: Does Whoops! work across different devices in the same room?**
+  A: Yes. In Online Mode, players can join the exact same match from iPhones, Android tablets, iPads, Macs, or Windows PCs simultaneously. The platform synchronizes card states, timers, and webcam tiles across all screens in real time without device compatibility barriers.
+
 ### [EN • Blog Playbook] The Ultimate Guide to Video Call Games for Long-Distance Groups
 - **URL**: https://www.playwhoops.com/blog/video-call-games-long-distance-guide/
 - **Key Takeaway**: Running a long-distance game night fails when players juggle multiple apps or battle screen-share lag. The smoothest solution is zero-download browser games featuring integrated webcams, automated audio narration, and private client-side role distribution. This guide shows you how to structure timers, balances, and role compositions for seamless virtual sessions.
@@ -193,6 +211,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Online Charades & 3-Round Mime Party Game
+- **URL**: https://www.playwhoops.com/games/online-charades-mime-game/
+- **Key Takeaway**: Play Whoops!, the ultimate online charades and mime party game right inside your web browser. Tackle a single shared deck across three escalating rounds: start with rapid free descriptions, narrow down to a single clue word, and finish with silent theatrical pantomime. Host locally on one passed smartphone or invite friends to join an online room with integrated video cameras instantly.
+- **Quick Steps**: Open playwhoops.com in any desktop or mobile browser and choose between Local Pass-and-Play or Online Video Room. → Select your favorite curated deck from 25+ themes including Pop Culture, Movies, Anime, History, or Kids packs. → Share the instant room link or QR code with friends so everyone syncs into the live video lobby with zero account signups. → Race through 3 rounds of escalating deduction: full descriptions, single-word hints, and frantic mute pantomimes to win!
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Setup time & barrier to entry | ✅ Instant 5-second link launch in any browser with zero registration or app install. | Writing paper slips manually or forcing every player to install a 200MB mobile app. |
+| Advertising & gameplay interruptions | ✅ 100% ad-free experience keeping the party flow energetic and uninterrupted. | Forced 30-second unskippable video ads popping up between player turns. |
+| Remote group play | ✅ Integrated video grid designed specifically to track gestures and mime performances. | Juggling awkward screen shares on Zoom while looking at external word generator tabs. |
+| Game mechanics & replayability | ✅ 3-round escalating structure creates running inside jokes and tests short-term recall. | Monotonous one-off acting with no recurring callbacks, deck memory, or round escalation. |
+
+- **Q: What are the rules of the 3-round online charades game?**
+  A: Teams compete over 3 rounds using the exact same deck of cards. In Round 1, players can describe the card freely without using the target word. In Round 2, the clue-giver can only speak a single word. In Round 3, speech is forbidden: players must silently mime the answer using body gestures and sound effects.
+- **Q: Do my friends need to create an account or download an app to play?**
+  A: No. Whoops! operates entirely inside modern mobile and desktop web browsers. Simply open the website, start an online room, and send the invite link or QR code to your friends. They join immediately on their own devices without registering, entering passwords, or installing any software.
+- **Q: Can we play Whoops! together in person using just one phone?**
+  A: Yes. Whoops! features a dedicated Local Mode (/localgame/) designed for living rooms, pubs, and road trips. One person holds the device to read and act out cards during their turn, and the game automatically manages turn timers, score tallies, and round transitions as you pass the phone.
+- **Q: How does the built-in video feature work for remote friends?**
+  A: When you launch an Online Game (/onlinegame/), Whoops! establishes direct, secure peer video streams inside the browser window. Every player sees the active mime performer in large format alongside all team reactions, eliminating the need to coordinate secondary conferencing tools like Zoom or Discord.
 
 ### [EN • Game Mode] Play Party Games on Video Call with Long-Distance Friends
 - **URL**: https://www.playwhoops.com/games/games-to-play-on-video-call/
@@ -341,6 +380,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Guide Ultime du Jeu de Mime et Charades en 3 Manches sur Navigateur
+- **URL**: https://www.playwhoops.com/fr/blog/regles-jeu-mime-charades-en-ligne/
+- **Key Takeaway**: Le jeu de mime en 3 manches sur Whoops! repose sur un principe d'ancrage mémoriel : faire deviner la même liste de mots à travers trois niveaux de contrainte croissante (parole libre, mot unique, puis mime silencieux). En adaptant le timer (45s ou 60s) et en mémorisant les indices clés dès le premier tour, votre équipe maximise ses chances de victoire sans aucun matériel physique.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| Duo ou petit comité (4-5 joueurs) | Mode Local sur 1 smartphone, timer 45s, pack Pop Culture & Cinéma | Créez 2 équipes tournantes où chaque joueur alterne les rôles à chaque manche. |
+| Famille avec jeunes enfants (6-8 joueurs) | Mode Local, timer 60s, pack Enfants (dès 4 ans) + Objets quotidiens | Associez systématiquement un enfant et un adulte dans chaque équipe pour équilibrer le vocabulaire. |
+| Soirée apéro festive (8-12 joueurs) | Mode Local avec passage rapide du smartphone, timer 45s, 3 thèmes mélangés | Désignez un maître du temps impitoyable pour arbitrer les mots parasites en manche 2. |
+| Afterwork d'équipe à distance (4-16 joueurs) | Mode En Ligne (/onlinegame/) avec caméras navigateur, timer 60s, pack Manga & Jeux vidéo | Demandez aux participants de se lever de leur chaise pour la manche 3 afin de libérer leurs mouvements. |
+
+- **Q: Que faire si un joueur prononce un mot interdit en manche 2 ou 3 ?**
+  A: En manche 2, si l'orateur prononce plus d'un mot ou utilise un synonyme d'aide, la carte est immédiatement défaussée sans rapporter de point. En manche 3, toute parole articulée entraîne la même pénalité, même si les simples onomatopées et bruitages sans paroles restent autorisés.
+- **Q: Combien de cartes faut-il sélectionner pour une partie équilibrée ?**
+  A: Pour un groupe standard de 4 à 8 joueurs, un deck de 30 à 40 cartes représente le compromis idéal. Cela permet à chaque participant d'assurer au moins deux tours de parole par manche sans diluer la mémorisation des cartes d'un tour sur l'autre.
+- **Q: Faut-il payer ou créer un compte pour jouer sur Whoops! ?**
+  A: Non, Whoops! est entièrement gratuit et ne requiert aucune inscription. Il suffit d'ouvrir l'URL du jeu sur n'importe quel navigateur (Chrome, Safari, Firefox) pour lancer une partie locale ou rejoindre une salle en ligne avec caméras partagées.
+
 ### [FR • Blog Playbook] Animer Vos Soirées à Distance : Le Guide Ultime des Jeux en Visioconférence
 - **URL**: https://www.playwhoops.com/fr/blog/jeux-multijoueur-visio-distance/
 - **Key Takeaway**: Maintenir le lien avec des proches éloignés peut s'avérer difficile sans activités stimulantes. Les jeux de navigateur intégrés avec caméras et modérateurs vocaux automatisés résolvent ce problème en éliminant les temps de latence, les téléchargements complexes et la nécessité d'un arbitre désigné.
@@ -484,6 +541,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Le Jeu de Mime et Charades en Ligne Ultime
+- **URL**: https://www.playwhoops.com/fr/jeux/jeu-de-mime-en-ligne/
+- **Key Takeaway**: Transformez vos soirées entre amis ou à distance avec Whoops!, le jeu de devinettes et de mimes inspiré du Time's Up directement accessible depuis votre navigateur. Faites deviner un même paquet de cartes à travers trois manches de plus en plus intenses : description libre, un mot unique, puis mime silencieux avec bruitages. Aucune application à télécharger, aucun compte requis et zéro publicité pour un plaisir immédiat.
+- **Quick Steps**: Ouvrez playwhoops.com sur votre smartphone, tablette ou ordinateur sans installer d'application. → Sélectionnez le mode Local pour passer un seul téléphone ou créez un salon en ligne avec caméras intégrées. → Choisissez vos thèmes favoris parmi plus de 25 paquets de cartes ou laissez les équipes contribuer leurs mots. → Enchaînez les trois manches chronométrées, cumulez un maximum de points et célébrez l'équipe gagnante !
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Temps de mise en place | ✅ Instantané : lien partagé ou téléphone passé, démarrage en 10 secondes chrono. | Tri fastidieux des cartes en carton, sablier perdu et règles oubliées au fond du placard. |
+| Jeu à distance & vidéo | ✅ Caméras et micros intégrés sans installer de logiciel externe ou jongler entre fenêtres. | Nécessite de braquer une webcam sur des bouts de papier avec une lisibilité médiocre. |
+| Modèle économique & pubs | ✅ 100% gratuit, sans inscription, sans bannières intrusives ni vidéos publicitaires forcées. | Applications mobiles saturées de publicités de 30 secondes bloquant le rythme de la soirée. |
+| Diversité du lexique | ✅ Plus de 25 catégories actualisées régulièrement pour ne jamais rejouer les mêmes cartes. | Boîtes physiques figées dont on finit par mémoriser toutes les cartes après trois parties. |
+
+- **Q: Quelles sont les règles des 3 manches dans Whoops! ?**
+  A: La partie se joue en 3 tours avec le même paquet de cartes. En manche 1, vous décrivez chaque carte librement sans prononcer le mot. En manche 2, vous ne pouvez donner qu'un seul mot d'indice. En manche 3, vous devez mimer en silence en vous aidant uniquement de bruitages sonores expressifs.
+- **Q: Peut-on jouer avec un seul smartphone en présentiel ?**
+  A: Absolument. Le mode Local (/localgame/) est conçu spécialement pour les soirées sur canapé. Un seul joueur tient l'écran face à lui pendant son chrono, valide les bonnes réponses par tapotement, puis passe l'appareil au joueur suivant dès la fin du temps imparti.
+- **Q: Comment fonctionne le mode en ligne à distance avec caméra ?**
+  A: Le mode En Ligne (/onlinegame/) génère une salle privée dotée de webcams intégrées directement dans la page web. Chaque participant voit ses amis mimer en temps réel sur son écran d'ordinateur ou de téléphone sans avoir besoin d'ouvrir une application de visioconférence tierce.
+- **Q: Le jeu est-il adapté aux enfants et aux réunions de famille ?**
+  A: Oui, Whoops! propose un pack spécial Enfants accessible dès 4 ans avec des animaux, objets du quotidien et métiers simples, ainsi que des catégories grand public pour faire jouer plusieurs générations ensemble sans vocabulaire obscur.
 
 ### [FR • Game Mode] Les Meilleurs Jeux en Visioconférence pour Garder le Contact à Distance
 - **URL**: https://www.playwhoops.com/fr/jeux/jeu-en-visio-a-distance/
@@ -632,10 +710,6 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
-### [FR • Game Mode] Le Générateur Ultime pour vos Jeux de Mimes
-- **URL**: https://www.playwhoops.com/jeu-de-mime-en-ligne.html
-- **Key Takeaway**: Faites deviner avec vos mains, votre corps et beaucoup de rires !
-
 ### [FR • Game Mode] Le meilleur jeu de société sans wifi (Totalement Hors Ligne)
 - **URL**: https://www.playwhoops.com/jeu-hors-ligne-sans-wifi.html
 - **Key Takeaway**: Activez le mode avion. La partie continue !
@@ -643,6 +717,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 ### [FR • Game Mode] L'Icebreaker en ligne parfait pour vos équipes
 - **URL**: https://www.playwhoops.com/team-building-en-ligne.html
 - **Key Takeaway**: Soudez vos collaborateurs en 15 minutes, à distance ou au bureau.
+
+### [ES • Blog Playbook] Guía Definitiva de Charadas y Mímica Online: Reglas, Estrategia y Dinámicas en 3 Rondas
+- **URL**: https://www.playwhoops.com/es/blog/guia-charadas-mimica-online-reglas/
+- **Key Takeaway**: Whoops! transforma las charadas tradicionales en un reto cooperativo por equipos basado en la memoria y la síntesis. Al reutilizar las mismas cartas a través de 3 fases (descripción verbal, palabra única y mímica gestual), el juego premia la atención auditiva en la ronda 1 para resolver los retos silenciosos de la ronda 3 en apenas segundos.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 4 a 5 jugadores (Reunión íntima) | 2 equipos, mazo de Cultura Pop, 60 segundos por turno. | Permite que el jugador activo rote de compañero en cada turno para equilibrar la afinidad. |
+| 6 a 10 jugadores (Fiesta de fin de semana) | 2 o 3 equipos, mezclar Cine y Videojuegos, 45 segundos. | Exige silenciar a los equipos contrarios durante el turno activo para evitar pistas accidentales. |
+| Familia con niños y abuelos | 2 equipos equilibrados, Pack Kids 4+ con Animales, 60 segundos. | Permite que los más pequeños actúen en parejas con un adulto durante la ronda 3. |
+| Pausa de trabajo remoto (Team Building) | Videollamada web Whoops!, Pack Geografía e Historia, 45 segundos. | Establece una partida rápida a 3 rondas sin repeticiones para ajustarse exactamente a 20 minutos. |
+
+- **Q: ¿Qué ocurre si alguien pasa una carta durante su turno?**
+  A: En Whoops! puedes pasar una carta difícil si el tiempo apremia, pero esa carta volverá al mazo para que otro compañero o el equipo rival la resuelva más adelante. Administrar los pases es clave para no atascar el cronómetro.
+- **Q: ¿Se pueden emitir ruidos en la ronda de mímica de Whoops!?**
+  A: Sí, a diferencia de las charadas tradicionales donde el silencio es absoluto, Whoops! permite efectos sonoros y onomatopeyas corporales siempre que no se articulen palabras reales ni se tarareen melodías con letra evidente.
+- **Q: ¿Funciona bien el modo online si tenemos conexiones lentas?**
+  A: Sí, el sistema de vídeo web integrado está optimizado para ajustar la calidad de transmisión de forma dinámica, manteniendo la sincronización del mazo y el cronómetro incluso con anchos de banda domésticos moderados.
 
 ### [ES • Blog Playbook] Cómo Organizar la Partida Perfecta por Videollamada con Amigos y Familia
 - **URL**: https://www.playwhoops.com/es/blog/juegos-para-videollamada-con-amigos/
@@ -787,6 +879,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] El Juego de Mímica y Charadas Definitivo en Navegador
+- **URL**: https://www.playwhoops.com/es/juegos/juego-de-mimica-online/
+- **Key Takeaway**: Whoops! reinventa el clásico juego de charadas y mímica para reuniones con amigos y familias en cualquier dispositivo. Juega con un único mazo compartido a lo largo de 3 rondas frenéticas: descripción libre, una sola palabra y mímica silenciosa. Funciona al instante en tu navegador sin instalar apps ni crear cuentas, tanto pasando un móvil en el salón como por videollamada integrada.
+- **Quick Steps**: Abre playwhoops.com desde cualquier navegador en iPhone, Android, Mac o PC sin registros. → Elige el modo: un solo móvil pasando la pantalla o sala online con cámaras de vídeo integradas. → Selecciona tus temáticas favoritas entre más de 25 categorías (Cine, Videojuegos, Pop, Niños). → Compite en 3 rondas sucesivas de 45 a 60 segundos adivinando el mismo mazo hasta coronar al equipo ganador.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Instalación y cuentas | ✅ Acceso instantáneo con enlace directo, 0 descargas y 0 registros para todos. | Obliga a cada invitado a bajar apps pesadas y crear perfiles con correo. |
+| Publicidad y cortes | ✅ Experiencia 100% limpia sin anuncios invasivos ni micropagos entre rondas. | Vídeos publicitarios obligatorios de 30 segundos tras cada turno. |
+| Juego a distancia | ✅ Salas online con cámaras web sincronizadas y mazo central compartido en vivo. | Improvisar cartas en papel mostrando papeles arrugados frente a la webcam. |
+| Mantenimiento de reglas | ✅ Temporizador inteligente, turnos automáticos y recuento de puntos en tiempo real. | Discusiones constantes sobre el cronómetro manual y papeles repetidos. |
+
+- **Q: ¿Es gratis jugar a Whoops! charadas online?**
+  A: Sí, Whoops! es completamente gratuito y no contiene publicidad. Puedes crear salas ilimitadas tanto en el modo online con videollamada como en el modo local para jugar en persona.
+- **Q: ¿Necesitamos descargar alguna aplicación para jugar en el móvil?**
+  A: No necesitas instalar nada de la App Store ni de Google Play. Solo ingresas en playwhoops.com desde Safari, Chrome o cualquier navegador moderno en tu teléfono, tableta u ordenador.
+- **Q: ¿Cuántas personas pueden jugar una partida de charadas?**
+  A: Está diseñado para grupos desde 4 hasta más de 16 personas organizadas en 2 o más equipos equilibrados. Cuantos más seáis, más divertidas se vuelven las deducciones colectivas.
+- **Q: ¿Cómo funciona la progresión de las 3 rondas?**
+  A: Se utiliza un único mazo generado al inicio. En la ronda 1 puedes hablar libremente sin decir la palabra; en la ronda 2 solo puedes decir una palabra; y en la ronda 3 solo se permiten gestos y sonidos.
 
 ### [ES • Game Mode] Los Mejores Juegos Online para Videollamadas y Amigos a Distancia
 - **URL**: https://www.playwhoops.com/es/juegos/juegos-por-videollamada-a-distancia/
@@ -935,6 +1048,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 玩转 Whoops!：从破冰到爆笑的在线猜词与无声肢体完全指南
+- **URL**: https://www.playwhoops.com/zh/blog/wan-zhuan-whoops-ti-yan-zai-xian-cai-ci-zhi-ti-biao-yan-you-xi/
+- **Key Takeaway**: Whoops! 通过“自由描述、一词锁定、全哑剧表演”的三轮递进机制，让同一套记忆卡牌在肢体与神情中不断爆发出意料之外的笑料。无论使用单手机本地击鼓传花还是开启内置视频房远程连线，合理设置倒计时和题卡都能让各类聚会瞬间沸腾。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 4-5人 异地密友连线 | 内置视频房 + 流行文化与电影包 + 45秒倒计时 | 第二轮尽量挑选极具标志性的名台词或人名外号，一击即中。 |
+| 三代同堂 家庭聚会（含儿童） | 单手机传玩 + 少儿专属萌卡库 + 60秒倒计时 | 多鼓励小朋友模仿动物动作和日常习惯，大人负责大开脑洞配合抢答。 |
+| 8-12人 公司破冰团建 | 分3个战队 + 影视动漫与生活综合包 + 45秒轮换 | 第三轮表演时允许全队一起拟声，能让台下未上场的队员同样欢呼沸腾。 |
+| 20分钟 午休极速局 | 单手机传玩 + 基础通用词库 + 2队对决 | 跳过冗长热身，直接严格执行违规扣分，短平快拉满竞争戏剧性。 |
+
+- **Q: 第三轮表演真的不能发出任何声音吗？**
+  A: 严格规则下不能说出任何有意义的语言或文字。但在聚会娱乐中，允许模仿环境音效、动物叫声或打击乐声（例如心跳声、关门声），只要不吐露字音或拼音，通常都能极大地增加喜感。
+- **Q: 如果某一轮某个词大家实在猜不出来怎么办？**
+  A: Whoops! 界面支持跳过卡牌功能，但每轮跳过次数可能有一定限制或略微扣减时间。如果僵持超过15秒，建议果断跳过，优先攻克剩余的熟悉词牌，保持整体得分效率。
+- **Q: 游戏过程中断网或视频卡顿会影响计分吗？**
+  A: 不会。Whoops! 的房间状态均同步在云端轻量服务器上，单个玩家刷新浏览器可在2秒内重新连回当前房间，已完成的卡牌分值和计时进度均会被完整保留。
+
 ### [ZH • Blog Playbook] 异地朋友视频聚会玩什么？2024年最受欢迎的远程连麦游戏指南
 - **URL**: https://www.playwhoops.com/zh/blog/yuan-cheng-shi-pin-lian-xian-you-xi-gong-lue/
 - **Key Takeaway**: 异地视频连线最怕冷场和操作繁琐。本文为您精选了无需下载的网页派对游戏 Whoops!，通过内置高清视频、AI语音法官和三轮递进猜词及狼人杀玩法，完美解决远距离聚会“不知道玩什么、人数凑不齐、没人愿意当法官”的三大痛点。
@@ -1078,6 +1209,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 在线猜词与无声肢体派对游戏
+- **URL**: https://www.playwhoops.com/zh/games/zaixian-bihua-caici/
+- **Key Takeaway**: Whoops! 是一款无需下载、无任何弹窗广告的网页版猜词肢体表演派对游戏。同一套卡牌在三个轮次中层层升级：第一轮自由描述、第二轮提炼为一个词、第三轮全靠纯肢体表演与拟声。不管是客厅单台手机击鼓传花，还是跨国好友开启内置浏览器视频房，一键创建房间即可开局狂欢！
+- **Quick Steps**: 在任意手机或电脑浏览器打开 Whoops!，无需下载任何应用也无需注册账号。 → 选择游戏模式：线下朋友围坐选择“单手机传玩”，异地好友选择“在线视频房”。 → 挑选心仪题库（流行影视、动漫游戏、历史地理或儿童主题等25+词库），点击开始发牌。 → 倒计时启动！队伍轮流在三轮规则下猜词比拼积分，决出全场最强戏精与默契搭档。
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 准备与上手速度 | ✅ 浏览器打开即玩，免注册免下载，3秒一键建房入局 | 实体卡牌拆盒理牌耗时，常规App强制要求下载与手机号注册 |
+| 远程联机体验 | ✅ 网页自带高清视频镜头与同步计分，边演边看队友真实反应 | 必须同时挂着第三方会议软件，分屏操作极其卡顿繁琐 |
+| 广告与打扰 | ✅ 100%纯净零广告，游戏全程流畅无打断，体验丝滑 | 每轮猜完强插30秒视频广告或诱导付费解锁题库 |
+| 词库多样与更新 | ✅ 25+精选主题卡组持续更新，老少咸宜且支持4种多语言切换 | 实体卡牌玩两次就背完全部内容，扩展包需要重复掏钱购买 |
+
+- **Q: 玩 Whoops! 需要每个人都下载App或注册账号吗？**
+  A: 完全不需要。Whoops! 运行在浏览器原生环境下，无论是 iPhone、Android 还是电脑 PC/Mac，点击链接输入房间号即可加入，零登录门槛，省时省力。
+- **Q: 三轮猜词（Round 1-2-3）的具体规则是什么？**
+  A: 同一套卡牌在三个回合中重复出现：第一轮出题人可以自由用语言描述（不能说出原词）；第二轮全队凭记忆，出题人只能说一个提示词；第三轮禁止说话，仅能使用肢体动作和音效表演。
+- **Q: 远程玩视频房对网络和设备有什么要求？**
+  A: 只要设备配备摄像头、麦克风并使用现代浏览器（如 Safari、Chrome 或 Edge）即可。Whoops! 采用点对点高效视频传输，普通家庭宽带或 4G/5G 均能流畅无延迟互动。
+- **Q: 聚会现场只有一部手机可以玩吗？**
+  A: 可以！选择“单手机传玩（/localgame/）”模式，全场分成两队，由当前回合的表演者手持手机倒计时猜词，时间结束后直接把手机传递给下一队，简单又热闹。
 
 ### [ZH • Game Mode] 打破屏幕阻隔：异地视频连线破冰与派对游戏
 - **URL**: https://www.playwhoops.com/zh/games/yuancheng-shipin-lianxian-youxi/

@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2026-12-27",
-  "gsc_quota_count": 1,
+  "gsc_quota_count": 2,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -370,6 +370,59 @@
           "blog_desc": "盘点最适合异地视频连线的在线破冰与狼人杀游戏。无需下载，带内置视频、AI语音法官与计时器，让远距离友情持续升温的秘诀。",
           "blog_path": "/zh/blog/yuan-cheng-shi-pin-lian-xian-you-xi-gong-lue/",
           "blog_url": "https://www.playwhoops.com/zh/blog/yuan-cheng-shi-pin-lian-xian-you-xi-gong-lue/"
+        }
+      }
+    },
+    {
+      "id": "online-charades-mime-game",
+      "theme": "day",
+      "focus": "whoops",
+      "legacy_fr_html": "jeu-de-mime-en-ligne.html",
+      "updated_at": "2026-12-27",
+      "langs": {
+        "en": {
+          "label": "Online Charades & Mime",
+          "h1": "Online Charades & 3-Round Mime Party Game",
+          "meta_desc": "Play online charades and 3-round mime guessing games with friends on any phone or PC. Zero downloads, zero ads, and instant built-in video rooms.",
+          "landing_path": "/games/online-charades-mime-game/",
+          "landing_url": "https://www.playwhoops.com/games/online-charades-mime-game/",
+          "blog_title": "How to Play Online Charades: The Complete 3-Round Mime Guide",
+          "blog_desc": "Master online charades with our ultimate 3-round mime guide. Learn setup tips, card strategies, timer pacing, and video party hosting without apps.",
+          "blog_path": "/blog/how-to-play-online-charades-3-round-mime-game/",
+          "blog_url": "https://www.playwhoops.com/blog/how-to-play-online-charades-3-round-mime-game/"
+        },
+        "fr": {
+          "label": "Mime & Charades",
+          "h1": "Le Jeu de Mime et Charades en Ligne Ultime",
+          "meta_desc": "Jouez au jeu de mime et charades en ligne sur navigateur. 3 manches explosives, visio intégrée ou 1 smartphone partagé, 100% gratuit et sans pub !",
+          "landing_path": "/fr/jeux/jeu-de-mime-en-ligne/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/jeu-de-mime-en-ligne/",
+          "blog_title": "Guide Ultime du Jeu de Mime et Charades en 3 Manches sur Navigateur",
+          "blog_desc": "Découvrez comment maîtriser le jeu de mime et charades en 3 manches. Règles officielles, configuration en visio ou local et tactiques gagnantes !",
+          "blog_path": "/fr/blog/regles-jeu-mime-charades-en-ligne/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/regles-jeu-mime-charades-en-ligne/"
+        },
+        "es": {
+          "label": "Charadas y Mímica Online",
+          "h1": "El Juego de Mímica y Charadas Definitivo en Navegador",
+          "meta_desc": "Juega a las charadas y mímica online en 3 rondas sin descargas ni registros. Crea tu sala con videollamada web integrada o juega en 1 móvil local.",
+          "landing_path": "/es/juegos/juego-de-mimica-online/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/juego-de-mimica-online/",
+          "blog_title": "Guía Definitiva de Charadas y Mímica Online: Reglas, Estrategia y Dinámicas en 3 Rondas",
+          "blog_desc": "Domina el juego de charadas y mímica en 3 rondas. Estrategias de comunicación, gestión de temporizadores (45s vs 60s) y mejores combinaciones de grupo.",
+          "blog_path": "/es/blog/guia-charadas-mimica-online-reglas/",
+          "blog_url": "https://www.playwhoops.com/es/blog/guia-charadas-mimica-online-reglas/"
+        },
+        "zh": {
+          "label": "猜词演戏网页版",
+          "h1": "在线猜词与无声肢体派对游戏",
+          "meta_desc": "免费网页版猜词肢体表演游戏！跨三轮渐进挑战：自由描述、一词提示、无声肢体演绎。支持单手机传玩或内置视频远程联机，无广告无插件，即开即玩！",
+          "landing_path": "/zh/games/zaixian-bihua-caici/",
+          "landing_url": "https://www.playwhoops.com/zh/games/zaixian-bihua-caici/",
+          "blog_title": "玩转 Whoops!：从破冰到爆笑的在线猜词与无声肢体完全指南",
+          "blog_desc": "深度解析 Whoops! 猜词演戏派对玩法！从三轮递进规则、回合时长设定（45s对比60s）到团队分工与肢体表演秘籍，助你掌控全场气氛。",
+          "blog_path": "/zh/blog/wan-zhuan-whoops-ti-yan-zai-xian-cai-ci-zhi-ti-biao-yan-you-xi/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/wan-zhuan-whoops-ti-yan-zai-xian-cai-ci-zhi-ti-biao-yan-you-xi/"
         }
       }
     }
