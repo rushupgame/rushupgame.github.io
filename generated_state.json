@@ -1,6 +1,6 @@
 {
-  "gsc_quota_date": "2026-12-27",
-  "gsc_quota_count": 3,
+  "gsc_quota_date": "2026-12-28",
+  "gsc_quota_count": 1,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -478,7 +478,60 @@
           "blog_url": "https://www.playwhoops.com/zh/blog/dan-shouji-wudaoju-juhui-youxi-zhinan/"
         }
       }
+    },
+    {
+      "id": "remote-team-building-games",
+      "theme": "day",
+      "focus": "both",
+      "legacy_fr_html": "team-building-en-ligne.html",
+      "updated_at": "2026-12-28",
+      "langs": {
+        "en": {
+          "label": "Remote Team Icebreakers",
+          "h1": "Instant Remote Team Building Games for Distributed Teams",
+          "meta_desc": "Engage distributed teams in 20 minutes. Free browser party games with zero sign-ups, no software installs, integrated video, and smart AI bots.",
+          "landing_path": "/games/remote-team-building-games-online/",
+          "landing_url": "https://www.playwhoops.com/games/remote-team-building-games-online/",
+          "blog_title": "The 20-Minute Remote Team Icebreaker: How to Run Frictionless Virtual Games",
+          "blog_desc": "Run high-energy 20-minute virtual icebreakers for distributed teams. Master setups, optimal player counts, and role combos with zero friction.",
+          "blog_path": "/blog/remote-team-building-games-virtual-icebreakers/",
+          "blog_url": "https://www.playwhoops.com/blog/remote-team-building-games-virtual-icebreakers/"
+        },
+        "fr": {
+          "label": "Team Building Virtuel",
+          "h1": "Jeux de Team Building à Distance : 20 Min d'Icebreaker Sans Téléchargement",
+          "meta_desc": "Animez vos pauses Slack et visios Teams en 20 minutes avec Whoops! et La Nuit des Loups. Jeux en ligne gratuits, sans pub ni installation de logiciel.",
+          "landing_path": "/fr/jeux/team-building-en-ligne/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/team-building-en-ligne/",
+          "blog_title": "Guide Pratique : Animer un Team Building Virtuel Mémorable en 20 Minutes",
+          "blog_desc": "Guide complet pour animer un team building virtuel express : règles adaptées aux visios, configurations Whoops! & Loup-Garou, et conseils de facilitation.",
+          "blog_path": "/fr/blog/team-building-jeux-visio-distance/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/team-building-jeux-visio-distance/"
+        },
+        "es": {
+          "label": "Team Building Remoto",
+          "h1": "Juegos de Team Building Remoto Rápidos y Gratis para Equipos Virtuales",
+          "meta_desc": "Organiza dinámicas de team building remoto en 20 minutos por Slack o Teams. Sin descargas ni registros: descubre Whoops y La Noche de los Lobos.",
+          "landing_path": "/es/juegos/juegos-team-building-remoto-online/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/juegos-team-building-remoto-online/",
+          "blog_title": "Guía Definitiva de Team Building Remoto: Juegos Rápidos de 20 Minutos sin Instalación",
+          "blog_desc": "Descubre cómo organizar dinámicas de team building remoto en 20 minutos para Slack y Teams sin descargas ni registros. Guía práctica con reglas y configuración.",
+          "blog_path": "/es/blog/juegos-team-building-remoto-online/",
+          "blog_url": "https://www.playwhoops.com/es/blog/juegos-team-building-remoto-online/"
+        },
+        "zh": {
+          "label": "远程团队破冰",
+          "h1": "零繁琐、免下载！20分钟远程团队线上破冰与团建游戏",
+          "meta_desc": "在找适合分布式团队的20分钟线上破冰与团建游戏？Whoops! 提供完全免费、免下载注册且无广告的浏览器即玩体验。支持内置视频摄像头，包含3轮肢体猜词与AI发声主持的狼人之夜（支持AI替补空位），只需发个链接到Slack或Teams即可秒开局，快速拉近跨国与远程团队距离！",
+          "landing_path": "/zh/games/yuancheng-tuandui-pobing-youxi/",
+          "landing_url": "https://www.playwhoops.com/zh/games/yuancheng-tuandui-pobing-youxi/",
+          "blog_title": "远程团队破冰与线上团建游戏指南：无需软件授权的高效20分钟互动",
+          "blog_desc": "如何为远程与跨国团队组织一场无需下载、无需付费许可且不尴尬的20分钟线上破冰？本指南详细拆解如何利用 Whoops! 猜词与狼人之夜，配合自动 AI 法官发声与视频摄像头功能，在 Slack 和 Teams 快速发起游戏。包含不同团队规模的发言计时器配置、角色组合方案与主持实用实操技巧。",
+          "blog_path": "/zh/blog/yuancheng-tuanjian-huodong-youxi/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/yuancheng-tuanjian-huodong-youxi/"
+        }
+      }
     }
   ],
-  "last_run_date": "2026-12-27"
+  "last_run_date": "2026-12-28"
 }
