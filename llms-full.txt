@@ -68,6 +68,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
 
+### [EN • Blog Playbook] How to Play Werewolf with 1, 2, 3, or 4 Players Using Smart AI Bots
+- **URL**: https://www.playwhoops.com/blog/play-werewolf-with-ai-bots-small-groups/
+- **Key Takeaway**: Social deduction games usually collapse without 8 people, but synthetic bot integration changes the math. By deploying intelligent AI agents that mirror human bluffing, voting logic, and suspicion, small groups can experience authentic Werewolf intrigue without forcing a human moderator to sit out or canceling game night.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 1 Solo Player (Deduction Practice) | 1 Human + 5 Bots (1 Wolf, 1 Seer, 1 Witch, 3 Villagers); 45s Day Timer | Focus on tracking discrepancy between bot voting records and night casualty announcements. |
+| 2 Players (Co-op or Secret Rivals) | 2 Humans + 6 Bots (2 Wolves, 1 Seer, 1 Hunter, 4 Villagers); 60s Day Timer | Never trust your human partner blindly; an AI bot might be their hidden pack mate. |
+| 3 to 4 Players (Casual Dinner Table) | 3-4 Humans + 4 Bots (2 Wolves, 1 Seer, 1 Witch, 4-5 Villagers); 60s Day Timer | Use a passed phone in /wolf/ local mode with synthetic narrator audio on speaker. |
+| Quick 15-Minute Team Break | One Night Werewolf: 3 Humans + 3 Bots (1 Werewolf, 1 Seer, 1 Robber, 3 Villagers); 30s Timer | Force immediate claims upon morning arrival to catch bot bluffs before the timer expires. |
+
+- **Q: Can Werewolf bots detect my secret role through game code?**
+  A: No. The AI bots only have access to information legally available to their assigned role. A Villager bot does not know who the wolves are, and a Werewolf bot only knows its fellow pack members. Their deductions are formed through public game actions, night discoveries, and daytime debate.
+- **Q: What is the best lobby size when playing with 2 humans and bots?**
+  A: An 8-player lobby consisting of 2 humans and 6 AI bots offers the best strategic depth. This size accommodates 2 Werewolves, 1 Seer, 1 Witch, and 4 Villagers, giving you enough statistical complexity that games never feel predictable.
+- **Q: Can I use AI bots in Family Mode for kids?**
+  A: Yes. Whoops! Family Mode works seamlessly with AI bots. Instead of dark nighttime deaths, the story revolves around playful wolves hiding cuddly toys and players taking timeouts in the corner, making it a safe, kid-friendly deduction game.
+
 ### [EN • Blog Playbook] The 20-Minute Remote Team Icebreaker: How to Run Frictionless Virtual Games
 - **URL**: https://www.playwhoops.com/blog/remote-team-building-games-virtual-icebreakers/
 - **Key Takeaway**: Remote team building often fails due to complex software installs and mandatory accounts. By running zero-friction browser games like Whoops! and The Night of the Wolves, distributed teams can jump into engaging 20-minute sessions during sprint retros or virtual happy hours. Automated AI narration and smart bot substitutes ensure no teammate is left moderating or stranded by last-minute dropouts.
@@ -247,6 +265,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Play Werewolf with Smart AI Bots Filling Every Empty Seat
+- **URL**: https://www.playwhoops.com/games/werewolf-online-with-bots-small-groups/
+- **Key Takeaway**: Never cancel game night just because you are short on players. The Night of the Wolves lets you jump into Werewolf with 1, 2, 3, or 4 human players alongside responsive AI bots. Our autonomous bots actively debate, form alliances, bluff under pressure, and cast strategic votes, while an automated synthetic voice narrator moderates your game entirely in-browser with zero downloads.
+- **Quick Steps**: Open /wolfonline/ or /wolf/ in any desktop or mobile browser without app downloads or sign-ups. → Pick your preferred lobby size from 1 to 16 seats and toggle AI Bots to automatically fill every empty spot. → Select your custom roles like Seer, Witch, or Hunter, then let the synthetic voice narrator guide the night phase. → Debate live against humans and AI bots in text or video chat, identify hidden wolves, and vote before the timer expires.
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Minimum Players Needed | ✅ Plays smoothly with 1, 2, 3, or 4 humans; smart bots fill any table up to 16. | Demands 7 to 8 minimum physical players; games fail or stall if someone cancels. |
+| Game Master Requirement | ✅ Synthetic narrator calls every role automatically with custom night ambient audio. | One unlucky player is forced to sit out the entire game just to read card scripts. |
+| Bot Intelligence | ✅ Contextual AI models simulate suspicion, logical deductions, and deceptive bluffs. | Clunky random number generators that pick targets blindly without logical debate. |
+| App Friction & Cost | ✅ 100% free in any modern web browser with zero ads, logins, or app store downloads. | Ad-riddled mobile downloads, locked role packs, or fragile $25 boxed card decks. |
+
+- **Q: Can I play Werewolf alone or with only 2 or 3 players?**
+  A: Yes. Whoops! Night of the Wolves includes smart AI bots designed specifically to fill missing seats. You can play completely solo against a village of bots or team up with 1 to 3 friends while our bots balance the roster up to your desired player count.
+- **Q: How do the Werewolf AI bots make decisions and debate?**
+  A: Our AI bots track voting patterns, claim credibility, and behavioral consistency across night phases. When morning arrives, they formulate context-driven deductions, participate in accusations, defend themselves when targeted, and cast strategic elimination votes rather than selecting random targets.
+- **Q: Does anyone have to sit out to narrate the game?**
+  A: No. The Night of the Wolves features a synthetic voice Game Master with options for male or female voices alongside rich night audio. The narrator automatically manages blind eyes-closed phases, awakens special roles in sequence, and announces morning casualties so everyone participates.
+- **Q: Is One Night Werewolf supported with AI bots?**
+  A: Yes. You can select Standard Werewolf, 5-minute One Night Werewolf, or Family Mode. In One Night mode, bots handle role swaps, deception, and rapid voting within a tight single-round window, making it ideal for quick sessions.
 
 ### [EN • Game Mode] Instant Remote Team Building Games for Distributed Teams
 - **URL**: https://www.playwhoops.com/games/remote-team-building-games-online/
@@ -458,6 +497,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Loup-Garou en Petit Comité : Comment Jouer à Moins de 6 Joueurs grâce aux Bots IA
+- **URL**: https://www.playwhoops.com/fr/blog/loup-garou-bots-ia-petit-comite/
+- **Key Takeaway**: Le Loup-Garou n'exige plus de réunir dix amis pour être palpitant. En intégrant des intelligences artificielles capables de bluffer et un Maître du Jeu vocal automatisé, La Nuit des Loups rend le jeu de déduction jouable de 1 à 5 participants sans dénaturer la tension psychologique des votes.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| Solo (1 joueur + bots IA) | 1 Humain + 5 Bots (1 Loup, 1 Voyante, 1 Sorcière, 2 Villageois) | Idéal pour maîtriser le timing de révélation de la Voyante face aux contre-attaques de l'IA. |
+| Duo d'amis (2 joueurs) | 2 Humains + 4 Bots en mode Loup-Garou pour une Nuit | La méfiance mutuelle est totale : ne croyez jamais votre ami sur parole dès la première minute. |
+| Trio ou Quatuor (3-4 joueurs) | 3-4 Humains + 4 Bots (2 Loups, 1 Voyante, 1 Chasseur, Villageois) | Fixez le vote de jour à 45 secondes pour forcer les dénonciations spontanées. |
+| Famille avec enfants dès 6 ans | Mode Famille (Peluches cachées) avec narrateur vocal bienveillant | Les bots jouent le rôle d'assistants amusants sans aucune élimination effrayante. |
+
+- **Q: Les bots IA favorisent-ils systématiquement les joueurs humains ?**
+  A: Non, les bots sont impartiaux. Leur algorithme poursuit la condition de victoire de leur propre camp (Villageois ou Loup-Garou). Si vous adoptez une posture suspecte, un bot villageois votera contre vous sans hésitation, même si vous êtes le créateur de la salle.
+- **Q: Quelle est la durée moyenne d'une manche avec des bots ?**
+  A: Une partie standard de La Nuit des Loups complétée par des bots dure entre 8 et 15 minutes, contre 30 à 45 minutes pour un jeu de société traditionnel sur table avec maître du jeu humain.
+- **Q: Les bots peuvent-ils comprendre le chat vocal ou vidéo ?**
+  A: Les bots interagissent via l'interface du jeu, le chat textuel et la logique des votes intégrés. Le Maître du Jeu vocal synthétise les actions de chacun à haute voix, permettant aux humains de débattre oralement tout en intégrant les choix des bots.
+
 ### [FR • Blog Playbook] Guide Pratique : Animer un Team Building Virtuel Mémorable en 20 Minutes
 - **URL**: https://www.playwhoops.com/fr/blog/team-building-jeux-visio-distance/
 - **Key Takeaway**: Réussir un icebreaker à distance repose sur l'absence totale de friction technique et un timing strict. En utilisant des jeux web sans compte comme Whoops! ou La Nuit des Loups, vous engagez vos collègues en moins de 30 secondes, transformant une simple pause visio en un moment de rire et de cohésion authentique sans monopoliser votre journée de travail.
@@ -655,6 +712,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Jouez au Loup-Garou en Petit Comité grâce aux Bots IA Intelligents
+- **URL**: https://www.playwhoops.com/fr/jeux/loup-garou-avec-bots-intelligents/
+- **Key Takeaway**: Vous n'êtes que 2, 3 ou 4 et rêvez de lancer une partie de Loup-Garou sans attendre dix amis ? La Nuit des Loups sur Whoops! intègre des bots IA capables d'argumenter, de bluffer, de voter et de compléter vos tables en direct. Guidé par un narrateur vocal automatisé, le jeu fonctionne directement dans votre navigateur mobile ou ordinateur, sans installation ni publicité.
+- **Quick Steps**: Ouvrez playwhoops.com/wolfonline/ sans créer de compte ni télécharger d'application. → Sélectionnez le nombre de participants humains et comblez les sièges manquants avec nos bots IA. → Laissez le Maître du Jeu à synthèse vocale rythmer la nuit et appeler chaque rôle sans qu'aucun joueur ne se sacrifie. → Débattez en direct avec vos amis et les IA, démasquez les imposteurs et votez lors du conseil pour triompher.
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Nombre minimum de joueurs | ✅ Jouable dès 1 joueur solo ou en petit groupe (2 à 4) grâce aux bots IA comblant les places. | Bloqué à un minimum strict de 8 à 10 personnes réunies physiquement dans la même pièce. |
+| Rôle de narrateur / MJ | ✅ Narrateur vocal IA immersif : tout le monde joue un vrai rôle secret sans animateur exclu. | Un participant doit sacrifier sa soirée pour faire le meneur et ne joue pas la déduction. |
+| Temps de préparation | ✅ Moins de 10 secondes : créez la salle, ajustez les bots et lancez la première nuit en un clic. | 15 à 20 minutes pour trier les cartes, distribuer les rôles et réexpliquer les règles complexes. |
+| Accessibilité et confort | ✅ 100% gratuit dans le navigateur, sans compte, sans application à installer et sans publicité. | Boîtes de jeu encombrantes ou applications mobiles saturées de fenêtres publicitaires payantes. |
+
+- **Q: Peut-on vraiment jouer au Loup-Garou tout seul contre des bots ?**
+  A: Absolument. La Nuit des Loups permet de lancer une partie solo où tous les autres rôles sont tenus par des intelligences artificielles. Elles débattent, bluffent et votent de manière réaliste, ce qui constitue un excellent entraînement pour affûter vos stratégies de déduction.
+- **Q: Comment fonctionnent les bots IA pendant le débat de jour ?**
+  A: Les bots analysent les déclarations, les rôles révélés et les motifs de vote précédents. Ils formulent des accusations ciblées, expriment des doutes rationnels et se défendent vigoureusement s'ils sont ciblés par les joueurs humains.
+- **Q: Faut-il installer une application pour jouer avec les bots ?**
+  A: Non. Le jeu tourne intégralement dans votre navigateur web sur mobile, tablette ou ordinateur. Il vous suffit de partager l'URL de votre salon pour inviter vos amis ou de lancer la partie directement en solo sans téléchargement.
+- **Q: Le Maître du Jeu vocal remplace-t-il totalement un meneur humain ?**
+  A: Oui. Le narrateur vocal automatisé gère l'appel des personnages de nuit, les temps d'action secrets et les annonces des victimes au matin avec une ambiance sonore immersive, garantissant que chaque humain présent participe pleinement à l'enquête.
 
 ### [FR • Game Mode] Jeux de Team Building à Distance : 20 Min d'Icebreaker Sans Téléchargement
 - **URL**: https://www.playwhoops.com/fr/jeux/team-building-en-ligne/
@@ -866,6 +944,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
+### [ES • Blog Playbook] Cómo Jugar al Hombre Lobo en Grupos Pequeños o Solo con Bots de IA
+- **URL**: https://www.playwhoops.com/es/blog/jugar-hombre-lobo-con-bots-ia/
+- **Key Takeaway**: Jugar al Hombre Lobo con 1, 2, 3 o 4 jugadores es perfectamente viable gracias a los bots con IA integrados en La Noche de los Lobos de Whoops!. La IA asume roles secretos, participa en debates y vota según lógica o farol. Al sumar el narrador de voz sintética, los grupos reducidos disfrutan de partidas completas sin moderador humano.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 1 Jugador Solo (Entrenamiento) | 1 Humano + 5 Bots IA \| Modo Una Noche \| Roles: Vidente, Bruja, 1 Lobo | Analiza las acusaciones cruzadas de los bots en el primer minuto antes de revelar tu rol. |
+| 2 Jugadores (Pareja o Amigos) | 2 Humanos + 4 Bots IA \| Modo Estándar \| Roles: Vidente, Cazador, 1 Lobo | No reveléis vuestras identidades de inmediato; comprobad si un bot intenta dividiros. |
+| 3-4 Jugadores (Grupo Pequeño) | 3-4 Humanos + 3-4 Bots IA \| Modo Estándar \| Roles: Bruja, Cupido, 2 Lobos | Formad alianzas provisionales con los bots para asegurar la mayoría en la votación. |
+| Familia con Niños (3+ personas) | Humanos + Bots de relleno \| Modo Familiar (Peluches) \| Narrador Sintético | Los niños disfrutan respondiendo a las deducciones de los bots en un entorno sin miedo. |
+
+- **Q: ¿Pueden los bots ganar una partida de Hombre Lobo ellos solos?**
+  A: Sí. Si los jugadores humanos no coordinan sus deducciones o se dejan engañar por los faroles de la IA, los bots lobo pueden coordinar votos y conseguir la victoria para la manada.
+- **Q: ¿Qué diferencia hay entre la IA de Whoops! y una app de dados al azar?**
+  A: A diferencia de generadores aleatorios, los bots de Whoops! leen el estado del juego, reaccionan a los mensajes del chat y mantienen estrategias coherentes según el rol que se les asignó en secreto.
+- **Q: ¿Cuál es el tiempo por turno ideal al jugar con bots?**
+  A: Un temporizador de 45 a 60 segundos por fase de discusión es ideal. Otorga tiempo suficiente a los humanos para formular su estrategia sin hacer lenta la respuesta de la IA.
+
 ### [ES • Blog Playbook] Guía Definitiva de Team Building Remoto: Juegos Rápidos de 20 Minutos sin Instalación
 - **URL**: https://www.playwhoops.com/es/blog/juegos-team-building-remoto-online/
 - **Key Takeaway**: El team building remoto efectivo requiere fricción cero y alta participación. Usando Whoops! o La Noche de los Lobos en navegador, los equipos distribuidos disfrutan de dinámicas de 15 a 20 minutos sin registros ni descargas. La combinación de cámaras integradas, temporizadores ajustables y narración automática garantiza una integración divertida y ágil por Slack o Teams.
@@ -1063,6 +1159,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] Juega al Hombre Lobo en Grupos Pequeños o Solo con Bots IA Inteligentes
+- **URL**: https://www.playwhoops.com/es/juegos/hombre-lobo-con-bots-inteligentes/
+- **Key Takeaway**: ¿Quieres jugar al Hombre Lobo pero solo sois 1, 2, 3 o 4 personas? Con La Noche de los Lobos en Whoops!, los bots con inteligencia artificial ocupan los asientos vacíos, debaten en el chat, acusan con astucia y votan en tiempo real. Disfruta de la experiencia completa del juego de deducción social sin necesidad de reunir a diez amigos ni sacrificar a un narrador humano.
+- **Quick Steps**: Abre playwhoops.com/wolfonline/ o /wolf/ desde tu móvil o navegador sin crear cuenta. → Selecciona cuántos jugadores humanos hay en la mesa (1, 2, 3 o 4 personas) y añade bots IA para rellenar. → Deja que el moderador de voz sintética guíe la noche y despierte los roles sin revelar identidades. → Debate en el turno de día: analiza los argumentos de la IA, detecta mentiras y vota para linchar al lobo.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Mínimo de jugadores | ✅ Funciona desde 1 solo jugador rellenando la mesa con bots inteligentes. | Requiere al menos 7 u 8 personas reales para ser divertido. |
+| Moderador de partida | ✅ Voz sintética automática con audio ambiente nocturno. | Un jugador debe quedarse sin jugar para ser el narrador. |
+| Tiempo de preparación | ✅ Instantáneo en el navegador con un enlace y cero anuncios interrumpiendo. | Repartir cartas físicas, explicar reglas y gestionar eliminaciones. |
+| Dinámica con 2-4 amigos | ✅ La IA añade impredecibilidad y debates complejos entre personas reales. | Imposible de jugar: la deducción se vuelve trivial o aburrida. |
+
+- **Q: ¿Se puede jugar al Hombre Lobo solo con una IA?**
+  A: Sí, en Whoops! puedes iniciar una partida en solitario contra 4 a 15 bots de IA. La IA asumirá roles de aldeanos y lobos, participando en el debate y votando según patrones de farol realistas.
+- **Q: ¿Cómo funcionan los bots en partidas de 2 o 3 jugadores?**
+  A: Los jugadores humanos se conectan a la misma sala y seleccionan cuántos bots añadir. La IA rellena los asientos faltantes para alcanzar la cifra óptima de 6 a 8 personajes con roles secretos variados.
+- **Q: ¿Los bots de IA siempre dicen la verdad?**
+  A: No. Si a un bot se le asigna el rol de Hombre Lobo, mentirá, construirá coartadas falsas y acusará a otros aldeanos o jugadores humanos para evitar ser descubierto.
+- **Q: ¿Necesitamos descargar una aplicación o registrarnos?**
+  A: No. La Noche de los Lobos en Whoops! se juega directamente en cualquier navegador web moderno en Android, iOS, Mac o PC sin crear ninguna cuenta.
 
 ### [ES • Game Mode] Juegos de Team Building Remoto Rápidos y Gratis para Equipos Virtuales
 - **URL**: https://www.playwhoops.com/es/juegos/juegos-team-building-remoto-online/
@@ -1274,6 +1391,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 人数不够怎么玩狼人杀？智能AI玩家组局与1-4人实战指南
+- **URL**: https://www.playwhoops.com/zh/blog/play-werewolf-with-ai-bots/
+- **Key Takeaway**: 当狼人杀聚会缺少玩家时，Whoops! 的AI智能替补玩家能够自动填补1-16人局中的空余座位。智能AI具备悍跳、逻辑辩论、质疑抗辩与归票能力，搭配全自动语音法官主持，无论是一人单机练牌，还是2-4人微型局，都能随时享受高质量的硬核逻辑推理体验。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 1人单机练牌 | 8人局（1真人+7 AI），预女猎配置，45秒发言 | 用于练习预言家留警徽流与狼人悍跳发言逻辑 |
+| 2-3人朋友聚会 | 8人局（2-3真人+5-6 AI），经典配置，60秒发言 | 开启语音法官，专注分析真人朋友与AI的逻辑漏洞 |
+| 4-5人半数缺人局 | 10人局（4-5真人+5-6 AI），含守卫/猎人，60秒发言 | 真人玩家可分属不同阵营，体验人机协同搏杀 |
+| 亲子家庭/低龄活动 | 亲子童话模式，无淘汰规则，开启语音法官 | 大狡猾狼藏玩具，魔法师用药水，保护低龄儿童情绪 |
+
+- **Q: AI玩家的推理逻辑是随机的还是真正有规律可循的？**
+  A: Whoops! 的AI玩家基于严格的逻辑行为模型构建。它们不会随机乱投，而是会记录夜间信息、白天发言关键词、查验结果以及历史投票轨迹，通过逻辑计算得出的身份置信度来进行辩论与投票。
+- **Q: 在AI补位局中，如何防止真人玩家私下透漏身份？**
+  A: 建议所有真人玩家在游戏过程中通过游戏内置的实时语音或视频房进行公开放言，并且遵守狼人杀经典规则：夜间闭眼，白天公开发言，保证与AI玩家处于信息对等的公平竞技环境。
+- **Q: 除标准狼人杀外，AI替补功能是否支持一夜狼人模式？**
+  A: 是的，Whoops! 的“一夜狼人”模式（/wolfonline/）同样全面支持AI玩家补位。在5分钟单夜快速对局中，AI玩家能够在极短时间内完成换牌逻辑推理与快节奏辩论。
+
 ### [ZH • Blog Playbook] 远程团队破冰与线上团建游戏指南：无需软件授权的高效20分钟互动
 - **URL**: https://www.playwhoops.com/zh/blog/yuancheng-tuanjian-huodong-youxi/
 - **Key Takeaway**: 针对分布在不同时区与城市的远程团队，最理想的破冰游戏应具备“免下载注册”、“零采购审批”以及“15-20分钟短平快”特征。通过 Whoops! 网页端，团队可以无缝选择 3 轮递进猜词或配备 AI 配音主持的狼人之夜，利用 Slack/Teams 发送链接即可秒开，配合智能 AI Bot 补位，快速消除隔阂并提升跨部门协作默契。
@@ -1471,6 +1606,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 人数不够也能玩！高智能AI替补开启狼人杀新体验
+- **URL**: https://www.playwhoops.com/zh/games/langrensha-ai-jiqiren-peilian/
+- **Key Takeaway**: 想玩狼人杀却总是凑不够8人或12人？Whoops!《狼人之夜》为你彻底解决缺人难题。我们内置的高智能AI玩家能无缝填补1至16人局中的空余座位，不仅会自动分析发言、进行辩论抗辩与悍跳伪装，还能配合语音法官进行全自动主持。无需下载任何应用或注册账号，在浏览器打开即可随时与AI或好友开展逻辑对抗。
+- **Quick Steps**: 在手机或电脑浏览器中打开 Whoops! 狼人之夜模式（/wolfonline/ 或 /wolf/）。 → 选择所需的人数与角色配置，并开启“AI智能玩家填补空位”选项。 → 邀请1-4位好友加入房间，或者直接以单人模式与全AI玩家开始对局。 → 全自动语音法官主持夜间与白天环节，AI玩家实时发言抗辩，共同体验精彩推理。
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 人数限制与凑局难度 | ✅ 智能AI自动填补空位，1-4人也能秒开标准狼人杀局 | 必须凑满6-12名真人才能开局，缺人就无法游戏 |
+| 法官/主持体验 | ✅ 合成语音法官全自动主持，所有人都能参与玩家角色 | 必须有一名玩家牺牲娱乐体验担任法官主持全场 |
+| AI玩家逻辑水平 | ✅ 具备深度推理、悍跳抗辩与逻辑归票能力的智能AI | 只有简单随机投票的机械机器人，毫无逻辑辩论可言 |
+| 上手难度与费用 | ✅ 100%免费无广告，网页打开即玩，支持单机与跨平台联机 | 内购昂贵、广告繁多，或需要购买实体卡牌与场地 |
+
+- **Q: 只有1个人也能玩狼人杀吗？**
+  A: 是的！Whoops! 狼人之夜支持完全由AI玩家构成的单局模式。你可以扮演任意角色（如预言家、狼人或女巫），与AI玩家一起体验夜间闭眼、白天逻辑辩论与投票，是提升狼人杀推理技巧的绝佳单机练牌工具。
+- **Q: AI玩家在游戏中真的会发文辩论和悍跳吗？**
+  A: 完全会。Whoops! 的AI智能玩家经过深度逻辑建模，能够在白天发言阶段分析场上局势，悍跳预言家或民身份，甚至根据其他玩家的发言漏洞做出质疑与抗辩，提供极具沉沉感的高质量对抗。
+- **Q: 缺2到3个人时，可以混合真人与AI玩家一起玩吗？**
+  A: 当然可以。在创建房间时，你可以自由设定房间总人数（例如8人局或12人局），并在真人玩家不足时开启智能AI补位功能。AI会自动填补剩余座位，与真人玩家同台竞技。
+- **Q: 网页版狼人杀需要付费或下载APP吗？**
+  A: 不需要。Whoops! 是一款100%免费的网页社交游戏平台，没有任何弹窗广告、充值内购或强制下载。直接使用手机或电脑的浏览器打开网站，即可立即开启对局。
 
 ### [ZH • Game Mode] 零繁琐、免下载！20分钟远程团队线上破冰与团建游戏
 - **URL**: https://www.playwhoops.com/zh/games/yuancheng-tuandui-pobing-youxi/

@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2026-12-28",
-  "gsc_quota_count": 1,
+  "gsc_quota_count": 2,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -529,6 +529,59 @@
           "blog_desc": "如何为远程与跨国团队组织一场无需下载、无需付费许可且不尴尬的20分钟线上破冰？本指南详细拆解如何利用 Whoops! 猜词与狼人之夜，配合自动 AI 法官发声与视频摄像头功能，在 Slack 和 Teams 快速发起游戏。包含不同团队规模的发言计时器配置、角色组合方案与主持实用实操技巧。",
           "blog_path": "/zh/blog/yuancheng-tuanjian-huodong-youxi/",
           "blog_url": "https://www.playwhoops.com/zh/blog/yuancheng-tuanjian-huodong-youxi/"
+        }
+      }
+    },
+    {
+      "id": "werewolf-with-smart-bots",
+      "theme": "night",
+      "focus": "wolves",
+      "legacy_fr_html": "",
+      "updated_at": "2026-12-28",
+      "langs": {
+        "en": {
+          "label": "Werewolf with AI Bots",
+          "h1": "Play Werewolf with Smart AI Bots Filling Every Empty Seat",
+          "meta_desc": "Play Werewolf with 1, 2, 3, or 4 players! Smart AI bots debate, bluff, accuse, and fill missing seats with an automated voice narrator.",
+          "landing_path": "/games/werewolf-online-with-bots-small-groups/",
+          "landing_url": "https://www.playwhoops.com/games/werewolf-online-with-bots-small-groups/",
+          "blog_title": "How to Play Werewolf with 1, 2, 3, or 4 Players Using Smart AI Bots",
+          "blog_desc": "Master Werewolf with 1 to 4 players. Learn how smart AI bots balance social deduction games, configure optimal roles, and outsmart synthetic bluffs.",
+          "blog_path": "/blog/play-werewolf-with-ai-bots-small-groups/",
+          "blog_url": "https://www.playwhoops.com/blog/play-werewolf-with-ai-bots-small-groups/"
+        },
+        "fr": {
+          "label": "Loup-Garou avec Bots IA",
+          "h1": "Jouez au Loup-Garou en Petit Comité grâce aux Bots IA Intelligents",
+          "meta_desc": "Jouez au Loup-Garou de 1 à 16 joueurs grâce à des bots IA bluffeurs et un Maître du Jeu vocal. Gratuit, sans pub ni appli.",
+          "landing_path": "/fr/jeux/loup-garou-avec-bots-intelligents/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/loup-garou-avec-bots-intelligents/",
+          "blog_title": "Loup-Garou en Petit Comité : Comment Jouer à Moins de 6 Joueurs grâce aux Bots IA",
+          "blog_desc": "Découvrez comment jouer au Loup-Garou à 1, 2, 3 ou 4 joueurs avec des bots IA bluffeurs. Rôles recommandés, chronos et conseils d'experts.",
+          "blog_path": "/fr/blog/loup-garou-bots-ia-petit-comite/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/loup-garou-bots-ia-petit-comite/"
+        },
+        "es": {
+          "label": "Hombre Lobo con Bots IA",
+          "h1": "Juega al Hombre Lobo en Grupos Pequeños o Solo con Bots IA Inteligentes",
+          "meta_desc": "¿Faltan jugadores para Hombre Lobo? Juega solo o en grupos de 1 a 4 personas con bots IA que debaten, mienten y votan gratis en tu navegador sin descargas.",
+          "landing_path": "/es/juegos/hombre-lobo-con-bots-inteligentes/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/hombre-lobo-con-bots-inteligentes/",
+          "blog_title": "Cómo Jugar al Hombre Lobo en Grupos Pequeños o Solo con Bots de IA",
+          "blog_desc": "Aprende a configurar partidas de Hombre Lobo para 1 a 4 personas usando bots IA. Descubre combinaciones de roles, tiempos por turno y trucos de farol.",
+          "blog_path": "/es/blog/jugar-hombre-lobo-con-bots-ia/",
+          "blog_url": "https://www.playwhoops.com/es/blog/jugar-hombre-lobo-con-bots-ia/"
+        },
+        "zh": {
+          "label": "AI补位狼人杀",
+          "h1": "人数不够也能玩！高智能AI替补开启狼人杀新体验",
+          "meta_desc": "凑不够人数无法开局狼人杀？Whoops! 狼人之夜引入高智能AI替补玩家！无论只有1人单机训练，还是2至4人缺少玩家，智能AI都能自动填补空位，完成悍跳、辩论、质疑与投票。结合合成语音法官全自动主持，无需下载或注册，浏览器打开就能即刻开启高能推理局！",
+          "landing_path": "/zh/games/langrensha-ai-jiqiren-peilian/",
+          "landing_url": "https://www.playwhoops.com/zh/games/langrensha-ai-jiqiren-peilian/",
+          "blog_title": "人数不够怎么玩狼人杀？智能AI玩家组局与1-4人实战指南",
+          "blog_desc": "当聚会人数不足6-12人时，如何顺畅开局狼人杀？本文深入解析如何利用 Whoops! 的高智能AI替补玩家填补空位，探讨从1人单机训练到4人微型局的最佳角色配置、发言时长设置（45秒vs60秒）与人机混战实战抗辩技巧，让每一次逻辑对抗都精彩酣畅。",
+          "blog_path": "/zh/blog/play-werewolf-with-ai-bots/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/play-werewolf-with-ai-bots/"
         }
       }
     }
