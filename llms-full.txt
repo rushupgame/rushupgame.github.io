@@ -68,6 +68,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
 
+### [EN • Blog Playbook] How to Run Werewolf Games Without a Moderator Using Voice Narration
+- **URL**: https://www.playwhoops.com/blog/werewolf-voice-game-master-narrator/
+- **Key Takeaway**: Playing Werewolf traditionally requires sacrificing one participant to act as moderator. Using Whoops! and its automated synthetic voice Game Master, everyone joins the game as an active player. The browser system manages night phase audio, role calls, turn timers, and daybreak reveals automatically without spoilers or extra downloads.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 4-5 Players (Micro Group) | One Night Mode, Female Voice GM, 45s debate timer, 1 AI Bot | Fast single-night deduction where quick voice cues keep rounds under 5 minutes. |
+| 6-8 Players (Casual Gathering) | Standard Mode with Seer & Witch, Male Voice GM, 60s timer | Enable ambient night audio to obscure phone taps during secret action turns. |
+| 9-12 Players (Large Party / Video Call) | Standard Deck with Cupid & Hunter, Voice GM + Night Audio, 60s timer | Pass central phone or stream browser video so everyone hears automated prompts. |
+| Kids & Family (Ages 6+) | Family Cuddly-Toy Mode, Voice GM Narrator, No Elimination | Gentle story voice guides children through finding hidden toys without dark themes. |
+
+- **Q: How does an automated voice Game Master know when night actions are complete?**
+  A: The Whoops! automated Game Master tracks digital inputs submitted by active secret roles on their phone screens or video interfaces. Once the required actions are selected, the synthetic narrator seamlessly transitions to the next role call without unnecessary delays.
+- **Q: Can we use external Bluetooth speakers with the automated narrator?**
+  A: Yes, connecting your device to a Bluetooth speaker amplifies the synthetic narrator and night audio throughout the room. This ensures all players hear night instructions clearly while keeping physical movement completely disguised during active night phases.
+- **Q: Is the voice Game Master available in multiple languages?**
+  A: Yes, the synthetic narrator in Whoops! supports English, French, Spanish, and Chinese. You can switch your preferred language in the game settings to experience full voice narration and atmospheric soundscapes in your primary language across both local and online modes.
+
 ### [EN • Blog Playbook] How to Play Werewolf with 1, 2, 3, or 4 Players Using Smart AI Bots
 - **URL**: https://www.playwhoops.com/blog/play-werewolf-with-ai-bots-small-groups/
 - **Key Takeaway**: Social deduction games usually collapse without 8 people, but synthetic bot integration changes the math. By deploying intelligent AI agents that mirror human bluffing, voting logic, and suspicion, small groups can experience authentic Werewolf intrigue without forcing a human moderator to sit out or canceling game night.
@@ -265,6 +283,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Play Werewolf with an Automated Synthetic Voice Game Master
+- **URL**: https://www.playwhoops.com/games/werewolf-without-moderator-voice-narrator/
+- **Key Takeaway**: Say goodbye to sacrificing a friend to read scripts and keep time during Werewolf games. Whoops! features a hands-free synthetic voice Game Master with customizable male and female voice narration plus ambient night audio. Now every single player around your table or video call joins the secret role action without spoilers, moderator bias, or missed night phases.
+- **Quick Steps**: Open Whoops! in your mobile or desktop browser and select The Night of the Wolves game mode. → Choose your automated synthetic Game Master voice and ambient audio volume for the session. → Pass one device or join via online video rooms so every player receives their secret role card. → Hit start to let the voice narrator guide night actions and morning voting while everyone plays.
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Moderator Requirement | ✅ Automatic synthetic voice GM lets 100% of participants play | One player must sit out as host every single game |
+| Accidental Spoilers | ✅ Standardized voice cues and night audio hide player noises | Human GM may whisper towards target or rustle cards |
+| Setup & Downloads | ✅ Zero download, free in-browser instant setup on any device | Requires app store downloads or paper script cards |
+| Flexible Player Counts | ✅ AI bots fill empty seats instantly for groups of 1 to 16 | Needs strict physical headcounts and full human groups |
+
+- **Q: How does the synthetic voice Game Master work in Werewolf?**
+  A: The synthetic voice Game Master acts as an automated storyteller that reads night phase instructions aloud through your device speaker. It announces when secret roles wake up, executes actions silently in-app, and transitions the game to daybreak. This allows all players to participate without needing a human moderator.
+- **Q: Can I choose between different voice styles or narrators?**
+  A: Yes, Whoops! lets you select between male and female synthetic narrator voices along with adjustable background night music. The audio plays clearly over phone or computer speakers, ensuring every participant hears their night call instructions without revealing who is moving.
+- **Q: Do we need to download an app to use the voice narrator?**
+  A: No downloads or user registration are required. Whoops! operates entirely inside standard web browsers on iPhone, Android, Mac, and PC. Simply open the site, select your preferred voice narrator, and start playing immediately with local or online video groups.
+- **Q: Does the automated Game Master support custom role combinations?**
+  A: Yes, the voice narrator dynamically adapts its script based on the active roles you choose before starting, including the Seer, Witch, Hunter, Cupid, Thief, Little Girl, Elder, and Angel. It only calls roles present in your current game setup.
 
 ### [EN • Game Mode] Play Werewolf with Smart AI Bots Filling Every Empty Seat
 - **URL**: https://www.playwhoops.com/games/werewolf-online-with-bots-small-groups/
@@ -497,6 +536,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Comment Jouer au Loup-Garou sans Modérateur Grâce au Maître de Jeu Vocal
+- **URL**: https://www.playwhoops.com/fr/blog/maitre-de-jeu-vocal-loup-garou/
+- **Key Takeaway**: Organiser une partie de Loup-Garou sans sacrifier un participant est désormais possible grâce au Maître de Jeu vocal synthétique de Whoops!. Il orchestre la nuit, appelle les rôles secrets et diffuse un fond sonore immersif. Associez-le à des chronomètres de 45 à 60 secondes pour dynamiser les débats et garantir des sessions fluides pour tous.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| 4 à 5 Joueurs (Express) | Mode Une Nuit + MJ Vocal + Minuteur 45s | Parties intenses de 5 minutes où chaque indice sonore du MJ compte. |
+| 6 à 9 Joueurs (Standard) | 2 Loups, Voyante, Sorcière, Chasseur + Ambiance Nuit | Laissez la musique nocturne masquer les clics sur smartphone. |
+| Famille avec Enfants | Mode Famille + Voix Douce + Sans Élimination | Idéal pour faire découvrir la déduction sans faire peur aux petits. |
+| Groupe Incomplet (Solo/Duo) | MJ Vocal + 4 à 6 Bots IA Intelligents | Remplissez la table virtuellement pour lancer une partie en secondes. |
+
+- **Q: Comment activer le maître de jeu vocal dans Whoops! ?**
+  A: Lors de la création de votre partie de La Nuit des Loups, cochez simplement l'option Narrateur Vocal. Vous pouvez choisir entre une voix masculine ou féminine et ajuster le volume de la musique de fond avant de lancer la nuit.
+- **Q: Le maître de jeu vocal fonctionne-t-il sur téléphone portable ?**
+  A: Oui, le système vocal est 100% optimisé pour tous les navigateurs mobiles sur iOS et Android. Le son est diffusé directement par le haut-parleur du téléphone hôte ou transmis sur une enceinte Bluetooth pour toute la pièce.
+- **Q: Peut-on utiliser le MJ vocal en visioconférence pour des parties à distance ?**
+  A: Absolument. En mode en ligne, Whoops! intègre la vidéo dans le navigateur et le maître de jeu vocal diffuse ses instructions à tous les participants connectés, assurant une synchronisation parfaite à distance.
+
 ### [FR • Blog Playbook] Loup-Garou en Petit Comité : Comment Jouer à Moins de 6 Joueurs grâce aux Bots IA
 - **URL**: https://www.playwhoops.com/fr/blog/loup-garou-bots-ia-petit-comite/
 - **Key Takeaway**: Le Loup-Garou n'exige plus de réunir dix amis pour être palpitant. En intégrant des intelligences artificielles capables de bluffer et un Maître du Jeu vocal automatisé, La Nuit des Loups rend le jeu de déduction jouable de 1 à 5 participants sans dénaturer la tension psychologique des votes.
@@ -712,6 +769,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Loup-Garou sans Modérateur : Jouez Tous Grâce au Maître de Jeu Vocal
+- **URL**: https://www.playwhoops.com/fr/jeux/loup-garou-sans-maitre-du-jeu-voix/
+- **Key Takeaway**: Organiser une partie de Loup-Garou classique impose toujours d'immoler un joueur pour endosser le rôle ingrat du conteur. Avec La Nuit des Loups sur Whoops!, notre Maître de Jeu à synthèse vocale (voix homme ou femme) prend totalement le relais. Il annonce les phases de nuit, appelle les rôles secrets et diffuse des ambiances sonores captivantes directement dans vos navigateurs mobile ou PC, sans aucune application.
+- **Quick Steps**: Ouvrez la partie sur votre navigateur mobile ou ordinateur et choisissez le mode en ligne ou local. → Sélectionnez le narrateur vocal synthétique (voix masculine ou féminine) et activez la musique nocturne. → Laissez le maître de jeu vocal appeler chaque rôle en secret pendant que tous les joueurs restent immergés. → Débattez au réveil et votez ensemble pendant que l'audio guide automatiquement les phases de jeu.
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Participation du MJ | ✅ 100% des joueurs jouent : la synthèse vocale gère les annonces | Un joueur doit obligatoirement s'isoler et ne pas participer |
+| Bruits de mouvements nocturnes | ✅ Musique et effets sonores intégrés masquent tous les clics | Les frottements et bruits de chaises trahissent les loups |
+| Gestion des rôles complexes | ✅ Ordre nocturne et pouvoirs gérés automatiquement sans erreur | Risque d'oublier un rôle ou de se tromper dans la séquence |
+| Joueurs manquants | ✅ Intégration instantanée de bots IA intelligents pour compléter | Partie annulée ou médiocre s'il manque des participants |
+
+- **Q: Comment fonctionne le maître de jeu vocal au Loup-Garou ?**
+  A: Le maître de jeu vocal de Whoops! utilise une synthèse vocale avancée (homme ou femme) qui prend la parole lors de chaque nuit. Il appelle successivement les rôles secrets (Voyante, Loups, Sorcière), émet des signaux sonores et gère le réveil du village, permettant à l'ensemble de vos amis de jouer sans modérateur.
+- **Q: Faut-il payer ou télécharger une application pour le MJ vocal ?**
+  A: Non, le maître de jeu vocal et le jeu La Nuit des Loups sont totalement gratuits et accessibles directement depuis votre navigateur web (iOS, Android, Mac, PC). Aucun téléchargement, aucune création de compte et aucune publicité ne viennent interrompre vos parties entre amis.
+- **Q: La voix synthétique couvre-t-elle les bruits des joueurs pendant la nuit ?**
+  A: Oui, le système intègre une ambiance sonore nocturne et des effets audio spécifiques durant l'appel des rôles. Cela masque efficacement les bruits de manipulation de téléphone ou les légers mouvements pour garantir une discrétion totale pendant les tours de nuit.
+- **Q: Peut-on jouer avec un petit groupe et compléter avec des bots IA ?**
+  A: Absolument. Si votre groupe compte peu de participants, vous pouvez ajouter des bots IA intelligents de 1 à 16 joueurs. Ces bots participent aux discussions, argumentent, bluffent et votent aux côtés des joueurs humains sous la direction du maître de jeu vocal.
 
 ### [FR • Game Mode] Jouez au Loup-Garou en Petit Comité grâce aux Bots IA Intelligents
 - **URL**: https://www.playwhoops.com/fr/jeux/loup-garou-avec-bots-intelligents/
@@ -944,6 +1022,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
+### [ES • Blog Playbook] Guía Completa: Jugar a La Noche de los Lobos con Narrador de Voz IA
+- **URL**: https://www.playwhoops.com/es/blog/narrador-voz-noche-de-los-lobos/
+- **Key Takeaway**: El narrador de voz sintética en La Noche de los Lobos elimina la necesidad de contar con un moderador humano en las partidas de deducción social. Gracias a las locuciones automatizadas y la música de fondo envolvente, cada jugador puede asumir un rol activo. Esta tecnología garantiza una ambientación profesional, evita errores en la secuencia nocturna y permite jugar desde 1 hasta 16 participantes.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| Partida rápida en pausa de trabajo (3-5 jugadores) | Modo One Night (5 min), Voz Femenina IA, 2 Bots de relleno | Limita las intervenciones diurnas a 45 segundos para cerrar en 10 minutos. |
+| Reunión familiar con niños y abuelos | Modo Familiar (Peluches), Voz Masculina cálida, Sin eliminación | Manten el volumen de los efectos suave para evitar asustar a los más pequeños. |
+| Noche de fiesta o cena con amigos (6-10 personas) | Modo Estándar con Vidente, Bruja y Cazador, Audio nocturno alto | Conecta un altavoz central para que la voz IA resuene en toda la sala. |
+| Partida en línea con cámara (/wolfonline/) | Modo En Línea, Cronómetro de 60s por turno, Narrador activo | Pide a todos mantener los altavoces encendidos para escuchar las alertas nocturnas. |
+
+- **Q: ¿El narrador de voz sintética comete errores durante la secuencia nocturna?**
+  A: No. Al estar programado digitalmente, el narrador ejecuta exactamente el orden correcto de llamada para cada personaje activo en la partida, eliminando fallos humanos y olvidos de turnos.
+- **Q: ¿Es posible cambiar entre voz masculina y femenina durante la partida?**
+  A: La voz se selecciona antes de comenzar la ronda en el panel de configuración de la sala. Puedes cambiar el locutor al iniciar una nueva partida en cualquier momento.
+- **Q: ¿Cómo ayuda el sonido ambiental a evitar tramposos?**
+  A: La música nocturna de suspenso tapona los pequeños ruidos físicos que ocurren al abrir los ojos o tocar la pantalla del teléfono, evitando que los jugadores adivinen la identidad de los lobos por el sonido ambiente.
+
 ### [ES • Blog Playbook] Cómo Jugar al Hombre Lobo en Grupos Pequeños o Solo con Bots de IA
 - **URL**: https://www.playwhoops.com/es/blog/jugar-hombre-lobo-con-bots-ia/
 - **Key Takeaway**: Jugar al Hombre Lobo con 1, 2, 3 o 4 jugadores es perfectamente viable gracias a los bots con IA integrados en La Noche de los Lobos de Whoops!. La IA asume roles secretos, participa en debates y vota según lógica o farol. Al sumar el narrador de voz sintética, los grupos reducidos disfrutan de partidas completas sin moderador humano.
@@ -1159,6 +1255,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] Hombre Lobo con Narrador de Voz Automático e Imparcial
+- **URL**: https://www.playwhoops.com/es/juegos/hombre-lobo-sin-narrador-voz-automatica/
+- **Key Takeaway**: Organizar una partida de La Noche de los Lobos ya no requiere que un amigo se quede fuera como narrador. Con el moderador automático de voz sintética de Whoops!, el juego dirige los turnos nocturnos, los despertares y las fases de votación con efectos de audio inmersivos. Elige entre voz masculina o femenina y permite que todos los participantes jueguen sus roles en una partida perfecta e imparcial.
+- **Quick Steps**: Abre playwhoops.com/wolf/ en tu navegador sin instalar apps ni crear cuenta. → Selecciona la voz del narrador (masculina o femenina) y ajusta la música ambiental nocturna. → Reparte los roles secretos digitalmente o escanea la sala en el modo en línea con cámara. → Sigue los comandos de la voz de IA durante la noche y debate abiertamente durante el día.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Participación del moderador | ✅ Automatizado al 100%; todos juegan una carta activa | Un jugador debe quedarse fuera como moderador toda la partida |
+| Pistas acústicas involuntarias | ✅ Música nocturna y locución neutra eliminan sesgos | Ruidos de pasos o tono de voz del moderador delatan a los lobos |
+| Fluidez de las fases nocturnas | ✅ Cronómetros exactos y guion sin titubeos ni descuidos | Olvidar despertar a la Vidente o llamar roles fuera de orden |
+| Configuración de grupo flexible | ✅ Ajustable de 1 a 16 jugadores con IA y opciones VIP | Requiere un mínimo elevado de personas físicas para ser divertido |
+
+- **Q: ¿Necesitamos a alguien que haga de moderador en Whoops!?**
+  A: No. Whoops! incluye un moderador de voz sintética en español que dirige la secuencia nocturna, llama a los roles uno a uno y gestiona el temporizador de debate diurno automáticamente.
+- **Q: ¿Podemos elegir la voz del narrador?**
+  A: Sí, puedes seleccionar entre voz masculina y femenina, además de ajustar el volumen de los efectos de sonido y la música ambiental para crear la atmósfera perfecta.
+- **Q: ¿Es gratis jugar a La Noche de los Lobos en el navegador?**
+  A: Absolutamente. Whoops! es totalmente gratuito, sin publicidad invasiva, sin descargas y compatible con smartphones, tablets, PC y Mac.
+- **Q: ¿Qué ocurre si somos pocos jugadores para jugar?**
+  A: Puedes completar la mesa añadiendo bots inteligentes de IA. Ellos conversan, argumentan y votan como jugadores reales bajo las órdenes del narrador.
 
 ### [ES • Game Mode] Juega al Hombre Lobo en Grupos Pequeños o Solo con Bots IA Inteligentes
 - **URL**: https://www.playwhoops.com/es/juegos/hombre-lobo-con-bots-inteligentes/
@@ -1391,6 +1508,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 狼人杀免主持人完全指南：AI语音法官配置与实战控场技巧
+- **URL**: https://www.playwhoops.com/zh/blog/werewolf-voice-game-master-guide/
+- **Key Takeaway**: 传统的狼人杀聚会中，法官往往无法体验身份推理的乐趣。利用 Whoops! 狼人之夜的 AI 合成语音法官与背景音效，不仅能实现零旁观者的全员参战，还可以通过智能 AI 机器人补位、精准发言计时与多种模式，轻松驾驭 4 至 16 人的各类推理局。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 3-5人 办公室茶歇 / 极速空档 | 一夜狼人模式 / AI语音法官 / 5分钟总计时 | 无需讨论很久，重点观察身份换位后的眼神与第一反应。 |
+| 6-8人 朋友家庭聚会 / 线下单手机 | 标准模式（2狼+预言家+女巫+平民） / 单手机发牌 / 60s发言 | 开启AI法官夜晚背景音，手机置于桌中央，大家闭眼后凭语音提示操作。 |
+| 9-12人 远程在线视频 / 跨地区联机 | 线上视频房（3狼+预言家+女巫+猎人+丘比特） / 45s发言 | 利用网页端视频悬停画面查看玩家表情，结合语音法官指令一键结算。 |
+| 全家欢 / 带4岁以上小朋友 | 亲子模式（淘气狼藏玩具背景） / 零淘汰休息角规则 | 鼓励小朋友说明自己为什么觉得某个小动物藏了玩具，培养表达能力。 |
+
+- **Q: 使用 AI 语音法官时，怎么防止玩家在夜间听到同伴挪动的声音？**
+  A: Whoops! 内置了高品质的夜间背景音效（如虫鸣、风声与神秘音乐），音效声能完美掩盖玩家在座位上的轻微移动。同时建议玩家夜间将手轻放在桌面上，纯靠网页点击完成指令。
+- **Q: 如果在游戏过程中有玩家临时离场怎么办？**
+  A: 房主可以随时在管理界面一键开启“AI 机器人接管”，将离场玩家转为智能 AI 角色，系统会根据已有信息继续帮其发言与投票，绝不影响整局游戏的进行。
+- **Q: 网页版狼人杀需要付费购买角色或付费开启语音法官吗？**
+  A: 完全不需要！Whoops! 狼人之夜 100% 免费，无任何广告弹窗，所有角色（包括预言家、女巫、猎人、丘比特等）以及 AI 语音法官功能均可直接免费使用。
+
 ### [ZH • Blog Playbook] 人数不够怎么玩狼人杀？智能AI玩家组局与1-4人实战指南
 - **URL**: https://www.playwhoops.com/zh/blog/play-werewolf-with-ai-bots/
 - **Key Takeaway**: 当狼人杀聚会缺少玩家时，Whoops! 的AI智能替补玩家能够自动填补1-16人局中的空余座位。智能AI具备悍跳、逻辑辩论、质疑抗辩与归票能力，搭配全自动语音法官主持，无论是一人单机练牌，还是2-4人微型局，都能随时享受高质量的硬核逻辑推理体验。
@@ -1606,6 +1741,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] AI语音法官自动主持：告别法官牺牲，随时开启狼人之夜
+- **URL**: https://www.playwhoops.com/zh/games/langrensha-zidong-yuyin-faguan/
+- **Key Takeaway**: 玩狼人杀最令人头疼的就是必须有一位玩家牺牲自己担任法官主持人。Whoops!《狼人之夜》彻底解决了这一痛点，内置智能男女声合成语音法官与沉浸式夜间背景音效，自动主持发牌、夜间叫醒与白天投票流程。无论是线下聚会单手机发牌，还是线上视频联机，所有人都能充分享受身份推理的乐趣！
+- **Quick Steps**: 在手机或电脑浏览器打开 Whoops! 狼人之夜，选择单机面对面发牌或线上视频房。 → 选择房间模式（标准狼人杀、一夜狼人或儿童亲子模式），并开启 AI 语音法官与夜间音效。 → 根据语音法官的男女声指令闭眼与睁眼，AI 自动处理夜间技能使用与身份结算。 → 天亮后配合网页计时器进行发言辩论与投票，AI 机器人也可加入补位，共同决出胜利！
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 主持人需求 | ✅ AI合成语音法官自动主持，100%全员参与游戏 | 必须有一名玩家全程牺牲担任法官无法参战 |
+| 人数要求与补位 | ✅ AI智能机器人补位，1至16人随时组局 | 人数不够无法开局，凑人时间长且体验差 |
+| 应用安装与广告 | ✅ 浏览器直接打开，无广告无需下载与注册 | 需要下载大容量App，界面充斥繁琐广告与充值弹窗 |
+| 远程视频联机 | ✅ 内置网页端视频窗口，清晰配合语音法官流程 | 必须额外开启第三方会议软件，沟通与夜间结算混乱 |
+
+- **Q: AI语音法官是如何工作的？真的不需要人类主持人吗？**
+  A: 是的！Whoops! 的 AI 语音法官拥有男声与女声两种合成音效，并伴有沉浸式夜间背景音。它会按顺序播报夜间闭眼、睁眼、释放技能以及天亮后的死讯公布，完全取代人类法官。
+- **Q: 线下聚会时怎么使用单手机发牌和语音法官？**
+  A: 只需在一部手机上进入 /wolf/ 模式，选择玩家人数与角色配置，开启语音法官后按提示依次把手机传递给对应玩家查看密牌。夜间大家闭眼，由手机音箱播放语音法官指令即可。
+- **Q: 人数太少（比如只有4-5个人）也能玩狼人杀吗？**
+  A: 完全可以！你可以选择“一夜狼人”快速模式（支持小人数逻辑博弈），或者在标准模式中开启 AI 机器人补位，填补空缺位置，AI 机器人能够独立发言与参与投票。
+- **Q: 在线视频模式下，夜晚大家如何使用技能而不泄漏隐私？**
+  A: 在网页线上房中，系统会自动隐藏夜间操作。玩家只需在各自的手机或电脑屏幕上点击按钮选择目标（例如预言家验人、女巫用药），语音法官会在全员操作完成后统一推进流程。
 
 ### [ZH • Game Mode] 人数不够也能玩！高智能AI替补开启狼人杀新体验
 - **URL**: https://www.playwhoops.com/zh/games/langrensha-ai-jiqiren-peilian/

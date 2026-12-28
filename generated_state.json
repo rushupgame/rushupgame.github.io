@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2026-12-28",
-  "gsc_quota_count": 2,
+  "gsc_quota_count": 3,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -582,6 +582,59 @@
           "blog_desc": "当聚会人数不足6-12人时，如何顺畅开局狼人杀？本文深入解析如何利用 Whoops! 的高智能AI替补玩家填补空位，探讨从1人单机训练到4人微型局的最佳角色配置、发言时长设置（45秒vs60秒）与人机混战实战抗辩技巧，让每一次逻辑对抗都精彩酣畅。",
           "blog_path": "/zh/blog/play-werewolf-with-ai-bots/",
           "blog_url": "https://www.playwhoops.com/zh/blog/play-werewolf-with-ai-bots/"
+        }
+      }
+    },
+    {
+      "id": "werewolf-voice-game-master",
+      "theme": "night",
+      "focus": "wolves",
+      "legacy_fr_html": "",
+      "updated_at": "2026-12-28",
+      "langs": {
+        "en": {
+          "label": "Voice Game Master Werewolf",
+          "h1": "Play Werewolf with an Automated Synthetic Voice Game Master",
+          "meta_desc": "Play Werewolf online or locally with an automatic synthetic voice Game Master. Enjoy narrated night phases, immersive sound FX, and 100% active player participation.",
+          "landing_path": "/games/werewolf-without-moderator-voice-narrator/",
+          "landing_url": "https://www.playwhoops.com/games/werewolf-without-moderator-voice-narrator/",
+          "blog_title": "How to Run Werewolf Games Without a Moderator Using Voice Narration",
+          "blog_desc": "Learn how to play Werewolf without a human moderator using an automated synthetic voice Game Master. Includes role setups, audio tips, and timers.",
+          "blog_path": "/blog/werewolf-voice-game-master-narrator/",
+          "blog_url": "https://www.playwhoops.com/blog/werewolf-voice-game-master-narrator/"
+        },
+        "fr": {
+          "label": "Maître de Jeu Vocal Loup-Garou",
+          "h1": "Loup-Garou sans Modérateur : Jouez Tous Grâce au Maître de Jeu Vocal",
+          "meta_desc": "Jouez au Loup-Garou sans sacrifier de joueur ! Notre Maître de Jeu vocal automatique gère la nuit, l'ambiance sonore et les rôles. 100% gratuit en ligne.",
+          "landing_path": "/fr/jeux/loup-garou-sans-maitre-du-jeu-voix/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/loup-garou-sans-maitre-du-jeu-voix/",
+          "blog_title": "Comment Jouer au Loup-Garou sans Modérateur Grâce au Maître de Jeu Vocal",
+          "blog_desc": "Découvrez comment jouer au Loup-Garou sans sacrifier de modérateur grâce au maître de jeu vocal. Configuration, conseils d'ambiance et règles parfaites.",
+          "blog_path": "/fr/blog/maitre-de-jeu-vocal-loup-garou/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/maitre-de-jeu-vocal-loup-garou/"
+        },
+        "es": {
+          "label": "Narrador de Voz IA",
+          "h1": "Hombre Lobo con Narrador de Voz Automático e Imparcial",
+          "meta_desc": "Disfruta de La Noche de los Lobos sin sacrificar a un moderador. Narrador de voz sintética, música ambiental y bots de IA para jugar todos. ¡Sin descargas!",
+          "landing_path": "/es/juegos/hombre-lobo-sin-narrador-voz-automatica/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/hombre-lobo-sin-narrador-voz-automatica/",
+          "blog_title": "Guía Completa: Jugar a La Noche de los Lobos con Narrador de Voz IA",
+          "blog_desc": "Descubre cómo la narración por voz de IA y el audio nocturno automatizan La Noche de los Lobos para que el 100% de los jugadores se unan a la partida activa.",
+          "blog_path": "/es/blog/narrador-voz-noche-de-los-lobos/",
+          "blog_url": "https://www.playwhoops.com/es/blog/narrador-voz-noche-de-los-lobos/"
+        },
+        "zh": {
+          "label": "AI语音法官狼人杀",
+          "h1": "AI语音法官自动主持：告别法官牺牲，随时开启狼人之夜",
+          "meta_desc": "玩狼人杀再也不用牺牲朋友当法官！Whoops! 狼人之夜提供自带男女声AI合成语音法官与沉浸式夜间背景音效。无广告、免下载、无需注册，支持单机发牌或多人跨平台在线视频联机，智能AI机器人随时补位！",
+          "landing_path": "/zh/games/langrensha-zidong-yuyin-faguan/",
+          "landing_url": "https://www.playwhoops.com/zh/games/langrensha-zidong-yuyin-faguan/",
+          "blog_title": "狼人杀免主持人完全指南：AI语音法官配置与实战控场技巧",
+          "blog_desc": "了解如何利用Whoops!的AI合成语音法官主持狼人杀。包含不同人数角色配置、夜间发言计时建议与一夜狼人玩法实战技巧。",
+          "blog_path": "/zh/blog/werewolf-voice-game-master-guide/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/werewolf-voice-game-master-guide/"
         }
       }
     }
