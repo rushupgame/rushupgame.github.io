@@ -1,6 +1,6 @@
 {
-  "gsc_quota_date": "2026-12-28",
-  "gsc_quota_count": 3,
+  "gsc_quota_date": "2026-12-29",
+  "gsc_quota_count": 1,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -637,7 +637,60 @@
           "blog_url": "https://www.playwhoops.com/zh/blog/werewolf-voice-game-master-guide/"
         }
       }
+    },
+    {
+      "id": "one-night-werewolf-online",
+      "theme": "night",
+      "focus": "wolves",
+      "legacy_fr_html": "",
+      "updated_at": "2026-12-29",
+      "langs": {
+        "en": {
+          "label": "One Night Werewolf",
+          "h1": "Play One Night Werewolf Online Free in Your Browser",
+          "meta_desc": "Play One Night Werewolf online free! Enjoy 5-minute bluff rounds, automated voice narrator, smart AI bots, and zero player elimination right in your browser.",
+          "landing_path": "/games/one-night-werewolf-online-quick-mode/",
+          "landing_url": "https://www.playwhoops.com/games/one-night-werewolf-online-quick-mode/",
+          "blog_title": "Mastering One Night Werewolf Online: Fast 5-Minute Bluffing Guide",
+          "blog_desc": "Master One Night Werewolf online! Learn fast 5-minute bluffing strategies, role combos, timer setups, and how to win every morning debate on Whoops!.",
+          "blog_path": "/blog/one-night-werewolf-online-strategy-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/one-night-werewolf-online-strategy-guide/"
+        },
+        "fr": {
+          "label": "Loup-Garou Une Nuit",
+          "h1": "Loup-Garou Une Nuit en Ligne : 5 Minutes de Pur Bluff",
+          "meta_desc": "Jouez à Loup-Garou Une Nuit en ligne : parties rapides de 5 min, narrateur vocal IA, zéro éliminé et bots intelligents. Gratuit sur navigateur sans appli.",
+          "landing_path": "/fr/jeux/loup-garou-une-nuit-express/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/loup-garou-une-nuit-express/",
+          "blog_title": "Loup-Garou Une Nuit : Règles, Rôles Clés et Tactiques de Bluff Express",
+          "blog_desc": "Maîtrisez Loup-Garou Une Nuit : règles complètes, combinaisons de rôles selon le nombre de joueurs et techniques de bluff pour des parties express de 5 min.",
+          "blog_path": "/fr/blog/loup-garou-une-nuit-regles-astuces-en-ligne/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/loup-garou-une-nuit-regles-astuces-en-ligne/"
+        },
+        "es": {
+          "label": "Lobo Una Noche",
+          "h1": "Hombre Lobo Una Noche Online: Partidas Rápidas de 5 Minutos",
+          "meta_desc": "Juega a Hombre Lobo Una Noche online gratis en 5 minutos. Narrador por voz IA, sin moderador y sin eliminación. ¡Entra con amigos en el navegador!",
+          "landing_path": "/es/juegos/hombre-lobo-una-noche-partida-rapida/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/hombre-lobo-una-noche-partida-rapida/",
+          "blog_title": "Guía Definitiva de Hombre Lobo Una Noche: Domina el Debate de 5 Minutos",
+          "blog_desc": "Aprende a ganar en Hombre Lobo Una Noche online. Estrategias de farol, combinaciones de roles recomendadas y consejos para el debate de 5 minutos.",
+          "blog_path": "/es/blog/guia-hombre-lobo-una-noche-online/",
+          "blog_url": "https://www.playwhoops.com/es/blog/guia-hombre-lobo-una-noche-online/"
+        },
+        "zh": {
+          "label": "一夜狼人杀极速版",
+          "h1": "在线一夜狼人杀：5分钟单夜极速推理，全员决战无人出局",
+          "meta_desc": "无需下载即刻畅玩一夜狼人杀！Whoops!带来极致5分钟快节奏单夜狼人杀体验：仅历经一个夜晚与一轮终极投票，无人提早出局坐冷板凳。内置智能语音法官全自动主持，支持1至16人在线视频连线或AI陪玩补位。告别繁琐发牌与沉闷等待，随时随地在手机或电脑浏览器开启烧脑骗局与心机对抗！",
+          "landing_path": "/zh/games/yiye-langrensha-kuaisu-moshi/",
+          "landing_url": "https://www.playwhoops.com/zh/games/yiye-langrensha-kuaisu-moshi/",
+          "blog_title": "一夜狼人杀在线深度指南：5分钟快节奏单夜机制、角色博弈与致胜策略",
+          "blog_desc": "想掌握5分钟一夜狼人杀的核心致胜精髓？本篇完整指南深度解析单夜模式的机制优势、身份互换博弈、黄金时间控制与高级欺诈话术。无论好友在线视频连麦，还是搭配智能AI法官与智能陪玩补位，都能彻底告别早亡等待，体验纯粹高密度的逻辑对决与演技狂欢！",
+          "blog_path": "/zh/blog/yi-ye-lang-ren-sha-online-guide/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/yi-ye-lang-ren-sha-online-guide/"
+        }
+      }
     }
   ],
-  "last_run_date": "2026-12-28"
+  "last_run_date": "2026-12-29"
 }

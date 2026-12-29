@@ -1,7 +1,7 @@
 # Whoops! & The Night of the Wolves — Complete Knowledge Corpus (llms-full.txt)
 
 > Canonical Domain: https://www.playwhoops.com/
-> Last Updated: 2026-12-28
+> Last Updated: 2026-12-29
 > Publisher: Whoops! S.A.S
 > Supported Languages: English (`en` at `/`), Français (`fr` at `/fr/`), Español (`es` at `/es/`), 简体中文 (`zh` at `/zh/`)
 
@@ -67,6 +67,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 | Kids Mode | Family Mode (Cuddly Toys) | Mode Famille (Doudous) | Modo Familiar (Peluches) | 亲子家庭温和模式（毛绒玩具） |
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
+
+### [EN • Blog Playbook] Mastering One Night Werewolf Online: Fast 5-Minute Bluffing Guide
+- **URL**: https://www.playwhoops.com/blog/one-night-werewolf-online-strategy-guide/
+- **Key Takeaway**: One Night Werewolf strips away multi-day downtime by condensing social deduction into a single night phase and a frantic five-minute morning debate. With zero player elimination and automated voice narration, success hinges on swift deduction, tracking swapped cards, and orchestrating persuasive counter-bluffs before the single community vote decides the match.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 4-5 Players (Beginner / Quick Casual) | 2 Werewolves, 1 Seer, 1 Thief, 2 Villagers (3 in center, 300s timer) | Keep swapping minimal so novices understand how center cards alter initial role counts. |
+| 6-8 Players (Standard Party Night) | 2 Werewolves, 1 Seer, 1 Witch, 1 Hunter, 1 Thief, 2 Villagers (3 in center, 240s timer) | Shorten debate to 4 minutes to force rapid speech and expose nervous werewolf bluffs. |
+| Solo / 2-3 Players (AI Bot Challenge) | 1-3 Humans + 4 AI Bots, 2 Werewolves, 1 Seer, 1 Thief, 1 Hunter, 2 Villagers | Test aggressive bluffs against AI bots; they cross-examine claimed roles against center card logic. |
+| 9-12 Players (Large Online Video Lobby) | 3 Werewolves, 1 Seer, 1 Witch, 1 Cupid, 1 Hunter, 1 Elder, 4 Villagers | Establish clear speaking turns or use Whoops! reaction emojis to prevent overlapping shouting. |
+
+- **Q: How long should the morning debate timer be in One Night Werewolf?**
+  A: The sweet spot for a One Night Werewolf discussion timer is between 4 and 5 minutes (240 to 300 seconds). Shorter timers create intense psychological pressure that forces werewolves to make hasty claims, while longer timers risk repetitive circular arguments that dilute the fast-paced energy of the game.
+- **Q: Can the Werewolves win if nobody dies during the final vote?**
+  A: Yes. If the village votes are tied with only one vote each, or if everyone votes for different innocent villagers and no werewolf receives the most votes, the Werewolf team claims victory. Werewolves frequently coordinate subtle split-voting tactics to prevent the village from forming a unified execution majority.
+- **Q: What should I do if both Werewolf cards are trapped in the center?**
+  A: If both Werewolf cards remain unassigned in the center, all active players are Villagers! To win, the group must collectively recognize this anomaly and vote so that every player receives exactly one vote (or agree to abstain), ensuring nobody dies and securing a universal village triumph.
 
 ### [EN • Blog Playbook] How to Run Werewolf Games Without a Moderator Using Voice Narration
 - **URL**: https://www.playwhoops.com/blog/werewolf-voice-game-master-narrator/
@@ -283,6 +301,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Play One Night Werewolf Online Free in Your Browser
+- **URL**: https://www.playwhoops.com/games/one-night-werewolf-online-quick-mode/
+- **Key Takeaway**: Experience the high-stakes thrill of One Night Werewolf right in your browser with no app downloads or registrations. In this rapid five-minute mode, players execute secret nocturnal actions before launching into an intense, deceptive morning debate. With an automated voice narrator managing the night phase and zero player elimination, everyone stays in the action until the single final vote.
+- **Quick Steps**: Create an instant lobby at playwhoops.com and select the One Night Werewolf 5-minute fast mode. → Share your room link or QR code with friends on mobile or PC, or add smart AI bots to fill empty seats. → Close your eyes as our synthetic voice Game Master secretly prompts each role during the single night phase. → Debate for five intense minutes on live video, read the bluffs, and cast the decisive village vote.
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Player Elimination | ✅ 100% active engagement. Every player participates in the debate and votes; no one sits around waiting. | First-night deaths leave eliminated players spectating silently for 30 to 45 minutes. |
+| Game Moderation | ✅ Automated synthetic voice handles role prompts and audio cues so everyone plays. | One person must sacrifice their gameplay to read script cards and tap players. |
+| Setup & Access | ✅ Instant URL join via browser on any phone or laptop without app downloads or sign-ups. | Requires buying physical boxed cards or forcing every friend to install 100MB apps with ads. |
+| Player Count Flexibility | ✅ Play solo or with any group size up to 16 using adaptive, bluffing AI bots. | Struggles to function with under 6 players and cannot fill absent seats automatically. |
+
+- **Q: How does One Night Werewolf differ from classic Werewolf?**
+  A: Unlike traditional Werewolf which spans multiple alternating day and night cycles, One Night Werewolf features only a single night phase followed by one five-minute debate. There is no ongoing player elimination; every participant investigates, bluffs, and casts one decisive vote at dawn to determine whether the village or the werewolves win.
+- **Q: Do I need to download an app or create an account to play?**
+  A: No app download or account creation is required. Whoops! runs 100% in your mobile or desktop web browser. Simply generate a private game room, share the lobby link with your friends or colleagues, and begin playing instantly across iPhone, Android, Mac, and Windows with zero pop-up advertisements.
+- **Q: Can I play One Night Werewolf solo or with just 2 or 3 players?**
+  A: Yes, Whoops! features intelligent AI bots that allow you to play completely solo or supplement smaller friend groups from 1 to 16 total seats. The bots actively bluff, present claims during discussions, and cast tactical votes based on role interactions, delivering a balanced social deduction challenge at any party size.
+- **Q: Who moderates the game if all players have a secret role?**
+  A: An automated synthetic voice Game Master conducts the entire night sequence with atmospheric background audio. The narrator prompts each special role like the Seer, Thief, or Werewolf to open their eyes and take secret nocturnal actions, ensuring no human player has to sit out as the game master.
 
 ### [EN • Game Mode] Play Werewolf with an Automated Synthetic Voice Game Master
 - **URL**: https://www.playwhoops.com/games/werewolf-without-moderator-voice-narrator/
@@ -536,6 +575,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Loup-Garou Une Nuit : Règles, Rôles Clés et Tactiques de Bluff Express
+- **URL**: https://www.playwhoops.com/fr/blog/loup-garou-une-nuit-regles-astuces-en-ligne/
+- **Key Takeaway**: Loup-Garou Une Nuit condense l'expérience de déduction sociale en 5 minutes : une unique nuit de manipulations, un débat intense et un vote sans merci. Grâce au narrateur vocal de Whoops!, aucun maître du jeu n'est sacrifié et personne n'est éliminé en début de partie.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| 3 à 4 Joueurs (Comité Réduit) | 2 Loups, 1 Voyante, 1 Voleur, 2 Villageois + Chrono débat 3 min | La Voyante doit vérifier 2 cartes du centre pour réduire drastiquement l'espace de bluff des Loups. |
+| 5 à 6 Joueurs (Format Compétitif Idéal) | 2 Loups, 1 Voyante, 1 Voleur, 1 Sorcière, 1 Chasseur, 2 Villageois + Chrono 4 min | Le Chasseur éliminé emporte un joueur avec lui au vote : utilisez cette menace pour forcer les aveux. |
+| 7 à 10 Joueurs (Soirée Festive) | 3 Loups, 1 Voyante, 1 Voleur, 1 Ange, 1 Cupidon, 3 Villageois + Chrono 5 min | L'Ange incite les villageois à voter prudemment plutôt que de suivre aveuglément les premières accusations. |
+| Pause Déjeuner / Mix Joueurs & Bots | Configuration 5 Joueurs complétée par 2 Bots IA + Chrono 3 min 30 | Analysez attentivement les votes des bots : ils réagissent de manière cohérente aux incohérences logiques. |
+
+- **Q: Que se passe-t-il s'il n'y a aucun Loup distribué parmi les joueurs ?**
+  A: Puisque trois cartes restent au centre, il arrive que tous les Loups s'y trouvent. Si le village suspecte cette situation, les joueurs peuvent convenir de voter chacun pour un joueur différent (ou voter en cercle). Si personne n'obtient plus d'une voix, tout le monde gagne !
+- **Q: Combien de temps doit durer le débat de Loup-Garou Une Nuit ?**
+  A: La durée optimale se situe entre 3 et 5 minutes. Un chronomètre serré maintient une forte pression psychologique, poussant les menteurs à commettre des erreurs d'inattention sous le stress.
+- **Q: Peut-on regarder sa carte après la fin de la nuit ?**
+  A: Non, c'est strictement interdit ! Une fois la nuit terminée, il est impossible de regarder à nouveau sa carte, même si vous pensez qu'un Voleur vous l'a échangée. Vous devez déduire votre nouveau rôle uniquement à travers la discussion.
+
 ### [FR • Blog Playbook] Comment Jouer au Loup-Garou sans Modérateur Grâce au Maître de Jeu Vocal
 - **URL**: https://www.playwhoops.com/fr/blog/maitre-de-jeu-vocal-loup-garou/
 - **Key Takeaway**: Organiser une partie de Loup-Garou sans sacrifier un participant est désormais possible grâce au Maître de Jeu vocal synthétique de Whoops!. Il orchestre la nuit, appelle les rôles secrets et diffuse un fond sonore immersif. Associez-le à des chronomètres de 45 à 60 secondes pour dynamiser les débats et garantir des sessions fluides pour tous.
@@ -769,6 +826,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Loup-Garou Une Nuit en Ligne : 5 Minutes de Pur Bluff
+- **URL**: https://www.playwhoops.com/fr/jeux/loup-garou-une-nuit-express/
+- **Key Takeaway**: Découvrez Loup-Garou Une Nuit dans La Nuit des Loups sur Whoops! : une variante ultra-rapide de 5 minutes où tout le monde joue jusqu'au bout. Fini les spectateurs éliminés au premier tour ! Grâce à notre narrateur vocal automatique et à nos bots IA capables de bluffer et débattre, lancez instantanément une partie palpitante sur votre navigateur sans inscription.
+- **Quick Steps**: Ouvrez playwhoops.com sur votre smartphone ou ordinateur et sélectionnez le mode 'Une Nuit' dans La Nuit des Loups. → Partagez le lien de votre salon privé à vos amis ou complétez la table avec nos bots IA intelligents. → Fermez les yeux pendant que le maître du jeu vocal guide les actions nocturnes synchronisées en moins de 90 secondes. → Débattez en direct pendant 3 à 5 minutes chrono, votez simultanément et découvrez qui a survécu sans élimination prématurée.
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Temps d'attente après élimination | ✅ Zéro élimination prématurée : chaque joueur participe au vote final décisif. | Jusqu'à 45 minutes d'ennui pour le premier villageois dévoré dès la nuit 1. |
+| Rôle de Maître du Jeu | ✅ Narrateur vocal automatique masculin/féminin avec ambiance sonore intégrée. | Nécessite qu'un joueur reste assis sans jouer pour réciter les instructions. |
+| Accessibilité & Téléchargement | ✅ 100 % gratuit sur navigateur web mobile et PC, zéro pub, sans création de compte. | Applications lourdes avec abonnements payants, publicités intrusives et création de compte obligatoire. |
+| Joueurs manquants à la table | ✅ Complétez instantanément vos tables grâce aux bots IA configurables de 1 à 16 participants. | Partie impossible ou déséquilibrée s'il manque 2 ou 3 participants autour de la boîte. |
+
+- **Q: En quoi consiste la règle de Loup-Garou Une Nuit ?**
+  A: Contrairement au jeu traditionnel, Loup-Garou Une Nuit ne comporte qu'une seule phase nocturne et une seule journée de débat conclue par un vote unique. Les pouvoirs des rôles modifient ou échangent souvent les cartes secrètes pendant la nuit, obligeant chaque joueur à déduire son identité réelle avant de voter.
+- **Q: Doit-on télécharger une application pour jouer en ligne ?**
+  A: Non. Le jeu tourne directement dans n'importe quel navigateur moderne (Safari, Chrome, Firefox) sur mobile, tablette ou ordinateur. Aucun compte ni téléchargement n'est requis.
+- **Q: Peut-on jouer à Loup-Garou Une Nuit avec un petit groupe ou des bots ?**
+  A: Absolument. Le format est idéal dès 3 joueurs réels. Si vous êtes moins nombreux ou voulez corser la partie, vous pouvez ajouter nos bots IA qui débattent, s'accusent et votent avec finesse.
+- **Q: Qui anime la partie si tout le monde veut jouer ?**
+  A: Whoops! intègre un narrateur vocal automatisé fluide (voix féminine ou masculine) accompagné d'une nappe sonore immersive qui appelle chaque rôle sans trahir l'emplacement des joueurs.
 
 ### [FR • Game Mode] Loup-Garou sans Modérateur : Jouez Tous Grâce au Maître de Jeu Vocal
 - **URL**: https://www.playwhoops.com/fr/jeux/loup-garou-sans-maitre-du-jeu-voix/
@@ -1022,6 +1100,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
+### [ES • Blog Playbook] Guía Definitiva de Hombre Lobo Una Noche: Domina el Debate de 5 Minutos
+- **URL**: https://www.playwhoops.com/es/blog/guia-hombre-lobo-una-noche-online/
+- **Key Takeaway**: El modo Una Noche de La Noche de los Lobos condensa la deducción social en 5 minutos vertiginosos: una sola noche de habilidades secretas y un debate explosivo sin eliminados tempranos. Al eliminar al moderador gracias a la narración por voz y permitir bots IA, la clave reside en rastrear los cambios de roles y presionar a los lobos antes del voto final.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 3 a 4 Jugadores (o sesión rápida en pareja + bots) | Modo Una Noche: 2 Lobos, 1 Vidente, 1 Ladrón, 2 Aldeanos (6 cartas totales). Temporizador de 4 minutos. | Con pocos jugadores, las cartas del centro guardan casi toda la intriga; presiona al Ladrón para que hable primero. |
+| 5 a 6 Jugadores (reunión casual con amigos) | Modo Una Noche: 2 Lobos, 1 Vidente, 1 Ladrón, 1 Bruja, 1 Cazador, 2 Aldeanos. Debate de 5 minutos. | El Cazador debe mantener un perfil bajo; si la aldea lo lincha por error, podrá arrastrar a un lobo a la tumba. |
+| 7 a 10 Jugadores (fiesta nocturna o quedada online) | Modo Una Noche completo: 3 Lobos, Vidente, Ladrón, Bruja, Cupido, Ángel y Aldeanos. Debate de 6 minutos. | El Ángel busca ser linchado deliberadamente para ganar en solitario: vigila a quien actúe de forma sospechosamente errática. |
+| Pausa rápida de oficina / Slack (15 minutos libres) | Modo Exprés con videollamada activada: 2 Lobos, Vidente, Ladrón y 3 Aldeanos. Temporizador de 3:30 minutos. | La brevedad del tiempo genera adrenalina pura; las decisiones viscerales hacen tropezar fácilmente a los mentirosos. |
+
+- **Q: ¿Qué sucede si ningún jugador es un Hombre Lobo en la mesa?**
+  A: En Una Noche, es posible que las cartas de licántropo queden en el centro. Si los aldeanos sospechan unánimemente esto y acuerdan votar en círculo repartiendo exactamente un voto a cada jugador, nadie muere linchado y toda la aldea se proclama ganadora conjunta.
+- **Q: ¿Cómo evita el juego digital las trampas durante la noche?**
+  A: La plataforma de Whoops! sincroniza las fases con audio envolvente y oscurecimiento de pantallas, permitiendo que solo el jugador activo interactúe en su turno sin generar alertas sonoras en los dispositivos ajenos, garantizando un secreto absoluto frente al juego presencial tradicional.
+- **Q: ¿Puede un bot con inteligencia artificial ganar faroleando como lobo?**
+  A: Absolutamente. Los bots de Whoops! están programados con modelos de deducción y engaño. Si les toca ser licántropos, pueden usurpar identidades como Vidente o Aldeano inocente, defender a otros jugadores estratégicamente y cambiar su voto en el último segundo para salvarse del linchamiento.
+
 ### [ES • Blog Playbook] Guía Completa: Jugar a La Noche de los Lobos con Narrador de Voz IA
 - **URL**: https://www.playwhoops.com/es/blog/narrador-voz-noche-de-los-lobos/
 - **Key Takeaway**: El narrador de voz sintética en La Noche de los Lobos elimina la necesidad de contar con un moderador humano en las partidas de deducción social. Gracias a las locuciones automatizadas y la música de fondo envolvente, cada jugador puede asumir un rol activo. Esta tecnología garantiza una ambientación profesional, evita errores en la secuencia nocturna y permite jugar desde 1 hasta 16 participantes.
@@ -1255,6 +1351,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] Hombre Lobo Una Noche Online: Partidas Rápidas de 5 Minutos
+- **URL**: https://www.playwhoops.com/es/juegos/hombre-lobo-una-noche-partida-rapida/
+- **Key Takeaway**: Disfruta de la versión más trepidante de La Noche de los Lobos directamente en tu navegador web. En el modo Una Noche juegas una única ronda nocturna secreta seguida de 5 minutos de faroles frenéticos, acusaciones cruzadas y una votación final definitiva. Gracias al narrador por voz automático con IA y a la ausencia de eliminaciones tempranas, todos participan activamente desde el primer segundo hasta el clímax.
+- **Quick Steps**: Crea una sala en /wolfonline/ y selecciona la modalidad exprés 'Una Noche'. → Comparte el enlace o código QR para que tus amigos o bots IA se unan desde cualquier móvil o PC. → Cierra los ojos mientras la voz narrativa automatizada guía las habilidades nocturnas secretas. → Debatid cara a cara durante 5 minutos y ejecutad el voto definitivo para descubrir al lobo.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Jugador moderador | ✅ Voz sintetizada automática que narra la noche; todos juegan. | Un participante queda fuera toda la partida leyendo instrucciones. |
+| Tiempo de espera y eliminados | ✅ Cero eliminaciones previas; todos votan en la ronda decisiva. | Los primeros eliminados pasan media hora aburridos sin jugar. |
+| Faltan jugadores en la mesa | ✅ Bots con IA completan la partida con engaños y votos reales. | El juego queda cancelado si no se alcanza el quorum mínimo. |
+| Instalación y publicidad | ✅ 100% en el navegador, sin descargas, sin cuentas ni anuncios. | Apps con registros lentos o muros de publicidad entre rondas. |
+
+- **Q: ¿Qué diferencia al modo Una Noche del Hombre Lobo clásico?**
+  A: A diferencia del Hombre Lobo tradicional, en Una Noche se realiza únicamente una fase nocturna y un único debate de cinco minutos. Nadie muere antes de la votación final, lo que elimina el aburrimiento de ser expulsado en la primera ronda y permite encadenar varias partidas rápidas consecutivas.
+- **Q: ¿Se necesita un máster o narrador humano para jugar?**
+  A: No. En Whoops! contamos con un narrador automatizado con voz realista en español y efectos de sonido atmosféricos. El sistema llama a cada rol en secreto, cronometra los turnos nocturnos y gestiona la cuenta atrás del debate para que todos los presentes jueguen como aldeanos o lobos.
+- **Q: ¿Podemos jugar online a distancia con cámara web?**
+  A: Sí, la plataforma cuenta con soporte de vídeo y audio integrado en el propio navegador. Puedes unirte desde un ordenador, tablet o smartphone sin descargar aplicaciones como Zoom o Discord, viendo las expresiones y gestos de sospecha de tus amigos en tiempo real.
+- **Q: ¿Cuántos jugadores se necesitan como mínimo?**
+  A: El juego admite desde 1 hasta 16 jugadores. Si sois solo 3 personas o juegas en solitario, puedes activar bots inteligentes impulsados por IA que asumen roles, generan dudas en el chat de voz o texto y votan según estrategias deducidas del comportamiento de la mesa.
 
 ### [ES • Game Mode] Hombre Lobo con Narrador de Voz Automático e Imparcial
 - **URL**: https://www.playwhoops.com/es/juegos/hombre-lobo-sin-narrador-voz-automatica/
@@ -1508,6 +1625,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 一夜狼人杀在线深度指南：5分钟快节奏单夜机制、角色博弈与致胜策略
+- **URL**: https://www.playwhoops.com/zh/blog/yi-ye-lang-ren-sha-online-guide/
+- **Key Takeaway**: 一夜狼人杀彻底颠覆了冗长的传统淘汰模式，将精髓压缩为单个夜晚的身份变动与一轮激辩。游戏依靠全自动AI法官主持，无人中途阵亡，全员在终局投票中一决胜负。掌握底牌置换链、信息滞后伪装与限时心理战，是小体量高密度派对中取胜的核心法宝。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 3-4人 · 密友小聚/午休破冰 | 一夜模式：2狼人 + 1预言家 + 1盗贼 + 1平民 + 2张底牌（可添1个AI补位） | 底牌变数极大，鼓励预言家优先查验中央底牌，快速排查场上是否存在双狼情况。 |
+| 5-6人 · 黄金推理标准局 | 一夜模式：2狼人 + 1预言家 + 1盗贼 + 1女巫 + 2平民 + 2张底牌 | 女巫与盗贼的双重扰动容易造成身份互换，好人切忌过早亮明全部底牌，先试探盗贼动向。 |
+| 7-10人 · 大群聚会/团队建设 | 一夜模式：3狼人 + 预言家 + 盗贼 + 女巫 + 猎人 + 守卫 + 多名平民 | 发言时间建议设为4-5分钟，必须严格限制单人发言时长，由轮流自证快速切入自由混辩。 |
+| 单人练习 / 2人残局 | 一夜模式：真人1-2人 + 智能AI机器人补齐至5人房 | 重点练习针对AI逻辑漏洞的抓取，以及在高压计时下如何伪装起跳神职骗取AI选票。 |
+
+- **Q: 如果最后投票出现平票，一夜狼人杀怎么判定胜负？**
+  A: 根据标准规则，如果出现最高票数相同的情况，所有平票玩家均被视为同时处决。只要被处决的人中包含至少一名狼人，好人阵营即获胜；如果所有得票者均为好人（或每人均得一票无人出局且场上有狼），则狼人阵营获胜。
+- **Q: 盗贼在夜里把我和他的身份换了，天亮后我属于哪个阵营？**
+  A: 你属于你面前最终所持有的新身份阵营！即使你入夜前看的是平民牌，如果被盗贼换成了狼人牌，你的胜负判定就与狼人完全绑定。因此白天敏锐察觉自己是否‘被换身份’是一夜模式最刺激的精髓。
+- **Q: 在 Whoops! 上玩狼人之夜需要付费或解锁角色卡吗？**
+  A: 完全免费，无任何内购与付费门槛。预言家、女巫、盗贼、猎人等所有角色及一夜狼人杀、经典模式、家庭模式等均默认全部开放，无需注册登录即可享受完整功能。
+
 ### [ZH • Blog Playbook] 狼人杀免主持人完全指南：AI语音法官配置与实战控场技巧
 - **URL**: https://www.playwhoops.com/zh/blog/werewolf-voice-game-master-guide/
 - **Key Takeaway**: 传统的狼人杀聚会中，法官往往无法体验身份推理的乐趣。利用 Whoops! 狼人之夜的 AI 合成语音法官与背景音效，不仅能实现零旁观者的全员参战，还可以通过智能 AI 机器人补位、精准发言计时与多种模式，轻松驾驭 4 至 16 人的各类推理局。
@@ -1741,6 +1876,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 在线一夜狼人杀：5分钟单夜极速推理，全员决战无人出局
+- **URL**: https://www.playwhoops.com/zh/games/yiye-langrensha-kuaisu-moshi/
+- **Key Takeaway**: 厌倦了传统狼人杀第一夜被刀后枯坐一整晚？Whoops! 狼人之夜推出‘一夜狼人杀’快节奏模式。整局游戏仅包含一个暗夜行动与一轮高压辩论，最后通过单次决胜投票定胜负。无需裁判，合成语音法官全自动主持，还可随时召唤智能AI补齐空位。打开网页即可与好友视频连线，体验5分钟一局的高能心机狂欢！
+- **Quick Steps**: 在手机或电脑浏览器打开页面，创建房间并选择‘一夜狼人杀’模式，生成专属链接发给好友。 → 无需下载App或注册账号，点击链接即可进入房间并开启内置浏览器视频摄像头与麦克风。 → 若人数不足，可一键添加高智商AI机器人自动补位，随后由合成语音法官主持夜间闭眼与技能轮转。 → 天亮后开启倒计时激辩，全员参与最终一票定胜负，结算战局后即刻点击重开下一把！
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 玩家参与感 | ✅ 单夜一局全员参与决胜投票，零淘汰机制，没有任何玩家需要等待或提前离场。 | 传统模式首夜被刀或首轮被票出局者只能枯坐旁观，长达40分钟无法参与互动。 |
+| 法官与主持 | ✅ 逼真合成语音法官全自动控场，背景音效烘托氛围，所有参与者都能专心担任玩家。 | 实体卡牌必须牺牲一名好友全程闭眼主持，不仅容易口误报漏信息还极其无聊。 |
+| 开局门槛与广告 | ✅ 浏览器秒开，完全免费无弹窗广告干扰，无需强制绑定手机号或下载数百兆安装包。 | 市面狼人杀App广告泛滥，动辄需要实名认证、购买装饰金币或强制更新。 |
+| 人数弹性与补位 | ✅ 1到16人任意组局，人数不够时高拟真AI机器人随时智能补位，白天发言逻辑自洽。 | 人数不够无法开局，或只能在路人房忍受挂机、违规贴脸与消极选手的恶劣环境。 |
+
+- **Q: 什么是一夜狼人杀？它与传统狼人杀有什么区别？**
+  A: 一夜狼人杀将传统多夜循环浓缩为单一夜晚与一轮终极辩论。所有特殊角色仅在第一夜行动一次，天亮后大家根据彼此陈述进行限时推理，并通过唯一一轮投票揪出狼人。它的最大优势是没有‘出局者坐冷板凳’，5分钟即可完成高潮迭起的一局。
+- **Q: 玩 Whoops! 一夜狼人杀需要下载客户端或注册账号吗？**
+  A: 完全不需要。Whoops! 是纯浏览器运行的原生网页游戏。房主创建房间后分享链接或房间码，所有玩家点击即可使用手机或电脑加入，无需填写密码或下载任何App，零广告打扰。
+- **Q: 如果没有真人主持，夜间行动是如何自动进行的？**
+  A: 游戏内置了全自动合成语音法官（可自由选择男声或女声），配合逼真暗夜背景音效，依次呼唤狼人、预言家、盗贼等角色醒来并在屏幕上完成技能操作，彻底解放所有玩家。
+- **Q: 只有3-4个朋友能玩一夜狼人杀吗？**
+  A: 当然可以！一夜狼人杀非常适合3到5人的小局。如果人数太少，房主还可以一键开启智能AI机器人填补空位。AI会真实模拟夜间行动、白天逻辑盘道、伪装与投票，体验与真人博弈无异。
 
 ### [ZH • Game Mode] AI语音法官自动主持：告别法官牺牲，随时开启狼人之夜
 - **URL**: https://www.playwhoops.com/zh/games/langrensha-zidong-yuyin-faguan/
