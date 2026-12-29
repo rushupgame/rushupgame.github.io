@@ -68,6 +68,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
 
+### [EN • Blog Playbook] The Complete Guide to Kid-Friendly Werewolf: Cuddly Toys Edition
+- **URL**: https://www.playwhoops.com/blog/kids-werewolf-cuddly-toys-mode-guide/
+- **Key Takeaway**: Whoops! Family Mode adapts classic Werewolf into a cozy, zero-scare party game for kids aged 4+. By swapping dark eliminations with hidden plushies and timeout corners, children enjoy deduction without bedtime anxiety. Built-in voice narration and smart AI fillers ensure smooth gameplay for groups from 3 to 16 players.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 3-4 Players (Small Family) | 1 Cunning Wolf, 1 Magician, 1 Teddy Detective + 3 AI Bots (45s Timer) | Enable synthetic voice narration so all human players sit together on the couch. |
+| 5-7 Players (Kids Playdate) | 2 Cunning Wolves, 1 Magician, 1 Super-Hero, 2-3 Plushie Helpers (60s Timer) | Remind children that going to the cozy corner is just a fun break until next round. |
+| 8-12 Players (Birthday Party) | 3 Cunning Wolves, 1 Magician, 1 Teddy Detective, 1 Super-Hero (60s Timer) | Pass 1 shared tablet or display the browser room on a smart TV screen. |
+| Remote Grandparents & Kids | Online Video Mode (/wolfonline/) with Family Cuddly Toys preset | Grandparents can join on desktop Chrome while kids play on a mobile tablet. |
+
+- **Q: How does Cuddly Toys mode prevent kids from feeling sad when voted out?**
+  A: In Family Mode, there is no permanent elimination or death. Voted players simply spend one turn resting in the cozy corner before returning to active play, maintaining high spirits for all children.
+- **Q: Can we turn off the AI bots if we have enough real players?**
+  A: Yes. AI bots are completely optional. You can adjust the bot count from 0 up to 15 in the lobby settings depending on how many real friends or family members join.
+- **Q: Does Whoops! require any payment or subscription for Family Mode?**
+  A: No. Whoops! is 100% free to play in your browser with zero ads, zero downloads, and no credit card required.
+
 ### [EN • Blog Playbook] Mastering One Night Werewolf Online: Fast 5-Minute Bluffing Guide
 - **URL**: https://www.playwhoops.com/blog/one-night-werewolf-online-strategy-guide/
 - **Key Takeaway**: One Night Werewolf strips away multi-day downtime by condensing social deduction into a single night phase and a frantic five-minute morning debate. With zero player elimination and automated voice narration, success hinges on swift deduction, tracking swapped cards, and orchestrating persuasive counter-bluffs before the single community vote decides the match.
@@ -301,6 +319,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Kid-Friendly Werewolf: The Safe, Cuddly Toys Party Game
+- **URL**: https://www.playwhoops.com/games/werewolf-for-kids-gentle-family-mode/
+- **Key Takeaway**: Looking for a child-friendly Werewolf game where nobody gets scared out of the bedroom? Whoops! introduces Family Mode: Cunning Wolves sneak away cuddly toys, the Magician uses mystery potions, and caught players simply head to the cozy corner instead of dying. Enjoy fully voiced audio narration and AI bots directly in your browser with zero downloads.
+- **Quick Steps**: Open Whoops! in your mobile or tablet browser and select Family Mode (Cuddly Toys Edition). → Pass a single phone locally or share an online video link so every child receives a secret gentle role. → Listen to the automatic voice Game Master guide night phases with soothing background music without needing an adult narrator. → Discuss daytime clues together, vote on who hid the plush toys, and send sneaky wolves to the cozy corner!
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Theme & Safety | ✅ Gentle cuddly toy hiding with positive magic and cozy corner timeouts | Dark death narratives that trigger bedtime nightmares for young kids |
+| Game Moderation | ✅ 100% automated voice Game Master lets all adults join the secret fun | One parent must sit out every game to read script instructions manually |
+| Player Count Flexibility | ✅ AI bots easily step in to balance games from 3 up to 16 players seamlessly | Requires strict minimums of 7+ human players to function properly |
+| Setup Time & Cost | ✅ Free browser access with zero ads, zero downloads, and instant launch | Expensive box games requiring physical cards and manual rulebooks |
+
+- **Q: Is the Cuddly Toys Werewolf mode suitable for young children?**
+  A: Yes, Family Mode is specifically designed for children aged 4 and up. Violent tropes are replaced: wolves hide plush toys, magicians cast star potions, and caught players sit in a cozy timeout corner so nobody feels excluded.
+- **Q: Do parents have to sit out and act as the narrator?**
+  A: Not at all. Whoops! features an automated voice Game Master with customizable male or female voices and soothing ambient audio, allowing parents and kids to play together as equal mystery solvers.
+- **Q: Can we play Family Werewolf with fewer than 6 players?**
+  A: Absolutely. You can fill open seats with intelligent AI bots that join daytime discussions and voting, making small family games of 3 to 5 players fast and exciting.
+- **Q: Do we need to install an app or create an account?**
+  A: No app downloads or sign-ups are needed. Whoops! runs directly inside any modern web browser on smartphones, tablets, or laptops completely free without ad interruptions.
 
 ### [EN • Game Mode] Play One Night Werewolf Online Free in Your Browser
 - **URL**: https://www.playwhoops.com/games/one-night-werewolf-online-quick-mode/
@@ -575,6 +614,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Loup-Garou pour Enfants : Comment Jouer Sans Frayeur Grâce au Mode Doudou
+- **URL**: https://www.playwhoops.com/fr/blog/loup-garou-enfants-mode-famille-doudous/
+- **Key Takeaway**: Le Mode Famille du Loup-Garou réinvente le jeu de déduction pour les enfants dès 4 ans. En remplaçant la violence par des Loups Coquins qui cachent des doudous et l'élimination par un simple tour au coin, cette version garantit une expérience 100% bienveillante, guidée par un maître de jeu vocal et jouable gratuitement sur navigateur.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| Tout-petits (4 à 5 ans) | Mode Doudou 5 joueurs, 1 Loup Coquin, 1 Magicien, chronomètre 45s, narration vocale activée. | Utilisez un seul téléphone passé de hand en hand et aidez les enfants à lire leurs cartes. |
+| Goûter d'Anniversaire (6 à 8 enfants) | 8 joueurs, 2 Loups Coquins, Magicien + Super-Héros, vote au coin 60s. | Fixez une règle amusante : celui qui va au coin doit faire une grimace rigolote. |
+| Soirée Famille (3 joueurs + Parents) | Mode Famille 7 joueurs avec 3 bots IA intégrés et audio ambiant doux. | Laissez les bots IA lancer la discussion pour aider les plus timides à prendre la parole. |
+| Visio avec Cousins à Distance | Salon en ligne /wolfonline/ avec caméras, Mode Famille activé, 6 à 10 joueurs. | Chaque enfant montre son doudou à l'écran avant que la nuit ne commence. |
+
+- **Q: Comment empêcher les enfants de tricher en ouvrant les yeux la nuit ?**
+  A: Le maître de jeu vocal Whoops! intègre des signaux sonores amusants (bruits d'animaux, comptines) qui invitent les enfants à se couvrir les yeux avec les mains ou à poser le visage sur la table. Le temps imparti pour chaque rôle est très court, ce qui évite les tentations de tricherie !
+- **Q: Le jeu fonctionne-t-il sur tablette tactile sans télécharger d'application ?**
+  A: Oui, Whoops! fonctionne directement dans n'importe quel navigateur internet sur iPad, tablette Android, ordinateur ou smartphone. Aucune installation ni création de compte n'est requise : vous cliquez sur le bouton de lancement et votre partie du Mode Famille démarre instantanément.
+- **Q: Que faire si un enfant est triste d'être envoyé au coin ?**
+  A: Rappelez aux enfants dès le départ que le passage au coin est temporaire et ne dure qu'un seul tour. Pour dédramatiser, vous pouvez transformer le coin en une zone des super-héros en recharge où le joueur prépare sereinement son grand retour pour la manche suivante !
+
 ### [FR • Blog Playbook] Loup-Garou Une Nuit : Règles, Rôles Clés et Tactiques de Bluff Express
 - **URL**: https://www.playwhoops.com/fr/blog/loup-garou-une-nuit-regles-astuces-en-ligne/
 - **Key Takeaway**: Loup-Garou Une Nuit condense l'expérience de déduction sociale en 5 minutes : une unique nuit de manipulations, un débat intense et un vote sans merci. Grâce au narrateur vocal de Whoops!, aucun maître du jeu n'est sacrifié et personne n'est éliminé en début de partie.
@@ -826,6 +883,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Loup-Garou pour Enfants : Le Mode Famille Sans Frayeur
+- **URL**: https://www.playwhoops.com/fr/jeux/loup-garou-pour-enfants-mode-famille/
+- **Key Takeaway**: Faites découvrir la magie de La Nuit des Loups à vos enfants dès 4 ans sans le moindre cauchemar ! Grâce au Mode Famille exclusif de Whoops!, les vilains loups ne mangent plus les villageois : ils se contentent de cacher leurs doudous préférés. Guidé par le maître de jeu vocal, ce jeu de déduction adapté remplace l'élimination par un simple passage au coin, garantissant une ambiance ludique, bienveillante et accessible sur téléphone ou tablette.
+- **Quick Steps**: Lancez le jeu La Nuit des Loups sur smartphone, tablette ou ordinateur et sélectionnez le Mode Famille Doudous. → Passez l'appareil à chaque enfant ou jouez en visioconférence pour distribuer les rôles bienveillants. → Écoutez la voix du maître de jeu vocal qui guide la nuit : les Loups Coquins cachent des doudous et le Magicien agit. → Menez une discussion amusante le jour et votez pour envoyer le joueur suspect au coin jusqu'au tour suivant !
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Thématique & Ambiance | ✅ Mode Famille amusant : doudous cachés, magiciens et super-héros sans violence. | Récit sombre de monstres dévorant des villageois pouvant effrayer les enfants. |
+| Gestion de l'Élimination | ✅ Passage au coin temporaire : l'enfant réintègre la partie dès la manche suivante. | Élimination définitive : le joueur sorti s'ennuie jusqu'à la fin de la partie. |
+| Maître de Jeu | ✅ Narrateur vocal automatique avec ambiance sonore douce et consignes claires. | Un adulte ou un enfant doit être le MJ et renoncer à jouer un rôle secret. |
+| Nombre de Joueurs Minimum | ✅ Jouable dès 1 joueur grâce aux Bots IA intelligents qui complètent la table. | Nécessite au minimum 8 à 10 vrais joueurs réunis physiquement pour fonctionner. |
+
+- **Q: À partir de quel âge peut-on jouer au Mode Famille du Loup-Garou ?**
+  A: Le Mode Famille de La Nuit des Loups sur Whoops! est conçu pour les enfants dès 4 à 6 ans. Les règles sont simplifiées, les rôles sont illustrés de façon ludique et la thématique effrayante est remplacée par une chasse aux doudous rigolote et bienveillante.
+- **Q: Comment fonctionne la mécanique du passage au coin ?**
+  A: Plutôt que d'éliminer définitivement un joueur du jeu, le village vote pour envoyer le suspect au coin pendant une seule nuit. Au tour suivant, l'enfant réintègre totalement la partie avec son rôle secret, évitant ainsi toute frustration ou déception autour de la table.
+- **Q: Faut-il payer ou créer un compte pour jouer au jeu du doudou ?**
+  A: Non, Whoops! est 100% gratuit, sans inscription et sans aucune publicité perturbatrice. Il vous suffit d'ouvrir votre navigateur web sur votre téléphone, tablette ou ordinateur et de partager le lien ou le QR code du salon avec vos proches pour lancer la partie immédiatement.
+- **Q: Peut-on jouer à 3 ou 4 joueurs seulement avec des enfants ?**
+  A: Absolument ! Grâce à nos bots IA paramétrables, vous pouvez jouer en petit groupe familial. Les ordinateurs virtuels participent aux débats, votent et s'intègrent parfaitement à la partie pour atteindre le nombre de joueurs idéal sans aucune difficulté de configuration.
 
 ### [FR • Game Mode] Loup-Garou Une Nuit en Ligne : 5 Minutes de Pur Bluff
 - **URL**: https://www.playwhoops.com/fr/jeux/loup-garou-une-nuit-express/
@@ -1100,6 +1178,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
+### [ES • Blog Playbook] Guía Completa: Cómo Jugar a Hombre Lobo con Niños en el Modo Familiar de Peluches
+- **URL**: https://www.playwhoops.com/es/blog/hombre-lobo-para-ninos-modo-familiar-peluches/
+- **Key Takeaway**: El Modo Familiar de La Noche de los Lobos transforma el clásico juego de deducción en una aventura amable para niños a partir de 4 años. Al sustituir la caza violenta por la búsqueda de peluches escondidos e incluir la regla del rincón en vez de eliminaciones, garantizas que todos los pequeños se diviertan sin miedo.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 3 a 5 Niños (4-6 años) | 1 Lobo Astuto, 1 Maga Sabia, 45s debate, Bots IA amigables | Usa el altavoz de la tablet para acentuar el cuento nocturno. |
+| Familia con Abuelos | 2 Lobos Astutos, 1 Súper Héroe, 1 Maga, 60s debate | Permite que los más pequeños muestren gestos durante el debate. |
+| Fiesta de Cumpleaños (8-12 niños) | 3 Lobos Astutos, Maga Sabia, Niñito Curioso, Regla del Rincón | Forma un círculo en el suelo y usa el Narrador automático. |
+| Partida Online de Primos | Modo Cámara Web, 2 Lobos Astutos, 1 Súper Héroe, 60s turno | Activa los bots IA si algún primo se desconecta a merendar. |
+
+- **Q: ¿Por qué el Modo Familiar de Hombre Lobo es mejor para niños pequeños?**
+  A: Porque elimina por completo la temática de monstruos sangrientos y la frustración de quedar fuera de la partida. En su lugar, propone una divertida búsqueda de peluches donde los niños eliminados van temporalmente al rincón de pensar sin perder su derecho a jugar.
+- **Q: ¿Cuántos jugadores se necesitan como mínimo para iniciar una partida infantil?**
+  A: Gracias a la integración de bots inteligentes con IA, puedes iniciar la partida con solo 1 a 3 jugadores reales. Los bots asumirán los roles restantes de manera amigable, adaptando las pistas y debates para mantener la emoción sin necesidad de un grupo grande.
+- **Q: ¿Cómo ayuda el Narrador por voz sintética durante las partidas familiares?**
+  A: El Narrador por voz se encarga automáticamente de dirigir los turnos nocturnos y diurnos. Esto permite que todos los adultos jueguen al mismo nivel que los niños, eliminando la necesidad de que alguien ejerza de moderador fuera de la diversión.
+
 ### [ES • Blog Playbook] Guía Definitiva de Hombre Lobo Una Noche: Domina el Debate de 5 Minutos
 - **URL**: https://www.playwhoops.com/es/blog/guia-hombre-lobo-una-noche-online/
 - **Key Takeaway**: El modo Una Noche de La Noche de los Lobos condensa la deducción social en 5 minutos vertiginosos: una sola noche de habilidades secretas y un debate explosivo sin eliminados tempranos. Al eliminar al moderador gracias a la narración por voz y permitir bots IA, la clave reside en rastrear los cambios de roles y presionar a los lobos antes del voto final.
@@ -1351,6 +1447,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] Hombre Lobo para Niños: El Juego Social sin Asustar ni Eliminación
+- **URL**: https://www.playwhoops.com/es/juegos/hombre-lobo-para-ninos-modo-familiar/
+- **Key Takeaway**: ¿Quieres jugar a Hombre Lobo con tus hijos sin sustos ni temores nocturnos? El Modo Familiar de La Noche de los Lobos transforma las eliminaciones oscuras en una divertida aventura infantil. En lugar de cazar aldeanos, los Lobos Astutos esconden peluches por la noche mientras la Maga y los Súper Héroes intentan recuperarlos. Disfruta de una experiencia 100% gratuita, sin anuncios y guiada por voz sintética directamente desde tu navegador.
+- **Quick Steps**: Abre la página web de Whoops! en tu móvil, tablet o pantalla del salón sin instalar nada ni registrarte. → Selecciona el Modo Familiar de La Noche de los Lobos y ajusta el número de jugadores e integradores IA. → Activa el Narrador por Voz para que guíe la noche con sonidos suaves y una narración llena de fantasía. → Debatan juntos de día sin eliminación trágica; quien reciba más votos irá al rincón a seguir jugando.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Temática nocturna | ✅ Lobos traviesos esconden peluches mágicos | Eliminación oscura y ataques terroríficos |
+| Gestión de eliminados | ✅ Paso temporal al rincón; todos juegan siempre | Jugadores fuera de la partida aburridos |
+| Rol de Narrador | ✅ Narrador automático por voz sintética | Un adulto sacrificado sin poder jugar |
+| Completar la mesa | ✅ Bots inteligentes amigables desde 1 a 16 jugadores | Imposible jugar con menos de 6 u 8 personas |
+
+- **Q: ¿A partir de qué edad se puede jugar al Modo Familiar de La Noche de los Lobos?**
+  A: El Modo Familiar está diseñado para niños desde los 4 a 6 años en adelante. Al eliminar la violencia y sustituirla por historias de peluches y magos, el juego fomenta la deductividad y la expresión oral sin asustar a los más pequeños.
+- **Q: ¿Es necesario pagar o descargar alguna aplicación para jugar en familia?**
+  A: No, Whoops! es 100% gratuito, no contiene anuncios molestos y no requiere instalar ninguna app ni crear cuentas. Puedes jugar instantáneamente desde el navegador de cualquier teléfono, tableta o televisor inteligente con conexión a internet.
+- **Q: ¿Cómo funciona el Narrador por voz en el juego infantil?**
+  A: El Narrador por voz sintética reproduce locuciones claras y relajantes con efectos de sonido ambiental. Indica cuándo deben cerrar y abrir los ojos los niños, explicando cada turno paso a paso para que ningún adulto tenga que actuar como moderador estático.
+- **Q: ¿Qué ocurre cuando un jugador es votado durante el debate de día?**
+  A: En lugar de ser eliminado del juego, el jugador votado va al rincón divertido o de pensar durante un turno. Recibe una pequeña misión simpática pero sigue participando activamente en la historia y en las votaciones siguientes hasta que termina la partida.
 
 ### [ES • Game Mode] Hombre Lobo Una Noche Online: Partidas Rápidas de 5 Minutos
 - **URL**: https://www.playwhoops.com/es/juegos/hombre-lobo-una-noche-partida-rapida/
@@ -1625,6 +1742,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 亲子狼人杀怎么玩？无恐怖无淘汰的藏毛绒玩具家庭派对全攻略
+- **URL**: https://www.playwhoops.com/zh/blog/werewolf-kids-cuddly-toys-family-mode/
+- **Key Takeaway**: 传统狼人杀因杀戮主题与首夜淘汰容易让儿童产生惧怕或挫败感。Whoops!狼人之夜亲子温和模式将游戏重构为‘狡猾小狼藏玩具’与‘去角落小坐复活’机制，配合AI语音全自动主持，让4岁以上儿童与祖父母都能在无压力、无淘汰的快乐氛围中培养逻辑表达与社交沟通能力。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 4-5人 幼童家庭 (4-6岁) | 1狡猾小狼 + 1魔法师 + 3小动物村民 (发言单人30s) | 家长可多引导孩子描述‘昨晚听到了什么声音’，锻炼听力与口语表达。 |
+| 6-8人 三代同堂欢聚 | 2狡猾小狼 + 1魔法师 + 1超级英雄 + 村民 + 1智能AI补位 | 开启AI合成语音法官，让爷爷奶奶也能零门槛聆听语音主持参与发言。 |
+| 9-12人 儿童生日派对 | 3狡猾小狼 + 1魔法师 + 1超级英雄 + 1守护小精灵 + 村民 | 设置被投出者去角落小坐1轮并获得‘小侦探勋章’，下一轮带线索复活。 |
+| 3人小家庭 异地视频连线 | 亲子温和模式在线房 + 补满5个Smart AI Bots | 开启浏览器内置摄像头，与远方的表亲或外公外婆边视频边推理。 |
+
+- **Q: 孩子在游戏中因为被怀疑是藏玩具的小狼哭闹怎么办？**
+  A: 亲子模式的设计初衷就是心理建设。家长可以引导孩子理解：‘被怀疑是因为你演得太像小侦探啦！去角落休息一轮正好可以秘密观察谁才是真正藏玩具的人。’通过转移注意力与正向激励，让孩子学会坦然面对游戏过程。
+- **Q: 如果孩子太小还不识字，能玩Whoops!亲子狼人杀吗？**
+  A: 完全可以！Whoops!的角色牌均配有极其直观可爱的大图图标（如小熊公仔、魔法药水瓶、英雄斗篷），且系统全程由AI语音主持人朗读指引，即便是不识字的小朋友也能看图听音轻松上手。
+- **Q: 在线模式和家人视频连线游玩安全吗？收费吗？**
+  A: Whoops!是100%免费且无广告的网页游戏。在线视频房间基于浏览器点对点安全传输，无需下载App，也不收集任何个人隐私数据。只需将房间链接或二维码分享给家人即可安全连线。
+
 ### [ZH • Blog Playbook] 一夜狼人杀在线深度指南：5分钟快节奏单夜机制、角色博弈与致胜策略
 - **URL**: https://www.playwhoops.com/zh/blog/yi-ye-lang-ren-sha-online-guide/
 - **Key Takeaway**: 一夜狼人杀彻底颠覆了冗长的传统淘汰模式，将精髓压缩为单个夜晚的身份变动与一轮激辩。游戏依靠全自动AI法官主持，无人中途阵亡，全员在终局投票中一决胜负。掌握底牌置换链、信息滞后伪装与限时心理战，是小体量高密度派对中取胜的核心法宝。
@@ -1876,6 +2011,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 儿童版狼人杀：无恐怖无淘汰的亲子毛绒玩具派对游戏
+- **URL**: https://www.playwhoops.com/zh/games/ertong-qinzi-langrensha-wenhe-moshi/
+- **Key Takeaway**: Whoops!狼人之夜亲子温和模式是专为4岁以上儿童与家庭聚会打造的零恐怖社交推理游戏。游戏将传统的夜晚袭击替换为狡猾小狼藏起毛绒玩具，并由魔法师用神奇药水寻找公仔、超级英雄维持规则。没有黑暗淘汰与离场落寞，被选出的玩家只需去角落小坐一轮即可重新参与。AI语音法官全程智能主持，全家老少无需下载任何App，用手机浏览器就能开启充满欢笑的亲子推理时光。
+- **Quick Steps**: 1. 任意设备打开网页：在手机或平板浏览器访问playwhoops.com，选择狼人之夜并勾选‘亲子温和模式’。 → 2. 选择玩家人数与AI助手：设置4至16人，开启智能语音法官（男性/女性原声带气氛音效），可添加AI替补补齐人数。 → 3. 秘密分发温和身份：手机传递或在线查看身份，确认自己是‘狡猾小狼’、‘魔法师’还是‘超级英雄’。 → 4. 快乐互动无淘汰打闹：随AI法官语音开始黑夜藏玩具与白天快乐推理，被发现者去角落休息一轮即可再次回归！
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 游戏氛围与主题 | ✅ 温馨童话风格，狡猾小狼藏玩具，魔法师药水救公仔，零恐怖零心理负担 | 天黑请闭眼杀人主题，狼人夜间袭击淘汰，容易吓到低龄儿童 |
+| 玩家淘汰机制 | ✅ 去角落小坐1轮即复活回归，人人全程有参与感，彻底告别哭闹落寞 | 首夜被杀玩家需全程旁观数十分钟，儿童极易产生负面情绪 |
+| 法官与主持人 | ✅ AI原声语音法官+夜间音效全自动主持，无需任何玩家牺牲体验来做主持 | 必须有一名成年人担任法官记牌念词，无法直接参与游戏推理 |
+| 人数限制与补位 | ✅ 智能AI机器人随时补位，4人也能开局，还可跨终端视频连线长辈 | 至少需要8-10人才能开局，缺少线下亲友时无法流畅进行 |
+
+- **Q: 儿童版狼人杀亲子毛绒玩具模式适合几岁的孩子玩？**
+  A: 亲子温和模式专为4岁以上的儿童及家庭设计。游戏去除了恐怖元素，将‘杀人’改为‘藏毛绒玩具’，将‘淘汰’改为‘去角落小坐1轮’，规则简单易懂，能有效锻炼孩子的语言表达与逻辑思维能力。
+- **Q: 亲子模式需要额外下载App或购买物理卡牌吗？**
+  A: 完全不需要！Whoops!是一款纯网页在线派对游戏，只需在手机、平板或电脑的浏览器访问网页即可免费体验。无需下载任何软件，也不需要注册账号或购买实体卡牌。
+- **Q: 如果家庭聚会只有3到4个人，能玩这个亲子狼人杀吗？**
+  A: 当然可以！Whoops!内置Smart AI智能替补功能，可以随时添加1到16名智能机器人填补空位。AI机器人拥有完整的辩论、伪装与投票能力，让小家庭也能享受大桌游的热闹氛围。
+- **Q: 父母可以和孩子们一起下场玩吗？谁来当法官？**
+  A: 全员都可以作为玩家下场！Whoops!提供AI合成语音法官（支持男声/女声并配有治愈系背景音效），全自动主持夜晚闭眼与白天发言流程，不再需要任何大人牺牲体验去当法官。
 
 ### [ZH • Game Mode] 在线一夜狼人杀：5分钟单夜极速推理，全员决战无人出局
 - **URL**: https://www.playwhoops.com/zh/games/yiye-langrensha-kuaisu-moshi/

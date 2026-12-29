@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2026-12-29",
-  "gsc_quota_count": 1,
+  "gsc_quota_count": 2,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -688,6 +688,59 @@
           "blog_desc": "想掌握5分钟一夜狼人杀的核心致胜精髓？本篇完整指南深度解析单夜模式的机制优势、身份互换博弈、黄金时间控制与高级欺诈话术。无论好友在线视频连麦，还是搭配智能AI法官与智能陪玩补位，都能彻底告别早亡等待，体验纯粹高密度的逻辑对决与演技狂欢！",
           "blog_path": "/zh/blog/yi-ye-lang-ren-sha-online-guide/",
           "blog_url": "https://www.playwhoops.com/zh/blog/yi-ye-lang-ren-sha-online-guide/"
+        }
+      }
+    },
+    {
+      "id": "werewolf-kids-cuddly-toys-mode",
+      "theme": "night",
+      "focus": "wolves",
+      "legacy_fr_html": "",
+      "updated_at": "2026-12-29",
+      "langs": {
+        "en": {
+          "label": "Kid Werewolf Mode",
+          "h1": "Kid-Friendly Werewolf: The Safe, Cuddly Toys Party Game",
+          "meta_desc": "Play zero-scare family Werewolf online or in-person. Cunning Wolves hide stuffed toys while Magicians cast magic potions! Free browser game with voice narration.",
+          "landing_path": "/games/werewolf-for-kids-gentle-family-mode/",
+          "landing_url": "https://www.playwhoops.com/games/werewolf-for-kids-gentle-family-mode/",
+          "blog_title": "The Complete Guide to Kid-Friendly Werewolf: Cuddly Toys Edition",
+          "blog_desc": "Learn to host a zero-scare family Werewolf night with Whoops! Cuddly Toys mode. Automated voice narration, sweet magical roles, and zero eliminations.",
+          "blog_path": "/blog/kids-werewolf-cuddly-toys-mode-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/kids-werewolf-cuddly-toys-mode-guide/"
+        },
+        "fr": {
+          "label": "Loup-Garou Enfants Doudou",
+          "h1": "Loup-Garou pour Enfants : Le Mode Famille Sans Frayeur",
+          "meta_desc": "Jouez au Loup-Garou pour enfants sans cauchemar ! Les Loups cachent des doudous, le Magicien guérit et la punition est le coin. 100% gratuit et sans pub.",
+          "landing_path": "/fr/jeux/loup-garou-pour-enfants-mode-famille/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/loup-garou-pour-enfants-mode-famille/",
+          "blog_title": "Loup-Garou pour Enfants : Comment Jouer Sans Frayeur Grâce au Mode Doudou",
+          "blog_desc": "Découvrez comment organiser une partie de Loup-Garou pour enfants sans frayeur ni élimination grâce au Mode Famille et ses règles adaptées.",
+          "blog_path": "/fr/blog/loup-garou-enfants-mode-famille-doudous/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/loup-garou-enfants-mode-famille-doudous/"
+        },
+        "es": {
+          "label": "Modo Niños Peluches",
+          "h1": "Hombre Lobo para Niños: El Juego Social sin Asustar ni Eliminación",
+          "meta_desc": "Descubre el juego de Hombre Lobo para niños sin asustar. Los lobos esconden peluches, la maga prepara pociones y nadie es eliminado. ¡Juega gratis online!",
+          "landing_path": "/es/juegos/hombre-lobo-para-ninos-modo-familiar/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/hombre-lobo-para-ninos-modo-familiar/",
+          "blog_title": "Guía Completa: Cómo Jugar a Hombre Lobo con Niños en el Modo Familiar de Peluches",
+          "blog_desc": "Aprende a organizar partidas de Hombre Lobo para niños sin eliminaciones ni miedo. Reglas del Modo Peluches, roles especiales y tiempos ideales.",
+          "blog_path": "/es/blog/hombre-lobo-para-ninos-modo-familiar-peluches/",
+          "blog_url": "https://www.playwhoops.com/es/blog/hombre-lobo-para-ninos-modo-familiar-peluches/"
+        },
+        "zh": {
+          "label": "儿童亲子毛绒玩具模式",
+          "h1": "儿童版狼人杀：无恐怖无淘汰的亲子毛绒玩具派对游戏",
+          "meta_desc": "免费体验Whoops!狼人之夜亲子儿童模式！专为4岁以上儿童与家庭设计，告别吓人死亡与淘汰：狡猾小狼只是悄悄藏起毛绒玩具，魔法师用神奇药水寻回公仔，超级英雄维持正义。被发现的小狼只需去角落小坐一轮即可重新加入！AI语音主持人自动发牌主持，无需繁琐规则，手机浏览器即开即玩！",
+          "landing_path": "/zh/games/ertong-qinzi-langrensha-wenhe-moshi/",
+          "landing_url": "https://www.playwhoops.com/zh/games/ertong-qinzi-langrensha-wenhe-moshi/",
+          "blog_title": "亲子狼人杀怎么玩？无恐怖无淘汰的藏毛绒玩具家庭派对全攻略",
+          "blog_desc": "想要带孩子玩狼人杀又担心角色太吓人或孩子早早被淘汰哭闹？深入了解Whoops!狼人之夜亲子温和模式。本文详述狡猾小狼藏玩具、魔法师药水救公仔与去角落小坐的规则设定，提供4到12人家庭聚会的最优角色配置与发言时间控制方案，让爷爷奶奶与孩子们都能轻松上手，享受温馨有趣的社交心理推理乐趣！",
+          "blog_path": "/zh/blog/werewolf-kids-cuddly-toys-family-mode/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/werewolf-kids-cuddly-toys-family-mode/"
         }
       }
     }
