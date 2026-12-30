@@ -1,7 +1,7 @@
 # Whoops! & The Night of the Wolves — Complete Knowledge Corpus (llms-full.txt)
 
 > Canonical Domain: https://www.playwhoops.com/
-> Last Updated: 2026-12-29
+> Last Updated: 2026-12-30
 > Publisher: Whoops! S.A.S
 > Supported Languages: English (`en` at `/`), Français (`fr` at `/fr/`), Español (`es` at `/es/`), 简体中文 (`zh` at `/zh/`)
 
@@ -67,6 +67,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 | Kids Mode | Family Mode (Cuddly Toys) | Mode Famille (Doudous) | Modo Familiar (Peluches) | 亲子家庭温和模式（毛绒玩具） |
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
+
+### [EN • Blog Playbook] The Complete Werewolf Roles Guide & Balanced Setup Ratios
+- **URL**: https://www.playwhoops.com/blog/werewolf-roles-guide-combinations/
+- **Key Takeaway**: Achieving ideal balance in Werewolf depends on maintaining a 1-to-3 ratio of Wolves to Villagers while matching power roles to player headcount. For 6-8 players, rely on Seer and Witch; for 10-16 players, introduce chaos roles like Cupid, Thief, Elder, and Angel with 60-second day timers for maximum deduction.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 5-6 Players (Quick Match) | 1 Werewolf, 1 Seer, 1 Witch, 2-3 Villagers (45s Timer) | Keep timers tight; one wrong village vote gives the single wolf instant control. |
+| 7-8 Players (Standard Casual) | 2 Werewolves, 1 Seer, 1 Witch, 1 Thief, 2-3 Villagers (60s Timer) | The Thief introduces center card mystery, keeping wolves uncertain of exact town strength. |
+| 9-12 Players (Advanced Party) | 3 Werewolves, 1 Seer, 1 Witch, 1 Hunter, 1 Cupid, 2-5 Villagers | Cupid's Lovers create a secret third faction; watch for unexpected voting coalitions. |
+| 13-16 Players (Epic Group) | 4 Werewolves, 1 Seer, 1 Witch, 1 Hunter, 1 Elder, 1 Angel, 5-8 Villagers | The Angel deters reckless Day 1 votes, while the Elder protects town leadership. |
+
+- **Q: What is the ideal ratio of Werewolves to Villagers in a game?**
+  A: The golden standard is maintaining approximately 1 Werewolf for every 3 to 4 total players. For example, use 1 Wolf for 5-6 players, 2 Wolves for 7-8 players, 3 Wolves for 9-12 players, and 4 Wolves for 13-16 players to keep win rates balanced.
+- **Q: How does Family Mode alter standard Werewolf roles for kids?**
+  A: Family Mode converts dark elimination into a friendly cuddly toy story. Cunning Wolves hide stuffed animals at night while the Magician uses magical potions to help find them. Players caught in day votes simply visit the cozy corner for one turn instead of being eliminated.
+- **Q: Can you play Werewolf online with custom roles and video feeds?**
+  A: Yes, Whoops! offers zero-download browser lobbies with integrated video feeds and automated voice narration. Hosts can toggle any combination of Seer, Witch, Hunter, Cupid, Thief, Elder, and Angel while AI bots fill open spots smoothly.
 
 ### [EN • Blog Playbook] The Complete Guide to Kid-Friendly Werewolf: Cuddly Toys Edition
 - **URL**: https://www.playwhoops.com/blog/kids-werewolf-cuddly-toys-mode-guide/
@@ -319,6 +337,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Werewolf Roles Guide & Balanced Setups for 5 to 16 Players
+- **URL**: https://www.playwhoops.com/games/werewolf-roles-guide-best-setups/
+- **Key Takeaway**: Crafting the ultimate Werewolf game night requires balancing information, deceit, and special powers across every seat at the table. Whether hosting 5 friends or 16 players online, selecting the right mix of Seer, Witch, Hunter, Cupid, Thief, Little Girl, Elder, and Angel keeps every round tense and thrilling. Whoops! automates host narration and bot fill so you can launch custom setups instantly.
+- **Quick Steps**: Open Night of the Wolves in your web browser on mobile, tablet, or desktop with zero downloads or accounts. → Select your group size from 5 to 16 players and pick your custom special role list including Seer, Witch, or Hunter. → Let our synthetic voice Narrator guide the night phase while AI bots fill any vacant seats seamlessly. → Debate during the day phase, cast votes, and trigger instant role actions automatically right on screen.
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Moderator Requirement | ✅ 100% automated voice narration lets all 5 to 16 players play without a dedicated moderator. | One player must sit out every game to memorize rules, call roles, and track night actions. |
+| Player Count Flexibility | ✅ AI bots immediately step in to complete ideal 8, 10, or 12-player balance ratios. | Requires exactly the right physical headcount or games become unbalanced and boring. |
+| Setup & Role Dealing | ✅ Instant automated card distribution with built-in turn timers and automated action resolution. | Physical card dealing, manual rule checking, and slow manual votes drag out rounds. |
+| Remote Video Integration | ✅ Built-in video camera streams allow players to read real faces remotely with zero plugins. | Awkward video calls requiring external host bots, manual muting, and complex chat logs. |
+
+- **Q: What are the best Werewolf role combinations for 6 players?**
+  A: For a fast-paced 6-player match, combine 1 Werewolf, 1 Seer, 1 Witch, and 3 Villagers. This provides the village with enough information tools while giving the lone Wolf room to claim Villager roles during day discussions without overwhelming game state complexity.
+- **Q: How does the Thief role work in Night of the Wolves?**
+  A: The Thief views two unassigned extra role cards dealt at the start of the night. If at least one unassigned card is a Werewolf, the Thief must choose a Werewolf card. This creates dynamic uncertainty about the exact number of active wolves during initial discussions.
+- **Q: What win condition does the Angel role have?**
+  A: The Angel wins instantly if eliminated during the very first day vote. If the Angel survives Day 1, they transform into a standard Villager for the rest of the game, forcing players to think twice before making reckless initial day accusations.
+- **Q: Can I play custom Werewolf role setups with fewer than 8 players?**
+  A: Yes! Whoops! allows you to launch custom games for as few as 3 to 5 players. You can also populate empty spots with smart AI bots so you can enjoy full 8 to 16 player role rosters anytime.
 
 ### [EN • Game Mode] Kid-Friendly Werewolf: The Safe, Cuddly Toys Party Game
 - **URL**: https://www.playwhoops.com/games/werewolf-for-kids-gentle-family-mode/
@@ -614,6 +653,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Guide Ultime des Rôles et Compositions Équilibrées au Loup-Garou
+- **URL**: https://www.playwhoops.com/fr/blog/guide-roles-loup-garou-compositions/
+- **Key Takeaway**: Pour garantir une partie de Loup-Garou palpitante, l'équilibre des rôles est essentiel. De 5 à 16 joueurs, ajustez le nombre de Loups (environ 20-25 % du total) et intégrez des rôles clés comme la Voyante, la Sorcière ou le Chasseur. Un chronomètre de 45 à 60 secondes par prise de parole maintient une tension idéale.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| 5 à 7 Joueurs (Petit Groupe) | 1 Loup, Voyante, Sorcière + Bots IA ou Mode Une Seule Nuit | Ajoutez 2 bots IA Whoops! pour obtenir une vraie table de 8 joueurs équilibrée. |
+| 8 à 10 Joueurs (Format Standard) | 2 Loups, Voyante, Sorcière, Chasseur, Cupidon, Villageois | Chronométrez le débat diurne à 4 minutes maximum pour forcer le vote. |
+| 11 à 13 Joueurs (Grand Groupe) | 3 Loups, Voyante, Sorcière, Chasseur, Ancien, Petite Fille | L'Ancien résiste à une première attaque de loup, ce qui temporise pour le village. |
+| 14 à 16 Joueurs (Soirée Épique) | 3-4 Loups, Voyante, Sorcière, Chasseur, Cupidon, Ange, Voleur | Utilisez le Maître du Jeu vocal pour éviter toute confusion lors des appels nocturnes. |
+
+- **Q: Combien de Loups-Garous faut-il intégrer selon le nombre de joueurs ?**
+  A: La règle générale est de compter environ 20 % à 25 % de Loups-Garous dans le village. Pour 8 à 11 joueurs, 2 loups suffisent. De 12 à 15 joueurs, il est recommandé de passer à 3 loups pour maintenir une pression suffisante durant les nuits.
+- **Q: Que faire si deux joueurs veulent absolument participer sans animer ?**
+  A: Grâce à Whoops!, personne ne reste sur la touche pour faire le narrateur. Le Maître du Jeu vocal virtuel gère entièrement la narration nocturne, la musique d'ambiance et les tours des cartes, permettant à 100 % des présents d'incarner un rôle.
+- **Q: Comment jouer au Loup-Garou en ligne à distance avec des amis ?**
+  A: Utilisez la version en ligne de Whoops! (/wolfonline/). Chaque joueur rejoint le salon virtuel directement via son navigateur sur téléphone ou ordinateur avec la caméra vidéo intégrée, permettant de scruter les réactions verbales et micro-expressions de chacun comme en présentiel.
+
 ### [FR • Blog Playbook] Loup-Garou pour Enfants : Comment Jouer Sans Frayeur Grâce au Mode Doudou
 - **URL**: https://www.playwhoops.com/fr/blog/loup-garou-enfants-mode-famille-doudous/
 - **Key Takeaway**: Le Mode Famille du Loup-Garou réinvente le jeu de déduction pour les enfants dès 4 ans. En remplaçant la violence par des Loups Coquins qui cachent des doudous et l'élimination par un simple tour au coin, cette version garantit une expérience 100% bienveillante, guidée par un maître de jeu vocal et jouable gratuitement sur navigateur.
@@ -883,6 +940,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Guide Complet des Rôles & Compositions de Loup-Garou
+- **URL**: https://www.playwhoops.com/fr/jeux/roles-loup-garou-regles-compositions/
+- **Key Takeaway**: Créer une partie de Loup-Garou parfaitement équilibrée entre 5 et 16 joueurs n'a jamais été aussi simple. Découvrez les règles détaillées et le pouvoir de chaque rôle spécial comme la Voyante, la Sorcière, Cupidon ou l'Ange. Grâce à La Nuit des Loups par Whoops!, profitez d'un maître du jeu vocal automatique et de bots IA pour combler les sièges manquants, gratuitement sur navigateur.
+- **Quick Steps**: Ouvrez Whoops! sur votre navigateur sans inscription ni téléchargement. → Choisissez le nombre de joueurs (de 5 à 16) et activez vos rôles spéciaux préférés. → Laissez le Maître du Jeu vocal guider les nuits et ajuster le chronomètre des débats. → Débattez, bluffez et votez pour éliminer les Loups-Garous ou conquérir le village.
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Maître du jeu | ✅ Voix synthétique immersive qui narre et orchestre sans exclure personne | Un joueur doit rester spectateur et animer toute la nuit |
+| Nombre de joueurs | ✅ Bots IA adaptatifs pour compléter de 1 à 16 joueurs immédiatement | Partie annulée si vous êtes moins de 8 ou 9 personnes |
+| Temps d'installation | ✅ Lancement instantané sur navigateur, aucun téléchargement ni publicité | Distribution physique longue et risque de cartes perdues |
+| Parties à distance | ✅ Vidéoconférence intégrée dans le navigateur pour jouer en ligne | Complexité de gestion des rôles secrets sur Zoom ou Discord |
+
+- **Q: Quels sont les rôles indispensables pour une partie de Loup-Garou à 8 joueurs ?**
+  A: Pour une table de 8 joueurs, la meilleure composition équilibrée comprend 2 Loups-Garous, 1 Voyante, 1 Sorcière, 1 Chasseur et 3 Simples Villageois. Cette configuration offre un excellent équilibre d'information pour les innocents tout en préservant le pouvoir de bluff des loups.
+- **Q: Comment fonctionne le rôle de l'Ange dans La Nuit des Loups ?**
+  A: L'Ange possède un objectif solo unique : se faire éliminer lors du tout premier vote du village. S'il réussit à convaincre les villageois de le condamner dès le premier jour, il remporte immédiatement la victoire tout seul, mettant fin à la partie.
+- **Q: Peut-on jouer au Loup-Garou si l'on est seulement 5 ou 6 joueurs ?**
+  A: Oui ! Avec Whoops!, vous pouvez utiliser le mode Une Seule Nuit pour des parties ultra-rapides sans élimination longue, ou ajouter des bots IA intelligents pour compléter votre table jusqu'à 8 ou 12 joueurs en conservant une dynamique optimale.
+- **Q: Qui anime la nuit si tous les joueurs veulent participer ?**
+  A: Whoops! intègre un Maître du Jeu à synthèse vocale (voix masculine ou féminine au choix) accompagné d'une musique d'ambiance nocturne. Le système appelle automatiquement chaque rôle secret, vous évitant de désigner un narrateur humain.
 
 ### [FR • Game Mode] Loup-Garou pour Enfants : Le Mode Famille Sans Frayeur
 - **URL**: https://www.playwhoops.com/fr/jeux/loup-garou-pour-enfants-mode-famille/
@@ -1178,6 +1256,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
+### [ES • Blog Playbook] Guía Definitiva de Roles de Hombre Lobo y Combos de 5 a 16 Jugadores
+- **URL**: https://www.playwhoops.com/es/blog/guia-roles-hombre-lobo-combinaciones/
+- **Key Takeaway**: Crear una partida equilibrada de La Noche de los Lobos requiere combinar la potencia informativa del pueblo con la presión estratégica de los hombres lobo. Con herramientas como Whoops!, puedes automatizar la narración por voz e integrar roles como la Vidente, Bruja, Cazador, Cupido o Ángel de 5 a 16 participantes sin necesidad de moderador humano.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 5 a 7 Jugadores (Grupos reducidos) | 1-2 Lobos, 1 Vidente, 1 Bruja, Aldeanos | Establece temporizadores nocturnos de 30s para mantener el ritmo acelerado. |
+| 8 a 11 Jugadores (Mesa estándar) | 2 Lobos, 1 Vidente, 1 Bruja, 1 Cazador, 1 Cupido | Cupido añade una tercera facción ideal para grupos intermedios. |
+| 12 a 16 Jugadores (Fiesta grande) | 3-4 Lobos, Vidente, Bruja, Cazador, Anciano, Ladrona, Ángel | Activa al Ángel para sembrar dudas durante el primer linchamiento. |
+| Modo Familiar (Niños + Familia) | Modo Familia con Ositos traviesos y Mago | Evita eliminaciones oscuras mandando a los personajes al rincón del juego. |
+
+- **Q: ¿Cuál es la mejor combinación de roles para 8 jugadores en Hombre Lobo?**
+  A: Para 8 jugadores, la combinación ideal es 2 Hombres Lobo, 1 Vidente, 1 Bruja, 1 Cazador y 3 Aldeanos. Esta distribución otorga al pueblo suficiente capacidad de investigación y respuesta sin desequilibrar la balanza a favor de la aldea frente a la presión de la pareja de lobos.
+- **Q: ¿Cómo funciona el rol de la Ladrona en La Noche de los Lobos?**
+  A: La Ladrona se incluye añadiendo dos cartas adicionales al mazo inicial. En la primera noche, la Ladrona se despierta y puede mirar esas dos cartas no repartidas y cambiar su rol por una de ellas. Si ambas cartas sobrantes son Hombres Lobo, está obligada a elegir ser Lobo.
+- **Q: ¿Se puede jugar a La Noche de los Lobos online con cámara y voz?**
+  A: Sí, Whoops! permite crear salas online gratuitas directamente desde el navegador web de tu móvil u ordenador. La plataforma integra transmisión de vídeo por cámara web y voz sintética narrativa para que todos los jugadores interactúen cara a cara sin instalar aplicaciones adicionales.
+
 ### [ES • Blog Playbook] Guía Completa: Cómo Jugar a Hombre Lobo con Niños en el Modo Familiar de Peluches
 - **URL**: https://www.playwhoops.com/es/blog/hombre-lobo-para-ninos-modo-familiar-peluches/
 - **Key Takeaway**: El Modo Familiar de La Noche de los Lobos transforma el clásico juego de deducción en una aventura amable para niños a partir de 4 años. Al sustituir la caza violenta por la búsqueda de peluches escondidos e incluir la regla del rincón en vez de eliminaciones, garantizas que todos los pequeños se diviertan sin miedo.
@@ -1447,6 +1543,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] Guía Completa de Roles y Combinaciones en La Noche de los Lobos
+- **URL**: https://www.playwhoops.com/es/juegos/roles-hombre-lobo-guia-combinaciones/
+- **Key Takeaway**: Dominar La Noche de los Lobos requiere equilibrar los poderes del pueblo y el engaño de los lobos. Nuestra plataforma te permite configurar roles especiales como la Vidente, Bruja, Cazador, Cupido, Ladrona, Niña Chica, Anciano y Ángel para grupos de 5 a 16 participantes. Gracias a nuestro narrador con voz sintética y bots con inteligencia artificial, nadie tiene que quedarse fuera arbitrando, garantizando partidas fluidas, directas y llenas de tensión estratégica en cualquier dispositivo.
+- **Quick Steps**: Abre Whoops! en tu navegador sin instalar apps ni crear cuentas. → Elige La Noche de los Lobos y ajusta el número de jugadores de 5 a 16. → Selecciona tus roles especiales preferidos o deja que la IA equilibre los bandos. → Escucha al narrador automático con voz sintética y vota para descubrir a los lobos.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Moderador / Narrador | ✅ Narrador automático de voz sintética para que nadie se quede sin jugar | Un participante obligado a actuar como máster sin poder jugar |
+| Jugadores faltantes | ✅ Bots con IA que debaten y completan cualquier mesa de 1 a 16 personas | Imposible jugar si faltan personas para llegar al mínimo exigido |
+| Preparación y mezcla | ✅ Configuración instantánea de roles con balance de partida automatizado | Reparto manual propenso a errores, trampas o cartas marcadas |
+| Partidas a distancia | ✅ Salas online con cámaras de vídeo integradas en el navegador gratis | Requiere combinar plataformas externas complicadas con anuncios |
+
+- **Q: ¿Cómo se equilibran los roles en una partida de Hombre Lobo?**
+  A: El equilibrio depende de compensar la fuerza de los hombres lobo con la información y defensa del pueblo. En partidas pequeñas de 5 a 7 jugadores basta con 1 o 2 lobos y roles como la Vidente o Bruja. Para grupos grandes de 12 a 16 personas, conviene añadir 3 lobos y combinar roles complejos como Cupido, Cazador, Anciano y Ángel para mantener la equidad.
+- **Q: ¿Qué función cumple el rol del Ángel en La Noche de los Lobos?**
+  A: El Ángel tiene una condición de victoria independiente: debe conseguir ser eliminado por la votación del pueblo durante el primer día. Si la aldea vota para linchar al Ángel en la primera ronda diurna, gana la partida automáticamente antes de que continúe el enfrentamiento entre lobos y aldeanos.
+- **Q: ¿Se necesita un moderador humano para jugar en Whoops!?**
+  A: No, Whoops! incluye un narrador de voz sintética que guía de forma automatizada todas las fases del juego, desde el sueño nocturno hasta las votaciones diurnas. De este modo, el 100% de los participantes se une a la mesa con un rol activo sin que nadie deba quedarse fuera arbitrando la partida.
+- **Q: ¿Puedo añadir bots con inteligencia artificial si faltan jugadores?**
+  A: Sí, puedes añadir bots IA en cualquier momento para completar partidas de 1 a 16 jugadores. Los bots no solo ocupan un asiento, sino que analizan los discursos, emiten votos lógicos, acusan a otros sospechosos y defienden su puesto, creando una experiencia inmersiva y realista.
 
 ### [ES • Game Mode] Hombre Lobo para Niños: El Juego Social sin Asustar ni Eliminación
 - **URL**: https://www.playwhoops.com/es/juegos/hombre-lobo-para-ninos-modo-familiar/
@@ -1742,6 +1859,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 狼人杀角色组合与 5-16 人黄金板子配置深度指南
+- **URL**: https://www.playwhoops.com/zh/blog/langrensha-juese-peizhi-zhinan/
+- **Key Takeaway**: 一场优质狼人杀的核心在于神职与狼人的胜率平衡。从5人微型局到16人大型局，角色配置必须根据玩家熟悉度动态调整。配合 Whoops! 免费在线 AI 语音主持人与智能 Bot 补位，可以省去法官主持苦力，并灵活组合预言家、女巫、猎人、丘比特与天使等强力角色，实现秒开局的高质量推理博弈。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 5-6人 微型新手局 | 2狼 + 1预言家 + 1女巫 + 2平民（或开启一夜狼模式） | 建议限制发言时间为45秒，速战速决，适合聚会热身。 |
+| 7-9人 标准进阶局 | 3狼 + 1预言家 + 1女巫 + 1猎人 + 3平民 | 若凑不够人数，可在 Whoops! 中添加 1-2 个 AI Bot 自动补位。 |
+| 10-12人 阵营高阶局 | 4狼 + 预言家 + 女巫 + 猎人 + 丘比特/守卫 + 4平民 | 加入丘比特可产生第三阵营，使投票阶段充满反转与张力。 |
+| 13-16人 超大混战局 | 5狼 + 预言家 + 女巫 + 猎人 + 长老 + 盗贼 + 天使 + 5平民 | 开启 Whoops! AI 语音主持人全程叫号，防止多角色混乱与发牌出错。 |
+
+- **Q: 狼人杀角色过多会影响平衡性吗？应该如何搭配？**
+  A: 角色过多确实可能导致某一方胜率失衡。核心原则是保持『狼人数量 ≈ 总人数的 1/3』，且强力神职（如女巫、猎人）需搭配限制类角色（如盗贼、天使）进行中和。
+- **Q: 如果在 Whoops! 上玩狼人杀，缺少玩家怎么办？**
+  A: Whoops! 提供了智能 AI 补位 Bot 功能，Bot 能够根据夜间信息与白天发言逻辑进行自由论证、投票与悍跳，无论缺几人都可无缝开局。
+- **Q: 在线视频模式下，如何防止玩家在夜间偷看？**
+  A: Whoops! 系统在夜间阶段会自动遮挡其他玩家的镜头画面并播放背景音效，只有特定被唤醒的角色屏幕才会解锁操作面板，有效杜绝作弊。
+
 ### [ZH • Blog Playbook] 亲子狼人杀怎么玩？无恐怖无淘汰的藏毛绒玩具家庭派对全攻略
 - **URL**: https://www.playwhoops.com/zh/blog/werewolf-kids-cuddly-toys-family-mode/
 - **Key Takeaway**: 传统狼人杀因杀戮主题与首夜淘汰容易让儿童产生惧怕或挫败感。Whoops!狼人之夜亲子温和模式将游戏重构为‘狡猾小狼藏玩具’与‘去角落小坐复活’机制，配合AI语音全自动主持，让4岁以上儿童与祖父母都能在无压力、无淘汰的快乐氛围中培养逻辑表达与社交沟通能力。
@@ -2011,6 +2146,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 狼人杀角色全解析与 5-16 人最佳板子配置指南
+- **URL**: https://www.playwhoops.com/zh/games/langrensha-juese-jineng-banzi-peizhi/
+- **Key Takeaway**: 想玩一场绝妙的狼人杀却不知道怎么分配神职与村民比例？Whoops! 狼人之夜为您精心整理了5至16人的黄金平衡板子，并深度拆解预言家、女巫、猎人、丘比特、盗贼、小女孩、长老与天使等全系角色战术。内置AI语音主持与智能补位Bot，告别看守法官，随时体验高能心理博弈。
+- **Quick Steps**: 在任意浏览器打开 Whoops! 进入狼人之夜（支持手机或电脑，免下载免注册）。 → 根据现场玩家人数（5至16人）勾选预言家、女巫、猎人、丘比特或天使等角色板子。 → 人数不足时启用 AI 智能 Bot 补位，或开启 AI 语音发牌主持人充当全能法官。 → 通过面对面传递手机或在线视频镜头开始夜间闭眼与白天辩论表决，角逐胜负。
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 法官主持人 | ✅ AI 合成语音全程发牌主持，自带背景音效，全员参与无牺牲 | 必须有一名玩家牺牲旁观当法官，或者主持过程频繁记错顺序出错 |
+| 人数门槛 | ✅ 1-16人均可开局，缺人随时加入智能 AI Bot 补充阵营与逻辑辩论 | 凑不到 9-12 人无法成局，三缺一或临时有人离开导致游戏直接流产 |
+| 广告与下载 | ✅ 完全免费，无弹窗广告，打开网页即玩，无需注册账号与下载 APP | 强迫下载几百MB应用，观看30秒强制视频广告，充值氪金买卡牌 |
+| 模式多样性 | ✅ 兼具标准狼人杀、5分钟一夜狼与适合低龄儿童的毛绒玩具亲子模式 | 规则单一固化，小孩子容易被淘汰产生挫败感，缺乏轻量化模式 |
+
+- **Q: 狼人杀新手入门最推荐几人局和什么板子？**
+  A: 推荐6-8人轻量局。配置：2狼、1预言家、1女巫、2-4平民。这个板子规则简单明确，逻辑清晰，非常适合新手熟悉发牌流程与发言逻辑。
+- **Q: Whoops! 狼人之夜支持哪些特殊角色？**
+  A: 支持预言家、女巫、猎人、丘比特、盗贼、小女孩、长老、天使等经典与特色角色，玩家可以在开局前自由勾选组合。
+- **Q: 没有法官怎么玩狼人杀？AI 语音主持人如何工作？**
+  A: Whoops! 内置 AI 语音主持人，能自动用自然语音播报夜间唤醒指令并控制倒计时，所有玩家只需闭眼聆听提示，无需任何真人主持。
+- **Q: 如果只有 5 到 7 个人，适合玩什么狼人杀模式？**
+  A: 推荐开启 Whoops! 的『一夜狼 (One Night Werewolf)』模式，或者在标准模式中添加 2-3 个 AI 智能 Bot 补齐到 9 人标准局。
 
 ### [ZH • Game Mode] 儿童版狼人杀：无恐怖无淘汰的亲子毛绒玩具派对游戏
 - **URL**: https://www.playwhoops.com/zh/games/ertong-qinzi-langrensha-wenhe-moshi/

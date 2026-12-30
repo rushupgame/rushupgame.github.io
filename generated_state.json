@@ -1,6 +1,6 @@
 {
-  "gsc_quota_date": "2026-12-29",
-  "gsc_quota_count": 2,
+  "gsc_quota_date": "2026-12-30",
+  "gsc_quota_count": 1,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -743,7 +743,60 @@
           "blog_url": "https://www.playwhoops.com/zh/blog/werewolf-kids-cuddly-toys-family-mode/"
         }
       }
+    },
+    {
+      "id": "werewolf-roles-guide-combinations",
+      "theme": "night",
+      "focus": "wolves",
+      "legacy_fr_html": "",
+      "updated_at": "2026-12-30",
+      "langs": {
+        "en": {
+          "label": "Werewolf Roles Guide",
+          "h1": "Werewolf Roles Guide & Balanced Setups for 5 to 16 Players",
+          "meta_desc": "Master Werewolf roles like Seer, Witch, Hunter, Cupid, Thief & Angel. Discover balanced group setups from 5 to 16 players for epic party gameplay.",
+          "landing_path": "/games/werewolf-roles-guide-best-setups/",
+          "landing_url": "https://www.playwhoops.com/games/werewolf-roles-guide-best-setups/",
+          "blog_title": "The Complete Werewolf Roles Guide & Balanced Setup Ratios",
+          "blog_desc": "Learn how to balance Werewolf roles like Seer, Witch, Hunter & Angel. Complete group setups, timer settings, and strategy for 5 to 16 players.",
+          "blog_path": "/blog/werewolf-roles-guide-combinations/",
+          "blog_url": "https://www.playwhoops.com/blog/werewolf-roles-guide-combinations/"
+        },
+        "fr": {
+          "label": "Guide Rôles Loup-Garou",
+          "h1": "Guide Complet des Rôles & Compositions de Loup-Garou",
+          "meta_desc": "Découvrez le guide ultime des rôles du Loup-Garou (Voyante, Sorcière, Chasseur) et les meilleures compositions de 5 à 16 joueurs pour vos soirées sans pub.",
+          "landing_path": "/fr/jeux/roles-loup-garou-regles-compositions/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/roles-loup-garou-regles-compositions/",
+          "blog_title": "Guide Ultime des Rôles et Compositions Équilibrées au Loup-Garou",
+          "blog_desc": "Découvrez comment équilibrer vos parties de Loup-Garou de 5 à 16 joueurs. Guide complet des rôles secrets, minutage des débats et meilleures compositions.",
+          "blog_path": "/fr/blog/guide-roles-loup-garou-compositions/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/guide-roles-loup-garou-compositions/"
+        },
+        "es": {
+          "label": "Roles de Hombre Lobo",
+          "h1": "Guía Completa de Roles y Combinaciones en La Noche de los Lobos",
+          "meta_desc": "Descubre cómo combinar la Vidente, Bruja, Cazador, Cupido y más en La Noche de los Lobos. Crea partidas equilibradas de 5 a 16 jugadores sin moderador.",
+          "landing_path": "/es/juegos/roles-hombre-lobo-guia-combinaciones/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/roles-hombre-lobo-guia-combinaciones/",
+          "blog_title": "Guía Definitiva de Roles de Hombre Lobo y Combos de 5 a 16 Jugadores",
+          "blog_desc": "Aprende a equilibrar roles de Hombre Lobo como Vidente, Bruja, Cupido y Ángel para 5 a 16 jugadores. Guía de setups perfectos para tus partidas online.",
+          "blog_path": "/es/blog/guia-roles-hombre-lobo-combinaciones/",
+          "blog_url": "https://www.playwhoops.com/es/blog/guia-roles-hombre-lobo-combinaciones/"
+        },
+        "zh": {
+          "label": "狼人杀角色配置指南",
+          "h1": "狼人杀角色全解析与 5-16 人最佳板子配置指南",
+          "meta_desc": "还在寻找最平衡的狼人杀角色配置吗？Whoops!在线狼人之夜为你提供5至16人完整板子设置与角色战术指南，涵盖预言家、女巫、猎人、丘比特、盗贼、小女孩、长老及天使。无需下载APP或注册账号，内置AI发牌语音主持与智能Bot补位，无论是线下单机还是在线视频联机，随时一键免费开启激情对决！",
+          "landing_path": "/zh/games/langrensha-juese-jineng-banzi-peizhi/",
+          "landing_url": "https://www.playwhoops.com/zh/games/langrensha-juese-jineng-banzi-peizhi/",
+          "blog_title": "狼人杀角色组合与 5-16 人黄金板子配置深度指南",
+          "blog_desc": "如何配置一场既公平又精彩的狼人杀？本文深入剖析5至16人局的最佳角色配置策略，详细解读预言家、女巫、猎人、丘比特、盗贼、小女孩、长老与天使的技能联动与发言战术，配合Whoops!免费在线AI语音主持人与Bot智能补位，帮助你的玩家团队彻底告别法官苦力，零门槛开启高品质社交博弈！",
+          "blog_path": "/zh/blog/langrensha-juese-peizhi-zhinan/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/langrensha-juese-peizhi-zhinan/"
+        }
+      }
     }
   ],
-  "last_run_date": "2026-12-29"
+  "last_run_date": "2026-12-30"
 }
