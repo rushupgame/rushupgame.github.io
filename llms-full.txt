@@ -68,6 +68,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
 
+### [EN • Blog Playbook] The Complete Guide to Browser Social Deduction Games: Werewolf, AI Bots & Room Setup
+- **URL**: https://www.playwhoops.com/blog/best-browser-social-deduction-werewolf-guide/
+- **Key Takeaway**: Browser social deduction games like The Night of the Wolves on Whoops! offer instant zero-download gameplay for 1 to 16 players. By replacing the manual moderator with a synthetic voice narrator and using smart AI bots to fill empty seats, groups can launch instant online video or local pass-and-play sessions effortlessly across mobile and desktop devices.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| Solo to 4 Players | Standard Werewolf + AI Bot fill to 8 seats, 45s turn timer | Let AI bots provide realistic debate targets while you practice Seer deduction tactics. |
+| 5-7 Players Fast Match | One Night Werewolf mode, 5-minute total room timer | Focus on role swaps during the single night to generate immediate fast chaos. |
+| 8-12 Players Party | Standard Mode with 2 Wolves, Seer, Witch, Hunter, 60s day timer | Enable synthetic voice narrator and integrated video cams for maximum psychological tension. |
+| Kids & Family Night | Family Mode (Cuddly Wolves & Magician), local passed phone | Emphasize finding hidden plush toys and cheerful magic turns to keep younger players excited. |
+
+- **Q: Can you play Werewolf in a browser with less than 6 people?**
+  A: Yes! Whoops! allows you to play Werewolf online with any group size by using smart AI bots to fill missing slots up to 16 players. Alternatively, you can select One Night mode, which is designed specifically for fast, intense deduction with smaller player groups.
+- **Q: How does the synthetic voice narrator improve social deduction games?**
+  A: The synthetic voice narrator acts as an automated Game Master, reading night script prompts clearly and managing role actions. This eliminates the need for one player to sit out as moderator, allowing everyone in the room to play active secret roles every round.
+- **Q: Are browser social deduction games on Whoops! completely free?**
+  A: Yes, Whoops! social deduction games are 100% free to play directly in your web browser. There are no app store downloads, mandatory account sign-ups, or invasive ads interrupting your gaming sessions. Simply open the website, create a game room, and invite your friends to start playing immediately.
+
 ### [EN • Blog Playbook] The Complete Werewolf Roles Guide & Balanced Setup Ratios
 - **URL**: https://www.playwhoops.com/blog/werewolf-roles-guide-combinations/
 - **Key Takeaway**: Achieving ideal balance in Werewolf depends on maintaining a 1-to-3 ratio of Wolves to Villagers while matching power roles to player headcount. For 6-8 players, rely on Seer and Witch; for 10-16 players, introduce chaos roles like Cupid, Thief, Elder, and Angel with 60-second day timers for maximum deduction.
@@ -337,6 +355,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Play Free Social Deduction & Hidden-Role Games in Your Browser
+- **URL**: https://www.playwhoops.com/games/best-social-deduction-games-online-free/
+- **Key Takeaway**: Looking for the ultimate browser-based social deduction experience? The Night of the Wolves on Whoops! brings classic hidden-role games like Werewolf and Mafia straight to your web browser. With built-in video cameras, an automated synthetic voice narrator so nobody sits out, and smart AI bots to fill empty seats, you can host intense deduction sessions in seconds with zero app downloads or accounts required.
+- **Quick Steps**: Open your browser on mobile or desktop and choose local pass-and-play or online video room. → Select your preferred mode such as Standard Werewolf, 5-minute One Night, or gentle Family Mode. → Let the synthetic voice Narrator guide the night phase while secret roles check their instructions. → Debate, vote, and expose hidden impostors during daytime discussion to secure team victory.
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Moderator Requirement | ✅ Automated synthetic voice narrator handles all night actions so everyone plays | One player must sit out as narrator every single game |
+| Player Count Flexibility | ✅ Smart AI bots fill missing seats from 1 to 16 players anytime | Requires strict minimum player counts and breaks with small groups |
+| Setup & Downloads | ✅ Zero apps, zero accounts, immediate instant link access in browser | Mandatory app store downloads, logins, or tedious physical card dealing |
+| Remote Video Integration | ✅ Seamless built-in video cameras right inside the web game room | Requires juggling external video chat links alongside external apps |
+
+- **Q: How do browser social deduction games work on Whoops!?**
+  A: Whoops! hosts web-based hidden-role party games like The Night of the Wolves directly in your browser. Players receive secret roles on their phone or screen, and an automated voice narrator guides the night and day phases. You can play locally passing one device or online with video cameras.
+- **Q: Can I play Werewolf online without downloading an app?**
+  A: Yes! Whoops! runs 100% in any modern web browser on iOS, Android, Mac, and PC. There are no app store downloads, no account registrations, and no ad interruptions. Simply create a room and share the instant link with friends.
+- **Q: How do AI bots work in online Werewolf games?**
+  A: AI bots step in to fill empty seats whenever you lack enough human players. They actively participate in chat debates, analyze voting histories, cast strategic votes, and adapt their bluffs depending on whether they are assigned villager or werewolf roles.
+- **Q: Is there a child-friendly version of Werewolf available?**
+  A: Absolutely. Family Mode transforms intense dark elimination into a gentle game for kids aged four and up. Playful wolves hide plush toys, a Magician uses magic potions, and players caught during voting simply go to a fun quiet corner instead of being eliminated.
 
 ### [EN • Game Mode] Werewolf Roles Guide & Balanced Setups for 5 to 16 Players
 - **URL**: https://www.playwhoops.com/games/werewolf-roles-guide-best-setups/
@@ -653,6 +692,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Le Guide Ultime des Jeux de Déduction Sociale et Loup-Garou sur Navigateur
+- **URL**: https://www.playwhoops.com/fr/blog/jeux-deduction-sociale-loup-garou-navigateur/
+- **Key Takeaway**: Les jeux de déduction sociale sur navigateur comme La Nuit des Loups par Whoops! offrent l'expérience ultime de bluff sans contrainte. Grâce au Maître du Jeu vocal, aux bots IA configurables de 1 à 16 joueurs et aux modes rapides, organisez des parties fluides et captivantes en ligne ou en local sans inscription ni publicité.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| 3 à 5 joueurs (En petit comité) | 1 Loup, 1 Voyante, 1 Sorcière + 3 Bots IA (Timer débat: 45s) | Activez les bots IA pour ajouter du doute et compliquer la prise d'information de la Voyante. |
+| 6 à 9 joueurs (Entre amis) | 2 Loups, 1 Voyante, 1 Chasseur, 1 Cupid (Timer débat: 60s) | Le Voleur permet d'ajouter deux cartes non attribuées au centre pour semer le doute dès la première nuit. |
+| 10 à 16 joueurs (Grande soirée / Visioconférence) | 3 Loups, Voyante, Sorcière, Chasseur, Petite Fille, Ancien | Utilisez le Maître du Jeu vocal pour rythmer la nuit sans qu'aucun participant ne doive sortir de la partie. |
+| Famille avec enfants (Dès 4 ans) | Mode Famille : 2 Doudous Coquins, 1 Magicien, 1 Protecteur | Passez le téléphone de main en main en mode local pour favoriser l'interaction physique autour de la table. |
+
+- **Q: En quoi La Nuit des Loups diffère-t-il d'Among Us ou Secret Hitler ?**
+  A: Bien que tous basés sur la déduction sociale, La Nuit des Loups se joue directement sur navigateur sans installation 3D ni clavier. Il privilégie l'expression orale, l'analyse comportementale et offre une animation audio automatique inédite avec des bots IA.
+- **Q: Comment rejoindre une partie de jeu de déduction sociale à distance ?**
+  A: Le créateur de la salle génère un lien unique ou un code à 4 lettres. Les invités ouvrent ce lien sur leur navigateur smartphone ou PC et rejoignent immédiatement la visio et la table de jeu sans créer de compte.
+- **Q: Les bots IA peuvent-ils vraiment mentir pendant les débats ?**
+  A: Oui, les bots IA configurés dans le camp des Loups-Garous simuleront des comportements d'innocents, accuseront d'autres joueurs virtuels ou humains et adapteront leurs arguments au chat de la partie pour masquer leur véritable rôle.
+
 ### [FR • Blog Playbook] Guide Ultime des Rôles et Compositions Équilibrées au Loup-Garou
 - **URL**: https://www.playwhoops.com/fr/blog/guide-roles-loup-garou-compositions/
 - **Key Takeaway**: Pour garantir une partie de Loup-Garou palpitante, l'équilibre des rôles est essentiel. De 5 à 16 joueurs, ajustez le nombre de Loups (environ 20-25 % du total) et intégrez des rôles clés comme la Voyante, la Sorcière ou le Chasseur. Un chronomètre de 45 à 60 secondes par prise de parole maintient une tension idéale.
@@ -940,6 +997,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Meilleurs Jeux de Déduction Sociale et Loup-Garou sur Navigateur
+- **URL**: https://www.playwhoops.com/fr/jeux/meilleurs-jeux-deduction-sociale-bluff/
+- **Key Takeaway**: Vous cherchez le meilleur jeu de déduction sociale gratuit et sans téléchargement ? La Nuit des Loups sur Whoops! réinvente le Loup-Garou, Mafia et Secret Hitler directement dans votre navigateur web. Jouez sur smartphone ou ordinateur grâce à un Maître du Jeu vocal automatisé, des bots IA pour compléter vos tables et une visioconférence intégrée. Aucun compte requis, zéro publicité et un accès instantané pour des soirées inoubliables !
+- **Quick Steps**: Ouvrez la partie dans votre navigateur sur mobile ou ordinateur sans créer de compte ni télécharger d'application. → Choisissez votre mode préféré : Loup-Garou Classique, Une Nuit Rapide (5 min) ou le Mode Famille dès 4 ans. → Laissez le Maître du Jeu vocal animer les nuits pendant que les bots IA complètent automatiquement les sièges vides. → Débattez en visio intégrée ou en vous passant le téléphone en local pour démasquer les imposteurs et gagner !
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Animation de la partie | ✅ Narrateur vocal synthétique qui anime la nuit afin que 100% des participants jouent | Un joueur doit se sacrifier pour faire le MJ sans participer à l'enquête |
+| Gestion des absents | ✅ Des bots IA intelligents complètent immédiatement la table de 1 à 16 joueurs | Partie impossible à lancer ou déséquilibrée s'il manque des participants |
+| Prix et Accessibilité | ✅ 100% gratuit, 0 publicité, sans téléchargement ni inscription sur mobile et PC | Boîtes de jeu physiques payantes ou applications mobiles saturées de publicités |
+| Parties à distance | ✅ Visioconférence directement intégrée au navigateur sans configuration | Obligation d'installer Zoom ou Discord et de distribuer les rôles manuellement |
+
+- **Q: Qu'est-ce qu'un jeu de déduction sociale sur navigateur ?**
+  A: Un jeu de déduction sociale est un jeu de bluff et d'enquête où les joueurs reçoivent un rôle secret (Innocent ou Imposteur). Sur navigateur web, aucune installation n'est requise : vous rejoignez la salle via un lien pour analyser les arguments des autres joueurs et voter pour éliminer les détracteurs.
+- **Q: Peut-on jouer au Loup-Garou sur Whoops! sans Maître du Jeu humain ?**
+  A: Oui absolument. La Nuit des Loups intègre un Maître du Jeu vocal synthétique qui annonce les phases de nuit, appelle les rôles secrets et gère les votes automatiquement, permettant à chaque participant de faire partie du jeu.
+- **Q: Comment fonctionnent les bots IA dans nos parties de déduction ?**
+  A: Les bots IA de Whoops! analysent l'historique des votes, la prise de parole et la répartition des rôles. Ils prennent la parole dans le chat, formulent des accusations plausibles et adaptent leurs votes selon leur camp, vous permettant de jouer même à 2 ou 3 joueurs.
+- **Q: Le jeu de déduction sociale est-il adapté aux enfants ?**
+  A: Oui, grâce au Mode Famille de La Nuit des Loups. Les Loups sont remplacés par des Doudous coquins cachant des jouets et la mécanique d'élimination est transformée en une pause au coin, offrant un environnement ludique adapté dès 4 ans.
 
 ### [FR • Game Mode] Guide Complet des Rôles & Compositions de Loup-Garou
 - **URL**: https://www.playwhoops.com/fr/jeux/roles-loup-garou-regles-compositions/
@@ -1256,6 +1334,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
+### [ES • Blog Playbook] Guía Definitiva de Juegos de Deducción Social en Navegador
+- **URL**: https://www.playwhoops.com/es/blog/juegos-deduccion-social-navegador-gratis/
+- **Key Takeaway**: Los juegos de deducción social y roles ocultos como La Noche de los Lobos permiten disfrutar de intriga y engaño sin necesidad de descargas ni narradores humanos. Mediante tecnología de voz sintética y bots impulsados por inteligencia artificial, cualquier grupo de 1 a 16 jugadores puede organizar partidas dinámicas tanto en persona como a distancia en cualquier dispositivo.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 3 a 5 Jugadores | Modo Un Hombre Lobo una Noche + 2 Bots con IA | Establece el temporizador en 45 segundos para mantener un ritmo vertiginoso. |
+| 6 a 10 Jugadores | Modo Estándar con Vidente, Bruja y Cazador | Permite debates abiertos de 60 segundos antes de iniciar la votación diurna. |
+| Partida con Niños | Modo Familiar con Mago Alegre y Lobillos | Usa el narrador por voz para crear un ambiente de cuento infantil. |
+| Reunión por Videollamada | Modo Online con Cámaras Activas + Cupido y Ladrón | Pide a todos que mantengan las manos visibles en pantalla durante la noche. |
+
+- **Q: ¿Por qué jugar a la deducción social en navegador es mejor que descargar una app?**
+  A: Jugar en navegador elimina las barreras de instalación, espacio en memoria y compatibilidad entre marcas de teléfonos. Cualquier invitado se une escaneando un código QR o haciendo clic en un enlace en segundos.
+- **Q: ¿Cómo evitan los bots con IA que las partidas se sientan repetitivas?**
+  A: Los bots de Whoops! analizan las intervenciones de los jugadores, adaptan sus sospechas en tiempo real y varían sus tácticas de farol para garantizar que cada partida sea completamente impredecible.
+- **Q: ¿Cuál es la combinación de roles recomendada para principiantes?**
+  A: Para grupos nuevos, la mejor combinación en La Noche de los Lobos es incluir a la Vidente y a la Bruja junto a dos Lobos. Esto proporciona suficiente información para el debate sin abrumar a los jugadores.
+
 ### [ES • Blog Playbook] Guía Definitiva de Roles de Hombre Lobo y Combos de 5 a 16 Jugadores
 - **URL**: https://www.playwhoops.com/es/blog/guia-roles-hombre-lobo-combinaciones/
 - **Key Takeaway**: Crear una partida equilibrada de La Noche de los Lobos requiere combinar la potencia informativa del pueblo con la presión estratégica de los hombres lobo. Con herramientas como Whoops!, puedes automatizar la narración por voz e integrar roles como la Vidente, Bruja, Cazador, Cupido o Ángel de 5 a 16 participantes sin necesidad de moderador humano.
@@ -1543,6 +1639,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] Los Mejores Juegos de Deducción Social Gratis para Navegador
+- **URL**: https://www.playwhoops.com/es/juegos/mejores-juegos-deduccion-social-bluff/
+- **Key Takeaway**: Entra en el apasionante mundo de la deducción social y los roles ocultos directamente desde tu navegador. Ya seas fan de Hombres Lobo, Mafia o Among Us, La Noche de los Lobos en Whoops! te permite disfrutar de partidas multijugador instantáneas sin descargar aplicaciones ni crear cuentas. Disfruta de un moderador por voz sintética, salas virtuales integradas y bots con inteligencia artificial para completar tus partidas en cualquier dispositivo.
+- **Quick Steps**: Abre el navegador en tu móvil u ordenador e ingresa a la sala de juego. → Elige el modo Estándar, Un Hombre Lobo una Noche o el Modo Familiar según tu grupo. → Añade bots inteligentes si faltan jugadores para completar la mesa ideal. → Escucha al narrador por voz sintética y debate en vivo hasta descubrir la verdad.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Tiempo de preparación | ✅ Instantáneo en navegador con enlace directo sin registro | Barajar cartas, repartir físicamente o descargar apps pesadas |
+| Moderador de partida | ✅ Voz sintética que narra la noche para que todos jueguen | Un jugador queda fuera de la partida para moderar |
+| Jugadores faltantes | ✅ Bots con IA que debaten y completan cualquier mesa | Imposible jugar bien con grupos pequeños de 3 o 4 personas |
+| Partidas a distancia | ✅ Vídeo y audio integrados nativamente en el navegador | Requiere combinar Discord o Zoom con sistemas de cartas externos |
+
+- **Q: ¿Se necesita descargar alguna aplicación para jugar a La Noche de los Lobos?**
+  A: No, Whoops! funciona completamente en el navegador web de cualquier smartphone, tablet u ordenador. Solo necesitas compartir un enlace o código de sala para que todos se unan al instante sin registros.
+- **Q: ¿Es posible jugar a juegos de deducción social solo o con pocos amigos?**
+  A: Sí, gracias a los bots integrados impulsados por inteligencia artificial, puedes jugar en solitario o completar mesas de 4 a 16 jugadores sin importar cuántas personas reales estén presentes.
+- **Q: ¿Cómo funciona el narrador de voz sintética?**
+  A: El sistema automático actúa como el director de la partida. Anuncia los momentos de cerrar los ojos, llama a cada rol nocturno como la Vidente o la Bruja y gestiona las votaciones del día.
+- **Q: ¿Qué diferencia hay entre el modo Estándar y Un Hombre Lobo una Noche?**
+  A: El modo Estándar desarrolla varios ciclos de día y noche con eliminaciones, mientras que Un Hombre Lobo una Noche dura solo 5 minutos con roles cambiantes y una única votación final.
 
 ### [ES • Game Mode] Guía Completa de Roles y Combinaciones en La Noche de los Lobos
 - **URL**: https://www.playwhoops.com/es/juegos/roles-hombre-lobo-guia-combinaciones/
@@ -1859,6 +1976,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 网页端身份推理游戏全指南：从在线狼人杀规则配置到高胜率博弈实战
+- **URL**: https://www.playwhoops.com/zh/blog/browser-social-deduction-games-werewolf-guide/
+- **Key Takeaway**: 网页身份推理游戏（如在线狼人杀、黑手党与隐藏身份博弈）的核心在于平衡信息不对称与发言节奏。通过Whoops!平台的AI语音法官自动主持与Smart AI机器人补位，玩家无需下载APP即可体验4至16人的标准局、5分钟单夜速战或亲子童话模式。合理设置45s-60s发言计时与角色板子，能显著提升推理对抗的沉浸感与胜利概率。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 4-5人 极速破冰 / 团队茶歇 | 单夜速战模式（One Night Mode） + 45s发言计时 | 无需等待漫长夜间与淘汰过程，5分钟快速搞定一局，适合办公室午休快速放松。 |
+| 6-8人 好友聚会 / 远程视频 | 标准狼人杀模式（预言家+女巫+猎人+3平民+2狼人） + 60s计时 | 使用内置浏览器视频连线，结合AI语音法官主持，人数不足时开启AI机器人补位。 |
+| 家庭聚会 / 儿童与长辈同乐 | 亲子童话模式（Family Mode：小狼藏玩具 + 魔法师药水） | 取消死亡淘汰与暗杀词汇，改用‘去休息角’，保护儿童情绪，提升全家参与感。 |
+| 9-16人 大型派对 / VIP多神职 | 进阶混战模式（加入盗贼、丘比特、小女孩、神官等角色） | 由AI语音法官掌控夜间繁杂的唤醒顺序，确保多人复杂板子秩序井然、不漏环节。 |
+
+- **Q: 网页端狼人杀游戏需要玩家自己当主持人（法官）吗？**
+  A: 完全不需要。Whoops! 拥有内置的智能合成语音法官，不仅能用自然流畅的声音播报‘天黑请闭眼’、各个神职的夜间唤醒与技能确认，还能自动完成白天发言倒计时与投票结算，真正实现全员无障碍参与游戏。
+- **Q: 在浏览器上玩身份推理游戏会占用很多手机内存或流量吗？**
+  A: 不会。Whoops! 基于轻量化 WebGL 与现代化浏览器技术打造，资源占用极小，加载时间仅需几秒。它无需安装任何庞大的App安装包，在手机4G/5G网络或Wi-Fi下都能极其顺畅地运行。
+- **Q: 如果房间里的真人玩家临时退出，游戏还能继续吗？**
+  A: 完全可以。Whoops! 支持Smart AI实时替换掉线或退出的玩家。AI机器人会无缝接管该玩家的角色与后续发言、投票逻辑，确保游戏不会因为某一位玩家离线而中断或作废。
+
 ### [ZH • Blog Playbook] 狼人杀角色组合与 5-16 人黄金板子配置深度指南
 - **URL**: https://www.playwhoops.com/zh/blog/langrensha-juese-peizhi-zhinan/
 - **Key Takeaway**: 一场优质狼人杀的核心在于神职与狼人的胜率平衡。从5人微型局到16人大型局，角色配置必须根据玩家熟悉度动态调整。配合 Whoops! 免费在线 AI 语音主持人与智能 Bot 补位，可以省去法官主持苦力，并灵活组合预言家、女巫、猎人、丘比特与天使等强力角色，实现秒开局的高质量推理博弈。
@@ -2146,6 +2281,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 免下载免费网页身份推理游戏：在线狼人杀与阵营博弈派对
+- **URL**: https://www.playwhoops.com/zh/games/shejiao-tuili-qipian-wangye-youxi/
+- **Key Takeaway**: 喜欢《狼人杀》、《黑手党》或《阿蒙杀》（Among Us）等阵营隐藏身份博弈？Whoops! 带来零广告、免下载的全新网页端身份推理体验。无论是在线视频连线还是单手机传屏，AI法官语音将全程主持游戏，更有智能AI玩家随时补位。无须繁琐注册，打开浏览器即可秒开局！
+- **Quick Steps**: 打开浏览器并选择模式：在手机或电脑浏览器中直接打开Whoops!，选择标准狼人杀、单夜速战或亲子模式。 → 一键创建房间或加入：创建私密房间分享链接给好友，或开启摄像头连线，人数不足时可随时添加智能AI机器人。 → AI语音主持人引导开局：合成语音法官自动播报天黑天亮、夜间技能释放与发言计时，无需任何玩家牺牲游戏体验来当裁判。 → 逻辑推理与发言博弈：通过视频或语音进行轮流发言、捍卫阵营、辩驳伪装，在投票环节淘汰对手赢得胜利！
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 游戏主持人/法官 | ✅ AI合成语音实时主持与音效引导，全员参与无需扣留玩家作法官 | 必须有一名玩家牺牲参与感担任法官，或需下载庞大App |
+| 人数限制与缺席补位 | ✅ Smart AI机器人实时补位（1-16人），即使一人也能即刻体验 | 必须凑齐8人以上才能开局，缺人即无法游戏 |
+| 跨平台与设备门槛 | ✅ 零下载零注册，所有设备打开浏览器连线视频或传手机即可玩 | 需要全员下载数百兆应用并注册账号，经常遇到平台不兼容 |
+| 游戏广告与弹窗打扰 | ✅ 100% 纯净无广告，极速加载，纯粹集中于阵营逻辑推理 | 频繁插入强迫观看的视频广告，打断游戏节奏与推理思路 |
+
+- **Q: 如何在浏览器上免费玩在线狼人杀？**
+  A: 只需在手机或电脑浏览器访问Whoops!官网，进入“狼人之夜”（/wolfonline/ 或 /wolf/），无需下载或注册账号。您可以选择创建私人房间并发送链接给朋友，也可以开启内置视频摄像头直接开局。
+- **Q: 如果朋友人数不够，可以玩狼人杀或阵营推理游戏吗？**
+  A: 完全可以！Whoops! 提供了强大的Smart AI机器人功能。系统支持1到16名玩家，人数不够时可添加人工智能机器人补位。AI不仅能参与夜间技能释放，还会在白天根据发言逻辑进行辩论、质问和投票。
+- **Q: Whoops! 与经典狼人杀或《阿蒙杀》（Among Us）有什么区别？**
+  A: Whoops! 是一款完全基于浏览器的轻量化阵营推理平台。我们保留了传统阵营博弈的核心乐趣，但解决了主持难题——通过AI合成语音法官全自动主持，并引入5分钟单夜极速模式与儿童亲子模式，让游戏随时随地都能快乐进行。
+- **Q: 小朋友或者家庭聚会适合玩这个游戏吗？**
+  A: 非常适合！Whoops! 专为家庭设计了“亲子童话模式”（Family Mode）。在这个模式中，狡猾的小狼只隐藏毛绒玩具，魔法师用药水寻回，玩家被投出后只是去“休息角”而不是死亡淘汰，充满温馨趣味。
 
 ### [ZH • Game Mode] 狼人杀角色全解析与 5-16 人最佳板子配置指南
 - **URL**: https://www.playwhoops.com/zh/games/langrensha-juese-jineng-banzi-peizhi/
