@@ -1,6 +1,6 @@
 {
-  "gsc_quota_date": "2026-12-30",
-  "gsc_quota_count": 2,
+  "gsc_quota_date": "2026-12-31",
+  "gsc_quota_count": 1,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -849,7 +849,60 @@
           "blog_url": "https://www.playwhoops.com/zh/blog/browser-social-deduction-games-werewolf-guide/"
         }
       }
+    },
+    {
+      "id": "werewolf-discord-zoom-friends",
+      "theme": "night",
+      "focus": "wolves",
+      "legacy_fr_html": "",
+      "updated_at": "2026-12-31",
+      "langs": {
+        "en": {
+          "label": "Werewolf for Discord & Zoom",
+          "h1": "Play Werewolf Online with Friends on Discord & Zoom",
+          "meta_desc": "Host online Werewolf games on Discord, Zoom, or Twitch with zero downloads or messy bot commands. Free browser play, voice GM, and AI fill.",
+          "landing_path": "/games/play-werewolf-on-discord-or-browser-video/",
+          "landing_url": "https://www.playwhoops.com/games/play-werewolf-on-discord-or-browser-video/",
+          "blog_title": "How to Host Flawless Online Werewolf Nights on Discord and Zoom",
+          "blog_desc": "Host online Werewolf seamlessly on Discord and Zoom without bot commands. Master role setups, timer rules, and voice GM tips for community game nights.",
+          "blog_path": "/blog/host-online-werewolf-discord-zoom-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/host-online-werewolf-discord-zoom-guide/"
+        },
+        "fr": {
+          "label": "Loup-Garou Discord & Zoom",
+          "h1": "Jouez au Loup-Garou en Ligne sur Discord & Zoom avec Vrais Amis ou Bots IA",
+          "meta_desc": "Animez une partie de Loup-Garou en ligne sur Discord ou Zoom sans bot compliqué. Maitre du jeu vocal IA, cartes secrètes, bots de comblage. 100% gratuit.",
+          "landing_path": "/fr/jeux/jouer-loup-garou-discord-visio-navigateur/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/jouer-loup-garou-discord-visio-navigateur/",
+          "blog_title": "Le Guide Ultime pour Organiser une Soirée Loup-Garou sur Discord ou Zoom",
+          "blog_desc": "Guide complet pour organiser une partie de Loup-Garou en ligne sur Discord ou Zoom. Maître du jeu vocal IA, gestion des rôles et bots intelligents inclus.",
+          "blog_path": "/fr/blog/loup-garou-discord-zoom-amis/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/loup-garou-discord-zoom-amis/"
+        },
+        "es": {
+          "label": "Hombre Lobo Discord",
+          "h1": "Juega al Hombre Lobo en Discord y Zoom sin Complicaciones",
+          "meta_desc": "Organiza partidas del Hombre Lobo online para Discord o Zoom sin bots ni registros. Narrador con voz de IA, salas de vídeo y bots para rellenar huecos.",
+          "landing_path": "/es/juegos/jugar-hombre-lobo-discord-videollamada/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/jugar-hombre-lobo-discord-videollamada/",
+          "blog_title": "Guía Completa para Organizar el Hombre Lobo en Discord y Zoom",
+          "blog_desc": "Aprende a organizar partidas del Hombre Lobo online en Discord y Zoom sin bots ni descargas. Guía de roles, tiempos por turno y modos express con IA.",
+          "blog_path": "/es/blog/hombre-lobo-online-discord-zoom/",
+          "blog_url": "https://www.playwhoops.com/es/blog/hombre-lobo-online-discord-zoom/"
+        },
+        "zh": {
+          "label": "Discord 线上狼人杀",
+          "h1": "Discord 与 Zoom 玩家的零门槛线上狼人杀派对",
+          "meta_desc": "想在Discord、Zoom或Twitch开狼人杀派对？无需复杂的Bot指令或有人牺牲当法官！Whoops!狼人之夜提供全自动AI语音主持、内置摄像头支持与智能AI替补。一键生成链接即可在手机或电脑浏览器直接开局，支持标准与一夜狼模式，立即免费体验！",
+          "landing_path": "/zh/games/discord-shipin-zaixian-langrensha/",
+          "landing_url": "https://www.playwhoops.com/zh/games/discord-shipin-zaixian-langrensha/",
+          "blog_title": "Discord 与 Zoom 线上狼人杀终极组局指南：零机器人、全自动主持的无痛方案",
+          "blog_desc": "如何在 Discord 或 Zoom 开一场无门槛的线上狼人杀派对？本文分享不用设置机器人、全自动 AI 法官主持的组局方案，包含最佳人数配置与发言计时技巧。",
+          "blog_path": "/zh/blog/discord-zoom-online-werewolf-party-guide/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/discord-zoom-online-werewolf-party-guide/"
+        }
+      }
     }
   ],
-  "last_run_date": "2026-12-30"
+  "last_run_date": "2026-12-31"
 }

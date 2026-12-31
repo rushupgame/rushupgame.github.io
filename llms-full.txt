@@ -1,7 +1,7 @@
 # Whoops! & The Night of the Wolves — Complete Knowledge Corpus (llms-full.txt)
 
 > Canonical Domain: https://www.playwhoops.com/
-> Last Updated: 2026-12-30
+> Last Updated: 2026-12-31
 > Publisher: Whoops! S.A.S
 > Supported Languages: English (`en` at `/`), Français (`fr` at `/fr/`), Español (`es` at `/es/`), 简体中文 (`zh` at `/zh/`)
 
@@ -67,6 +67,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 | Kids Mode | Family Mode (Cuddly Toys) | Mode Famille (Doudous) | Modo Familiar (Peluches) | 亲子家庭温和模式（毛绒玩具） |
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
+
+### [EN • Blog Playbook] How to Host Flawless Online Werewolf Nights on Discord and Zoom
+- **URL**: https://www.playwhoops.com/blog/host-online-werewolf-discord-zoom-guide/
+- **Key Takeaway**: Running Werewolf online fails when clunky bot commands or manual spreadsheet moderation slow down momentum. By combining your preferred voice channel with an automated browser host like Whoops!, you eliminate moderator burnout, resolve night actions instantly, and scale from 4 to 16 players with zero installs.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 4-5 Players (Late Night Discord) | One Night Werewolf mode: 1 Wolf, 1 Seer, 1 Thief, 2 Villagers (35s timer) | Run rapid-fire 5-minute rounds where role swaps create intense, low-stakes bluffing debates. |
+| 6-8 Players (Standard Casual Circle) | Standard Mode: 2 Wolves, 1 Seer, 1 Witch, balance Villagers (60s timer) | Instruct the Witch to preserve their healing potion for night two to counter early village panic. |
+| 9-12 Players (Server Community Night) | Standard Mode: 3 Wolves, 1 Seer, 1 Witch, 1 Hunter, 1 Cupid (60s timer) | Enforce a structured speech order for the first round before opening the floor to free debate. |
+| 13-16 Players (Twitch Stream / Large Voice Call) | Standard Mode: 4 Wolves, Full Special Roles + Smart AI Fill (45s endgame timer) | Use AI bots to replace any player who disconnects so the lobby never pauses mid-match. |
+
+- **Q: Can we run this if some players are on smartphones and others are on PC?**
+  A: Yes. Whoops! operates identically in any mobile or desktop web browser. Mobile participants can stay in Discord voice chat in the background while interacting with their role and voting screens via Safari or Chrome.
+- **Q: How does the synthetic voice narrator interact with Discord?**
+  A: The browser plays clear audio cues and narration for each night and day transition. One player can either pipe their system audio through a virtual microphone or everyone can simply listen through their own connected browser window in sync.
+- **Q: What is the best way to handle eliminated players in an online call?**
+  A: Server moderators should either mute eliminated ghosts in Discord or establish a strict rule that deceased players must remain silent until the match concludes. They can continue following the live board state in their browser.
 
 ### [EN • Blog Playbook] The Complete Guide to Browser Social Deduction Games: Werewolf, AI Bots & Room Setup
 - **URL**: https://www.playwhoops.com/blog/best-browser-social-deduction-werewolf-guide/
@@ -355,6 +373,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Play Werewolf Online with Friends on Discord & Zoom
+- **URL**: https://www.playwhoops.com/games/play-werewolf-on-discord-or-browser-video/
+- **Key Takeaway**: Tired of configuring buggy Discord bots, managing private DM channels, or forcing a friend to sit out as moderator? The Night of the Wolves delivers a seamless browser-based Werewolf experience designed specifically for online friend groups, Discord servers, and streaming communities. With an automated voice narrator and smart AI fill, you can launch a 4 to 16-player game in seconds right from your browser.
+- **Quick Steps**: Open the lobby in your browser and select The Night of the Wolves mode with your preferred role set. → Share the instant room link in your Discord server, Zoom chat, or Twitch broadcast with zero downloads required. → Fill any missing player slots with adaptive AI bots so your match launches instantly without awkward waiting. → Let the synthetic voice narrator automate night actions and timers while you debate, bluff, and vote over voice chat.
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Setup time & barrier to entry | ✅ Instant 5-second launch via web link with zero accounts or server bot installations | Requires admin permissions, complex prefix/slash commands, and member DM permissions |
+| Game master duty | ✅ Synthetic voice narrator moderates with background audio so everyone plays | A human host must sit out in silence taking manual notes for 45 minutes |
+| Roster flexibility | ✅ Intelligent AI bots seamlessly plug odd player gaps from 1 to 16 seats | Games stall or break completely if your player count drops below 7 participants |
+| Device compatibility | ✅ Runs natively in any mobile or desktop browser without lag or app store installs | Heavy 500MB desktop client installs or ad-riddled mobile apps with popups |
+
+- **Q: How do we integrate Whoops! Werewolf into our Discord voice channel?**
+  A: Keep your group in your existing Discord voice channel for daytime discussions, then create a room at playwhoops.com and paste the room URL into your text chat. Players click the link on phone or PC to manage their secret roles, night targets, and votes while continuing to talk freely on Discord.
+- **Q: Does anyone need to install an app or create an account to play?**
+  A: No. The Night of the Wolves runs entirely in standard web browsers on iOS, Android, macOS, and Windows. Nobody needs to download software, link Discord credentials, or sign up for an account.
+- **Q: What happens if someone leaves or we have an odd number of players?**
+  A: You can add adaptive AI bots with a single click. The bots participate in daytime debates, formulate bluffs, and cast votes, allowing you to run balanced sessions from 1 to 16 seats regardless of last-minute dropouts.
+- **Q: Can I stream Night of the Wolves on Twitch or YouTube without spoiling roles?**
+  A: Yes. Players view their secret role cards privately on their personal mobile devices or a secondary browser window, while the main screen can display public village status, debate timers, and the automated narrator.
 
 ### [EN • Game Mode] Play Free Social Deduction & Hidden-Role Games in Your Browser
 - **URL**: https://www.playwhoops.com/games/best-social-deduction-games-online-free/
@@ -692,6 +731,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Le Guide Ultime pour Organiser une Soirée Loup-Garou sur Discord ou Zoom
+- **URL**: https://www.playwhoops.com/fr/blog/loup-garou-discord-zoom-amis/
+- **Key Takeaway**: Organiser un Loup-Garou en ligne sur Discord ou Zoom ne nécessite plus d'installer des bots capricieux ni de sacrifier un joueur en Maître du Jeu. Grâce à la plateforme gratuite Whoops!, hébergez des parties fluides de 1 à 16 joueurs directement en navigateur. Un narrateur vocal IA gère la nuit pendant que vos amis débattent de vive voix sans aucune publicité.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| Micro-groupe (4-5 joueurs) | 1 Loup, 1 Voyante, 1 Sorcière + 2 Bots IA (Minuteur : 45s) | Activez les Bots IA pour completer la table et offrir une vraie capacité de bluff aux Loups. |
+| Groupe standard (6-9 joueurs) | 2 Loups, 1 Voyante, 1 Sorcière, 1 Chasseur, 1 Cupidon | Coupez les micros pendant la phase nocturne pour que le son du clavier ne trahisse aucun rôle. |
+| Grand salon Discord (10-16 joueurs) | 3 Loups, Voyante, Sorcière, Ancien, Petite Fille, Voleur, Ange | Fixez le temps de débat à 60 secondes pour forcer des prises de parole concises et énergiques. |
+| Pause rapide ou Échauffement | Mode 'Une Nuit d'un Coup' (One Night) avec 5-min chrono | Idéal pour enchaîner 5 parties à la suite sans élimination précoce des joueurs. |
+
+- **Q: Peut-on jouer au Loup-Garou sur Discord sans couper le canal vocal ?**
+  A: Oui, mais il est recommandé de demander aux joueurs de couper leur micro (Mute) pendant la nuit pour ne pas faire entendre le bruit de leurs clics. Le Maître du Jeu synthétique de Whoops! annonce clairement quand rallumer les micros pour le débat matinal.
+- **Q: Qui contrôle la distribution des cartes lors d'une partie en ligne ?**
+  A: La distribution est entièrement gérée et cryptée par l'algorithme de Whoops!. Chaque joueur voit son propre rôle apparaître secrètement sur l'écran de son téléphone ou de son ordinateur sans que l'hôte de la partie ne connaisse les identités.
+- **Q: Est-il possible d'inclure des joueurs mobiles et PC dans la même partie ?**
+  A: Tout à fait. Whoops! est entièrement responsive. Un ami peut être sur PC avec Discord ouvert d'un côté, et un autre peut jouer depuis son smartphone sur le réseau 4G/5G sans aucune différence d'affichage.
+
 ### [FR • Blog Playbook] Le Guide Ultime des Jeux de Déduction Sociale et Loup-Garou sur Navigateur
 - **URL**: https://www.playwhoops.com/fr/blog/jeux-deduction-sociale-loup-garou-navigateur/
 - **Key Takeaway**: Les jeux de déduction sociale sur navigateur comme La Nuit des Loups par Whoops! offrent l'expérience ultime de bluff sans contrainte. Grâce au Maître du Jeu vocal, aux bots IA configurables de 1 à 16 joueurs et aux modes rapides, organisez des parties fluides et captivantes en ligne ou en local sans inscription ni publicité.
@@ -997,6 +1054,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Jouez au Loup-Garou en Ligne sur Discord & Zoom avec Vrais Amis ou Bots IA
+- **URL**: https://www.playwhoops.com/fr/jeux/jouer-loup-garou-discord-visio-navigateur/
+- **Key Takeaway**: Organiser une soirée Loup-Garou à distance sur Discord ou Zoom devenait un cauchemar logistique : installer des bots textuels capricieux, forcer un joueur à faire le MJ au lieu de jouer, ou subir des absences de dernière minute. Avec La Nuit des Loups sur Whoops!, tout se lance en un clic. Chaque joueur ouvre le lien sur son navigateur web, un Maître du Jeu audio synthétique anime la nuit, et des bots IA intelligents complètent vos tables de 1 à 16 joueurs sans aucun téléchargement ni inscription.
+- **Quick Steps**: Créez une salle virtuelle sur Whoops! en un clic et copiez le lien d'invitation secret sans aucune inscription. → Partagez le lien dans votre salon textuel Discord ou la discussion Zoom pour que chaque ami rejoigne depuis son mobile ou PC. → Laissez le Maître du Jeu vocal IA distribuer les rôles secrets et narrer la tombée de la nuit avec des ambiances sonores immersives. → Débattez de vive voix dans votre canal vocal Discord ou via nos caméras intégrées puis votez directement sur l'écran pour éliminer les loups.
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Installation & Préparation | ✅ Instantané en navigateur web (0 bot, 0 téléchargement, 0 inscription) | Configuration de bots Discord complexes, commandes textuelles rigides ou recherche des cartes physiques |
+| Maître du Jeu | ✅ Narrateur vocal IA immersif avec effets sonores : tout le monde joue ! | Un joueur doit se sacrifier pour animer sans pouvoir participer au jeu |
+| Gestion des Absents | ✅ Bots IA autonomes qui comblent les sièges manquants de 1 à 16 joueurs | Partie annulée ou déséquilibrée si des amis se décommandent au dernier moment |
+| Publicité & Interruption | ✅ 100% gratuit et sans aucune publicité intempestive en pleine nuit | Bannières invasives sur applications mobiles ou abonnements payants requis |
+
+- **Q: Faut-il installer un bot Discord pour jouer au Loup-Garou sur Whoops! ?**
+  A: Non, aucun bot ni plugin n'est requis. Whoops! fonctionne entièrement dans le navigateur web. Il suffit de partager le lien d'invitation de la partie dans votre salon Discord pour que vos amis ouvrent la salle directement sur leur smartphone ou leur ordinateur.
+- **Q: Comment le Loup-Garou Whoops! s'intègre-t-il avec Zoom ou Discord ?**
+  A: Pendant que vous gardez votre canal vocal Discord ou votre appel vidéo Zoom ouvert pour discuter et observer les visages, chaque participant interagit avec ses cartes secrètes et ses votes sur la page web Whoops!. Si vous le souhaitez, Whoops! intègre aussi ses propres caméras vidéo.
+- **Q: Tout le monde peut-il jouer sans qu'un ami fasse le Maître du Jeu ?**
+  A: Absolument. La Nuit des Loups intègre un Maître du Jeu à synthèse vocale (voix masculine ou féminine) qui annonce le coucher du soleil, appelle chaque rôle secret à tour de rôle et orchestre les votes matinaux avec un fond sonore captivant.
+- **Q: Combien de joueurs peuvent rejoindre une partie en ligne ?**
+  A: Les parties accueillent de 1 à 16 participants. Si votre groupe est restreint (ex. 4 personnes sur Discord), vous pouvez ajouter nos Bots IA pour combler la table et profiter d'une expérience de déduction sociale palpitante.
 
 ### [FR • Game Mode] Meilleurs Jeux de Déduction Sociale et Loup-Garou sur Navigateur
 - **URL**: https://www.playwhoops.com/fr/jeux/meilleurs-jeux-deduction-sociale-bluff/
@@ -1334,6 +1412,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
+### [ES • Blog Playbook] Guía Completa para Organizar el Hombre Lobo en Discord y Zoom
+- **URL**: https://www.playwhoops.com/es/blog/hombre-lobo-online-discord-zoom/
+- **Key Takeaway**: Organizar partidas online de La Noche de los Lobos para grupos de Discord o Zoom es muy sencillo con Whoops!. Gracias al narrador automático por voz de IA y a los bots interactivos, puedes jugar sin necesidad de moderadores humanos ni bots de comandos complejos, garantizando partidas fluidas de 4 a 16 personas sin descargas ni registros.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 4 - 5 Jugadores (Grupo Pequeño) | Modo Una Sola Noche + 2 Bots IA + Vidente y Ladrona | Utiliza el modo express para partidas de 5 minutos sin eliminaciones largas. |
+| 6 - 9 Jugadores (Comunidad de Discord) | Modo Estándar + 2 Lobos + Vidente + Bruja (Timer: 60s) | Fija el temporizador en 60 segundos para mantener un debate dinámico por voz. |
+| 10 - 16 Jugadores (Quedada o Stream) | Modo Estándar + 3 Lobos + Cazador + Cupido + Bruja (Timer: 90s) | El rol de Cupido crea alianzas cruzadas que generan desenlaces impredecibles. |
+| Familia o Niños en línea | Modo Familiar + Peluches Astutos + Mago (Sin eliminación) | Sustituye la eliminación por el rincón de pensar para una experiencia ligera y divertida. |
+
+- **Q: ¿Es necesario que todos los jugadores estén en la misma llamada de Discord?**
+  A: Sí, es recomendable estar en la misma llamada de voz de Discord o Zoom para debatir durante el día. Sin embargo, el juego en sí se gestiona íntegramente desde la web de Whoops!, donde cada persona ve sus cartas y realiza sus acciones en secreto.
+- **Q: ¿Cómo evita Whoops! que los jugadores escuchen los clics de la noche?**
+  A: Whoops! utiliza una interfaz táctil silenciosa y reproduce audio ambiental de noche con narrador de voz sintética. Esto enmascara cualquier sonido o interacción en los dispositivos, garantizando el secretismo total de las acciones de los lobos y los roles especiales.
+- **Q: ¿Se pueden personalizar los nombres de los jugadores en la partida?**
+  A: Por supuesto. Al unirse a la sala web mediante el enlace compartido, cada participante puede introducir su apodo de Discord o nombre habitual. Así el narrador con voz de IA nombrará directamente a los jugadores durante las votaciones y alertas.
+
 ### [ES • Blog Playbook] Guía Definitiva de Juegos de Deducción Social en Navegador
 - **URL**: https://www.playwhoops.com/es/blog/juegos-deduccion-social-navegador-gratis/
 - **Key Takeaway**: Los juegos de deducción social y roles ocultos como La Noche de los Lobos permiten disfrutar de intriga y engaño sin necesidad de descargas ni narradores humanos. Mediante tecnología de voz sintética y bots impulsados por inteligencia artificial, cualquier grupo de 1 a 16 jugadores puede organizar partidas dinámicas tanto en persona como a distancia en cualquier dispositivo.
@@ -1639,6 +1735,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] Juega al Hombre Lobo en Discord y Zoom sin Complicaciones
+- **URL**: https://www.playwhoops.com/es/juegos/jugar-hombre-lobo-discord-videollamada/
+- **Key Takeaway**: Organizar una partida del Hombre Lobo en Discord o Zoom ya no requiere instalar bots complejos ni que un jugador se sacrifique como narrador. Con La Noche de los Lobos en Whoops!, creas una sala web interactiva en segundos con enlace directo, narración por voz sintética y cámaras integradas. Si faltan participantes, la IA completa la mesa para jugar de 1 a 16 personas sin interrupciones.
+- **Quick Steps**: Crea una sala online en Whoops! y comparte el enlace directo en tu servidor de Discord o grupo de Zoom. → Elige entre el modo Tradicional, Una Sola Noche o Modo Familiar y añade bots IA si necesitas completar jugadores. → Inicia la partida para que el Narrador de IA dirija los turnos nocturnos y las fases de votación automáticamente. → Debate en directo por videollamada o chat de voz hasta expulsar a los lobos o dominar la aldea.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Configuración inicial | ✅ Creación de sala en 1 clic mediante enlace web, sin configurar permisos ni comandos de bot en Discord. | Requiere instalar bots de texto, configurar canales privados de voz o moderar manualmente. |
+| Moderador de juego | ✅ Narrador automático con voz sintética e IA para que todos los participantes jueguen activamente. | Un jugador debe actuar como narrador y quedarse fuera de la experiencia de juego. |
+| Jugadores incompletos | ✅ IA inteligente que rellena plazas vacías de 1 a 16 jugadores adaptando los roles automáticamente. | Partidas canceladas o aburridas si no se alcanza el número mínimo de 6 a 8 personas. |
+| Experiencia audiovisual | ✅ Audio inmersivo nocturno, interfaz visual de cartas y vídeo integrado sin publicidad intermitente. | Textos planos en chat de Discord o aplicaciones móviles plagadas de anuncios invasivos. |
+
+- **Q: ¿Cómo jugar al Hombre Lobo en Discord usando Whoops!?**
+  A: Es muy fácil. El anfitrión crea una partida en Whoops! desde su navegador web y comparte el enlace en la llamada o canal de Discord. Todos se unen al instante desde móvil o PC. La app se encarga de repartir los roles en pantalla y el narrador por voz de IA guía las noches mientras vosotros habláis por el canal de voz.
+- **Q: ¿Se necesita instalar algún bot de Discord o programa adicional?**
+  A: No, no necesitas instalar ningún bot de Discord ni descargar aplicaciones. Whoops! funciona 100% en el navegador web (Chrome, Safari, Firefox o Edge). Simplemente entras a la web, creas la sala y compartes la URL con los participantes.
+- **Q: ¿Puedo jugar al Hombre Lobo online si solo somos 3 o 4 amigos?**
+  A: Sí, Whoops! incluye bots con IA inteligente que pueden rellenar las plazas vacías de 1 a 16 jugadores. Además, puedes seleccionar el modo 'Una Sola Noche', diseñado especialmente para grupos pequeños con partidas rápidas y llenas de faroles.
+- **Q: ¿Cómo funciona el narrador con voz sintética durante la partida?**
+  A: El narrador de IA lee en voz alta las instrucciones de la noche, pidiendo a la Vidente, la Bruja o los Lobos que ejecuten sus acciones en secreto a través de sus pantallas. Así, nadie necesita quedarse fuera de la partida para hacer de moderador.
 
 ### [ES • Game Mode] Los Mejores Juegos de Deducción Social Gratis para Navegador
 - **URL**: https://www.playwhoops.com/es/juegos/mejores-juegos-deduccion-social-bluff/
@@ -1976,6 +2093,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] Discord 与 Zoom 线上狼人杀终极组局指南：零机器人、全自动主持的无痛方案
+- **URL**: https://www.playwhoops.com/zh/blog/discord-zoom-online-werewolf-party-guide/
+- **Key Takeaway**: 想要在 Discord 频道或 Zoom 聚会中快速开启线上狼人杀，传统方法往往面临法官难找、Bot 设置繁琐、人数凑不齐等痛点。采用 Whoops!《狼人之夜》网页版，只需分享一个房间链接，即可靠 AI 语音法官全自动主持，配合 AI 智能补位与自定义发言计时（建议 45-60 秒），实现零下载、零广告的流畅远程对局。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 4-5 人午休/工作破冰 | 一夜狼人杀 (One Night Mode) + 45秒计时 | 无须淘汰机制，5分钟快速轮转，特别适合 Slack/Discord 团队放松。 |
+| 6-8 人好友 Discord 语音局 | 标准狼人杀 + 2名智能 AI 补位 + 女巫/预言家 | 开启 AI 补位让板子更丰富，防止局势太早被看穿。 |
+| 10-14 人大型社群/Twitch 水友赛 | 标准狼人杀 + 丘比特/猎人/盗贼 + 60秒计时 | 开启全自动 AI 语音法官播报，主讲人可专注转播与点评比赛。 |
+| 带小孩的家庭 Zoom 联欢 | 亲子儿童狼人杀模式 (Family Mode) | 小狼人藏玩具、魔术师调配药水，无暗黑消除，气氛温馨欢乐。 |
+
+- **Q: 在 Discord 语音频道里使用 AI 语音法官，声音能被所有人听到吗？**
+  A: 能。谁在手机或电脑浏览器中开启了游戏房间，谁的设备就会播放系统的 AI 法官语音。你只需将其中一位玩家的浏览器声音通过 Discord 的‘屏幕/音频共享’功能播报到语音频道，或者各自开启设备音量，就能同步听到天黑闭眼提示。
+- **Q: 如果游戏途中有人因网络抖动断线，会影响局势吗？**
+  A: 不会。Whoops! 支持断线重连机制。即便玩家掉线，只要重新点击原房间链接即可快速恢复身份与游戏进度。若玩家彻底离线，主机亦可一键替换为智能 AI Bots 托管，确保对局不瘫痪。
+- **Q: 线上狼人杀的智能 AI 机器人会不会很蠢或者暴露狼人？**
+  A: 完全不会。Whoops! 的 Smart AI Bots 经过深度强化学习训练，具有高度拟真的对局思维。AI 狼人懂得悍跳预言家、制造逻辑陷阱与跟票；AI 平民也会根据前位玩家的发言进行逻辑推理与质疑，体验极其接近真实高玩。
+
 ### [ZH • Blog Playbook] 网页端身份推理游戏全指南：从在线狼人杀规则配置到高胜率博弈实战
 - **URL**: https://www.playwhoops.com/zh/blog/browser-social-deduction-games-werewolf-guide/
 - **Key Takeaway**: 网页身份推理游戏（如在线狼人杀、黑手党与隐藏身份博弈）的核心在于平衡信息不对称与发言节奏。通过Whoops!平台的AI语音法官自动主持与Smart AI机器人补位，玩家无需下载APP即可体验4至16人的标准局、5分钟单夜速战或亲子童话模式。合理设置45s-60s发言计时与角色板子，能显著提升推理对抗的沉浸感与胜利概率。
@@ -2281,6 +2416,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] Discord 与 Zoom 玩家的零门槛线上狼人杀派对
+- **URL**: https://www.playwhoops.com/zh/games/discord-shipin-zaixian-langrensha/
+- **Key Takeaway**: 还在为Discord社群或Zoom好友聚会折腾复杂的机器人指令，或者被迫让朋友放弃游戏当法官吗？Whoops!《狼人之夜》为你提供无需下载、无需注册的网页版线上狼人杀。游戏自带全自动合成语音法官与音效，全员皆可参与身份推演；支持1-16人自由开局与智能AI补位，让远程游戏夜告别繁琐设置！
+- **Quick Steps**: 点击‘狼人之夜 onlinegame’进入网页，选择标准模式、一夜狼或儿童亲子模式并设定人数。 → 将生成的专属游戏房间链接发送至 Discord 文本频道、Zoom 聊天框或微信群。 → 玩家点击链接即可在浏览器中开启视频/音频进入房间，无须安装插件或注册账号。 → AI 语音法官自动播报天黑闭眼与夜间顺序，全员参与实时语音发言推演，投票揭晓胜负！
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 主持与法官 | ✅ 全自动 AI 语音主持，男女声可选，无人需要放弃游戏做裁判 | 需安排一名玩家做固定法官，或者受限于僵硬的文本 Bot 指令 |
+| 跨终端与安装 | ✅ 网页开即玩，手机与电脑浏览器通用，一键链接加入 | 需要下载几百MB的客户端，或强制要求注册复杂第三方账号 |
+| 缺人补位机制 | ✅ 内置高智商 AI Bots，1至16人均可灵活补满空位开启狼人杀 | 三缺一就无法开局，容易出现有人挂机或退房导致整局崩盘 |
+| 广告与使用成本 | ✅ 100% 免费无广告弹窗，UI 干净清爽，不打断社交发言体验 | 大量充值弹窗、体力限制与插播视频广告，严重影响玩游戏心情 |
+
+- **Q: 在 Discord 或 Zoom 上打狼人杀，为什么推荐使用 Whoops! 而不是传统 Bot？**
+  A: 传统 Discord 机器人往往需要服务器管理员配置复杂的文本命令，且夜间流程容易因为指令输入错误而中断。Whoops! 无需任何配置，主持人生成链接后发送至 Discord，所有玩家在网页端可视化操作，搭配 AI 语音主持与音效，不仅体验直观，还无需任何玩家牺牲游戏参与度当法官。
+- **Q: 我的朋友在不同设备（iPhone/安卓/Mac/PC）上能一起玩吗？**
+  A: 完全可以。Whoops! 是跨平台的 Web 原生应用，只需任何主流浏览器（如 Safari、Chrome、Edge）即可流畅运行。无需安装 App 或注册，移动端与 PC 端玩家可在同一个房间内同步对局。
+- **Q: 如果 Discord 频道里人数不够（如只有 4-5 个人），还能开狼人杀吗？**
+  A: 当然可以。你可以选择‘一夜狼人杀’（One Night Werewolf）高快节奏模式，或者在标准狼人杀模式中加入智能 AI 补位机器人（Smart AI Bots）。AI 具有真实的辩论、伪装与投票逻辑，能帮你轻松凑齐 8-12 人局。
+- **Q: 在 Zoom 或 Discord 开启视频的情况下，界面是否会泄露身份信息？**
+  A: 不会。Whoops! 拥有完善的私密保护界面。在夜间闭眼阶段或身份发放环节，每个玩家手机/电脑屏幕上仅展示自己专属的身份牌与暗夜操作按钮。即便你开启了 Zoom 摄像头，只要不把屏幕共享出来，其他玩家绝无法偷看你的身份。
 
 ### [ZH • Game Mode] 免下载免费网页身份推理游戏：在线狼人杀与阵营博弈派对
 - **URL**: https://www.playwhoops.com/zh/games/shejiao-tuili-qipian-wangye-youxi/
