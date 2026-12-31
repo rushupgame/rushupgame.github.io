@@ -68,6 +68,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
 
+### [EN • Blog Playbook] Master Werewolf Strategy: Advanced Tactics for Every Role
+- **URL**: https://www.playwhoops.com/blog/werewolf-bluff-strategy-guide/
+- **Key Takeaway**: Winning social deduction games like Werewolf hinges on information control, deliberate potion discipline, and subtle voting analysis. By timing Seer claims, managing Witch potions wisely, baiting as the Hunter, and analyzing bandwagons, you convert chaos into systematic victories. Whoops! lets you hone these strategies instantly through automated Voice GM narration and responsive AI bots.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 6-8 Players (Fast Match) | Standard Mode with 2 Wolves, Seer, Witch, and Villagers. Set discussion timer to 45 seconds. | Save Witch life potion for Night One if player count is under 7 to prevent fast wolf numerical parity. |
+| 9-12 Players (Balanced Competitive) | Standard Mode with 3 Wolves, Seer, Witch, Hunter, and Cupid. | Seer should wait until Day Two or Three before revealing to secure multiple clear inspections. |
+| Solo or Small Group (Practice) | AI Bot Fill Mode (1-5 humans + AI bots) with full Voice GM narrator. | Use AI bot games to experiment with aggressive wolf counter-claims and Hunter baiting. |
+| 5-Minute Quick Rounds | One Night Werewolf Mode (5-min single night bluff, zero player elimination). | Focus entirely on initial role claims and last-minute voting bandwagons. |
+
+- **Q: What should the Hunter do if executed during the day vote?**
+  A: If executed by public vote, the Hunter must immediately choose a player to shoot. Base your shot on clear vote tracking and suspicious bandwagoning, aiming for players who actively led the push against you without solid evidence.
+- **Q: How do you counter a fake Seer claim by a Werewolf?**
+  A: Counter a fake Seer by comparing their claimed inspections against past voting records. A wolf Seer often claims innocent on their wolf partners or claims confirmed dead players were evil, creating logical contradictions you can point out to the room.
+- **Q: How does Whoops! handle narration and AI players?**
+  A: Whoops! features an automated Voice GM narrator that guides night and day phases with custom audio, requiring zero human moderators. Smart AI bots step in to fill open seats, casting votes and arguing naturally in chat.
+
 ### [EN • Blog Playbook] How to Host Flawless Online Werewolf Nights on Discord and Zoom
 - **URL**: https://www.playwhoops.com/blog/host-online-werewolf-discord-zoom-guide/
 - **Key Takeaway**: Running Werewolf online fails when clunky bot commands or manual spreadsheet moderation slow down momentum. By combining your preferred voice channel with an automated browser host like Whoops!, you eliminate moderator burnout, resolve night actions instantly, and scale from 4 to 16 players with zero installs.
@@ -373,6 +391,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Ultimate Werewolf Bluff Strategy & Role Guide
+- **URL**: https://www.playwhoops.com/games/werewolf-strategy-how-to-bluff-and-win/
+- **Key Takeaway**: Winning at Werewolf requires more than luck; it demands precise timing, sharp social analysis, and flawless role execution. Whether you are holding out on revealing yourself as the Seer, conserving the Witch's life potion for high-stakes rounds, or baiting night attacks as the Hunter, mastering these core tactics will elevate your gameplay. Experience automated voice narration and smart AI practice games instantly on Whoops! without downloads.
+- **Quick Steps**: Step 1: Open your web browser on phone, tablet, or desktop and select Night of the Wolves. → Step 2: Join a local pass-and-play room or an online video room with automatic Voice GM narration. → Step 3: Apply tactical role timing—manage Seer reveals, Witch potions, and vote tracking. → Step 4: Outvote the wolves or eliminate the village to claim victory in short, intense rounds.
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Moderation | ✅ Automated Voice GM narrator allows 100% of players to play active secret roles | One player must sit out every game to act as manual moderator |
+| Player Count Flexibility | ✅ AI Bots seamlessly fill empty seats from 1 to 16 players without delay | Requires exactly 8+ physical players present or the game balance breaks |
+| Setup & Downloads | ✅ Instant free browser link with zero ads, zero accounts, and zero app installs | Heavy ad popups, forced account creation, or expensive physical card boxes |
+| Fast Game Variants | ✅ Includes 5-minute One Night mode and gentle Family Mode alongside Standard rules | Limited to classic slow elimination rules that leave dead players waiting |
+
+- **Q: When is the best time for the Seer to reveal their identity?**
+  A: The Seer should usually wait until gathering two clear player inspections unless an innocent villager is about to be incorrectly executed on Day One. Announcing findings too early makes the Seer an immediate night target for wolves before maximizing information output.
+- **Q: Should the Witch use their life potion on Night One?**
+  A: Holding the life potion past Night One is generally optimal because saving high-value target roles like the Seer later yields far greater tactical value. However, in small 6 to 8 player games, saving the Night One target guarantees an extra day vote.
+- **Q: How can the Hunter use mind games effectively?**
+  A: The Hunter can act subtly evasive or invite wolf scrutiny without looking blatantly anti-village. If wolves target the Hunter at night, the Hunter gets a guaranteed revenge shot against a prime wolf suspect during daytime.
+- **Q: What voting patterns reveal secret Werewolves?**
+  A: Wolves often exhibit late voting bandwagons, voting together to rescue a threatened teammate, or split voting to avoid consensus. Tracking who shifts votes in the final seconds consistently uncovers wolf collusion.
 
 ### [EN • Game Mode] Play Werewolf Online with Friends on Discord & Zoom
 - **URL**: https://www.playwhoops.com/games/play-werewolf-on-discord-or-browser-video/
@@ -731,6 +770,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Guide Ultime de Stratégie et Bluff au Loup-Garou
+- **URL**: https://www.playwhoops.com/fr/blog/guide-strategie-loup-garou-bluff/
+- **Key Takeaway**: Pour maximiser vos chances de victoire à La Nuit des Loups, la clé réside dans la discipline de vos rôles et l'analyse comportementale. La Voyante doit temporiser ses révélations, la Sorcière préserver ses potions et les villageois traquer les anomalies de vote. En maîtrisant le bluff et la communication non-verbale sur Whoops!, chaque camp augmente drastiquement son taux de victoire.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| 4-5 joueurs (Comité restreint) | Mode Une Nuit (1 Voyante, 1 Loup, 1 Voleur, 2 Villageois) - Timer 45s | Analyse immédiate requise : le bluff doit être rapide car chaque parole pèse très lourd. |
+| 6-9 joueurs (Table classique) | Standard (1 Voyante, 1 Sorcière, 2 Loups, 1 Chasseur, Villageois) - Timer 60s | La Voyante doit attendre le tour 2 pour se révéler. La Sorcière économise sa potion de soin. |
+| 10-16 joueurs (Grande soirée) | Standard + VIP Webcam (Voyante, Sorcière, Chasseur, Cupidon, 3-4 Loups) - Timer 60s | Observez le langage corporel sur les webcams et repérez les coalitions de vote de la meute. |
+| Enfant & Famille (Tous âges) | Mode Famille (Loup Doudou, Magicien, Coin des peluches) - Timer sans stress | Mettez l'accent sur l'écoute active et la déduction bienveillante sans élimination définitive. |
+
+- **Q: Comment réussir un bluff parfait quand on est Loup-Garou ?**
+  A: Pour réussir un bluff en tant que Loup-Garou, adoptez le comportement d'un innocent désireux de trouver la vérité. Ne cherchez pas à trop vous justifier spontanément. Posez des questions aux autres joueurs et rejoignez des votes crédibles sans être le premier à déclencher une accusation injustifiée.
+- **Q: Faut-il toujours sauver la première victime avec la Sorcière ?**
+  A: Non, sauvez la victime du premier tour uniquement si vous avez un indice fort qu'il s'agit d'un rôle clé ou si vous jouez en petit comité. Dans une grande table, conserver la potion de vie pour le second ou troisième tour permet de protéger une Voyante identifiée et de renverser le jeu.
+- **Q: Pourquoi utiliser des bots IA pour s'entraîner au Loup-Garou ?**
+  A: Les bots IA de Whoops! appliquent des règles logiques et des comportements de bluff réalistes. S'entraîner contre eux permet de tester différentes stratégies de vote, d'apprendre à garder son calme sous la pression du minuteur et d'analyser froidement les patterns d'accusation sans affect émotionnel.
+
 ### [FR • Blog Playbook] Le Guide Ultime pour Organiser une Soirée Loup-Garou sur Discord ou Zoom
 - **URL**: https://www.playwhoops.com/fr/blog/loup-garou-discord-zoom-amis/
 - **Key Takeaway**: Organiser un Loup-Garou en ligne sur Discord ou Zoom ne nécessite plus d'installer des bots capricieux ni de sacrifier un joueur en Maître du Jeu. Grâce à la plateforme gratuite Whoops!, hébergez des parties fluides de 1 à 16 joueurs directement en navigateur. Un narrateur vocal IA gère la nuit pendant que vos amis débattent de vive voix sans aucune publicité.
@@ -1054,6 +1111,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Guide Stratégique du Loup-Garou : Dominez la Nuit et le Village
+- **URL**: https://www.playwhoops.com/fr/jeux/strategie-loup-garou-bluffer-gagner/
+- **Key Takeaway**: Devenir un joueur redoutable à La Nuit des Loups demande une parfaite maîtrise du bluff et une analyse fine du comportement des villageois. Que vous incarniez la Voyante temporisant ses révélations, la Sorcière gérant méthodiquement ses potions ou un Loup infiltré guidant subtilement les votes, chaque décision compte. Découvrez les tactiques essentielles pour anticiper les attaques, repérer les schémas de vote suspects et mener votre équipe au succès.
+- **Quick Steps**: Ouvrez Whoops! depuis n'importe quel navigateur sur mobile ou PC, sans inscription ni pub. → Rejoignez une table locale sur un téléphone ou lancez une partie en ligne avec webcam intégrée. → Sélectionnez votre mode favori (Standard, Une Nuit ou Mode Famille) avec Maître du Jeu vocal. → Appliquez vos tactiques de bluff, analysez les votes de l'IA et éliminez le camp adverse.
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Gestion du Maître du Jeu | ✅ Synthèse vocale automatique et musique d'ambiance intégrée | Un joueur doit rester assis et ne peut pas participer à la partie |
+| Complétion de la table | ✅ Bots IA intelligents de 1 à 16 joueurs pour tester ses bluffs | Impossible de jouer si le nombre de joueurs présents est insuffisant |
+| Lecture des visages | ✅ Webcams intégrées au navigateur pour repérer le bluff à distance | Jeux vocaux sans vidéo rendant la détection du bluff très difficile |
+| Temps d'installation | ✅ Lancement instantané sur navigateur mobile ou PC sans téléchargement | Cartes physiques à distribuer et règles longues à expliquer aux novices |
+
+- **Q: Quelle est la meilleure stratégie pour la Voyante au Loup-Garou ?**
+  A: La Voyante doit éviter de se dévoiler trop tôt afin de ne pas se faire éliminer par les loups dès la deuxième nuit. La meilleure approche consiste à accumuler silencieusement deux ou trois informations cruciales, puis à guider subtilement les votes du village avant de révéler pleinement son rôle au moment opportun.
+- **Q: Quand la Sorcière doit-elle utiliser sa potion de mort ?**
+  A: La Sorcière devrait idéalement conserver sa potion de mort jusqu'au milieu ou à la fin de la partie. L'utiliser prématurément sans certitude risque d'éliminer un villageois innocent. Attendez qu'un joueur tienne un discours contradictoire ou qu'un vote suspect confirme l'identité d'un loup avant de frapper pendant la nuit.
+- **Q: Comment détecter un Loup-Garou grâce aux schémas de vote ?**
+  A: Observez l'hésitation des joueurs lors du vote du village. Les loups ont tendance soit à se coaliser discrètement à la dernière seconde contre une cible facile, soit à être les premiers à accuser un innocent pour détourner le doute. Suivre l'historique des votes permet d'identifier les paires complices.
+- **Q: Peut-on s'entraîner aux stratégies du Loup-Garou avec des bots IA ?**
+  A: Oui, Whoops! intègre des bots IA intelligents dans La Nuit des Loups. Ils sont capables de débattre, de voter de manière logique et de bluffer. C'est l'outil parfait pour tester différentes stratégies de dissimulation ou pour jouer lorsque vous n'avez pas assez de joueurs sous la main.
 
 ### [FR • Game Mode] Jouez au Loup-Garou en Ligne sur Discord & Zoom avec Vrais Amis ou Bots IA
 - **URL**: https://www.playwhoops.com/fr/jeux/jouer-loup-garou-discord-visio-navigateur/
@@ -1412,6 +1490,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
+### [ES • Blog Playbook] Guía Definitiva de Estrategia y Farol en La Noche de los Lobos
+- **URL**: https://www.playwhoops.com/es/blog/guia-estrategia-farol-hombre-lobo/
+- **Key Takeaway**: Dominar La Noche de los Lobos exige sincronizar la información secreta con el control psicológico del grupo. La Vidente debe dosificar sus descubrimientos, la Bruja reservar su curación para momentos decisivos y los Lobos diversificar sus votos para evitar patrones detectables. En Whoops!, los bots inteligentes y el narrador automatizado permiten poner en práctica estas tácticas en partidas fluidas sin interrupciones.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 4 a 6 Jugadores (Mesa Reducida) | Modo Un Momento Lobo (One Night) + Vidente, Bruja y 1 Bot IA | Limita el tiempo de debate a 45 segundos por turno para maximizar la tensión psicológica. |
+| 7 a 10 Jugadores (Partida Estándar) | Modo Estándar + 2 Lobos, Vidente, Bruja, Cazador y Narrador de Voz | La Vidente debe aguardar a la tercera noche para revelar la información acumulada. |
+| 11 a 16 Jugadores (Gran Evento / Online) | Modo Estándar + 3 Lobos, Cupido, Bruja, Vidente y Vídeo Web | Atento a los votos cruzados; en mesas grandes los lobos suelen dividirse para camuflarse. |
+| Familiares con Niños (Modo Familiar) | Modo Familiar + Peluches Astutos, Mago y Narrador Suave | En lugar de eliminaciones oscuras, los personajes van al rincón a reflexionar suavemente. |
+
+- **Q: ¿Cómo influye el temporizador de discusión en la estrategia de farol?**
+  A: Un temporizador corto de 45 a 60 segundos aumenta la presión sobre los hombres lobo, dificultando que inventen coartadas complejas sobre la marcha. Sin embargo, obliga a los aldeanos a ser sumamente sintéticos al exponer sus deducciones para no perder el turno sin consensuar un voto claro.
+- **Q: ¿Es efectivo que un Lobo acuse a su propio compañero de equipo?**
+  A: Sí, la táctica conocida como distanciamiento o 'bus-bussing' consiste en votar a un lobo cuyo descubrimiento sea inevitable. Al liderar la acusación, el lobo atacante gana la confianza total de la aldea durante el resto de la partida, asegurando una posición inexpugnable en el desenlace final.
+- **Q: ¿Se pueden jugar partidas online con voz y vídeo sin instalar software?**
+  A: En Whoops! puedes crear una sala instantánea y transmitir audio y vídeo directamente desde el navegador de tu móvil o PC. No se requiere instalar descargas ni crear cuentas de usuario, permitiendo que tus amigos se unan escaneando un código QR o usando un enlace.
+
 ### [ES • Blog Playbook] Guía Completa para Organizar el Hombre Lobo en Discord y Zoom
 - **URL**: https://www.playwhoops.com/es/blog/hombre-lobo-online-discord-zoom/
 - **Key Takeaway**: Organizar partidas online de La Noche de los Lobos para grupos de Discord o Zoom es muy sencillo con Whoops!. Gracias al narrador automático por voz de IA y a los bots interactivos, puedes jugar sin necesidad de moderadores humanos ni bots de comandos complejos, garantizando partidas fluidas de 4 a 16 personas sin descargas ni registros.
@@ -1735,6 +1831,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] Estrategias de Farol y Tácticas para Dominar en La Noche de los Lobos
+- **URL**: https://www.playwhoops.com/es/juegos/estrategia-hombre-lobo-como-enganar-ganar/
+- **Key Takeaway**: Ganar en La Noche de los Lobos requiere mucho más que intuición: exige dominar la psicología del farol, la gestión impecable de la información y la lectura de patrones de votación. Ya sea gestionando los tiempos de revelación de la Vidente, reservando la poción de curación de la Bruja o tender trampas como Cazador, cada rol posee un ritmo estratégico único. Aprende a controlar el debate nocturno y diurno sin levantar sospechas.
+- **Quick Steps**: Abre playwhoops.com desde cualquier navegador en móvil o PC sin crear cuenta ni descargar aplicaciones. → Crea una sala pública o privada en La Noche de los Lobos y ajusta los roles según el número de participantes. → Deja que el Narrador por voz sintética guíe la noche mientras usas bots IA o vídeo web en vivo para debatir. → Aplica tus tácticas de farol, analiza el historial de votos y conduce a tu bando hacia la victoria.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Moderador de partida | ✅ Voz sintética automatizada que permite jugar a todos | Un participante queda fuera sin poder jugar para narrar |
+| Falta de jugadores | ✅ Bots IA avanzados para rellenar de 1 a 16 plazas | Partidas canceladas si faltan personas para la mesa |
+| Juego a distancia | ✅ Salas online con cámaras web integradas en navegador | Requiere reunir cartas físicas o usar apps complejas |
+| Publicidad e interrupciones | ✅ 100% gratuito, sin anuncios molestos ni pagos | Aplicaciones móviles repletas de anuncios y bloqueos |
+
+- **Q: ¿Cuál es el mejor momento para que la Vidente revele su rol?**
+  A: La Vidente debe esperar idealmente hasta la segunda o tercera ronda antes de revelarse. Revelar la identidad demasiado pronto la convierte en objetivo inmediato de los lobos. Si obtiene información crítica sobre dos o más lobos, debe apoyarse en la Bruja o el Cazador para protegerse antes de hacer la declaración pública en el debate.
+- **Q: ¿Cómo se deben usar la poción de curación y de muerte de la Bruja?**
+  A: La Bruja debe guardar la poción de curación para proteger a roles de visión nocturna clave en rondas avanzadas. La poción de muerte solo debe emplearse cuando la sospecha sobre un jugador sea absoluta, evitando eliminar por error a un aliado aldeano y perder la ventaja numérica del equipo.
+- **Q: ¿Cómo detectar si un jugador está haciendo farol en la votación?**
+  A: Para detectar faroles, examina los patrones de votación acumulados. Los lobos suelen coordinar sus votos al final de la discusión para salvar a un aliado en peligro o votan de manera dispersa para no dejar rastro. Compara sus argumentos diurnos con sus decisiones finales de voto.
+- **Q: ¿Se puede jugar a La Noche de los Lobos en Whoops! sin descargar nada?**
+  A: Sí, La Noche de los Lobos en Whoops! es completamente gratuita y funciona directamente en cualquier navegador web moderno de móvil, tablet o PC. No requiere registrarse, crear usuario ni instalar aplicaciones, lo que permite iniciar una partida en segundos mediante un enlace compartido.
 
 ### [ES • Game Mode] Juega al Hombre Lobo en Discord y Zoom sin Complicaciones
 - **URL**: https://www.playwhoops.com/es/juegos/jugar-hombre-lobo-discord-videollamada/
@@ -2093,6 +2210,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 狼人杀高胜率实战指南：预言家验人、女巫双药与狼人深水伪装
+- **URL**: https://www.playwhoops.com/zh/blog/langrensha-bluff-strategy-tips/
+- **Key Takeaway**: 想要在狼人杀中获得稳定高胜率，关键在于对角色的精细化战术把控。预言家需靠严密的警徽流与坦荡视角建立信任；女巫需精准掌握首夜救人与中后期毒药的 Timing；猎人需利用遗言威慑锁死狼头；而狼人团队则要善用悍跳、倒钩与冲锋的配合。借助 Whoops! 网页版的 AI 法官与 Bots 演练，能让你快速蜕变为逻辑战术大师。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 新手入门局 (6-8人) | 预言家 + 女巫 + 2狼人 + 平民 (开启AI旁白主持) | 新手建议首夜女巫用解毒，预言家直接跳验，降低推理难度。 |
+| 进阶竞技局 (9-12人) | 预言家 + 女巫 + 猎人 + 守卫 + 3-4狼人 | 狼队必须安排悍跳狼与倒钩狼分工，女巫毒药需留待第二夜后控制局势。 |
+| 人少或凑不齐人数 | 在 Whoops! 中加入 2-5 名智能 AI Bots 补位 | AI Bots 会自动分析发言并投票，适合单人或 3-5 人练手演练高级战术。 |
+| 家庭聚会/儿童模式 | 开启 Whoops! 狼人杀“家族温情模式” | 抓玩偶代替黑夜淘汰，小魔术师代替毒药，温馨无压力且富有逻辑乐趣。 |
+
+- **Q: 狼人杀中如果遇到“双黄蛋”（两个预言家都给同一人发金水）怎么判断？**
+  A: 如果两个预言家都给同一个玩家发金水，说明该玩家是 100% 的铁好人。此时应重点对比两名预言家的警徽流逻辑与发言心态，通常真预言家的警徽流更有大局观，而悍跳狼的警徽流往往带有排坑或拉票倾向。
+- **Q: 倒钩狼在什么时候交出狼人身份切入反杀最合适？**
+  A: 倒钩狼的核心是潜伏。在游戏前中期必须坚定站在好人视角发言投票，直到好人神职玩家消耗殆尽（如女巫用完双药、猎人已开枪），在最后 1-2 轮关键投票中突然变票强推剩余好人完成绝杀。
+- **Q: 在 Whoops! 网页版上练习狼人杀战术有什么优势？**
+  A: Whoops! 内置了自动 AI 语音法官与智能 Bots 系统，不需要任何人牺牲游玩时间去当主持人。你可以随时随地通过手机或电脑浏览器免费开局，非常适合用来反复测试预言家警徽流与狼人伪装话术。
+
 ### [ZH • Blog Playbook] Discord 与 Zoom 线上狼人杀终极组局指南：零机器人、全自动主持的无痛方案
 - **URL**: https://www.playwhoops.com/zh/blog/discord-zoom-online-werewolf-party-guide/
 - **Key Takeaway**: 想要在 Discord 频道或 Zoom 聚会中快速开启线上狼人杀，传统方法往往面临法官难找、Bot 设置繁琐、人数凑不齐等痛点。采用 Whoops!《狼人之夜》网页版，只需分享一个房间链接，即可靠 AI 语音法官全自动主持，配合 AI 智能补位与自定义发言计时（建议 45-60 秒），实现零下载、零广告的流畅远程对局。
@@ -2416,6 +2551,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 狼人杀伪装与进阶战术指南：掌握预言家、女巫与狼人胜率逻辑
+- **URL**: https://www.playwhoops.com/zh/games/langrensha-fayan-pianren-jiqiao/
+- **Key Takeaway**: 在《狼人杀》的推理战场上，掌握角色胜率战术是反败为胜的关键。无论是预言家的查验与警徽流安排、女巫毒药与解毒的精准 Timing，还是狼人团队的悍跳伪装与深水倒钩，清晰的逻辑与发言技巧都能带队走向胜利。通过 Whoops! 免费在线网页版《狼人之夜》，你无需下载或注册，内置 AI 语音主持人与 Bots 补位，即可随时随地与好友展开高阶实战对决。
+- **Quick Steps**: 选择游戏模式：在浏览器打开 Whoops!，选择单手机传递同屏模式（/wolf/）或跨设备视频联机（/wolfonline/）。 → 自定义角色与AI补位：勾选预言家、女巫、猎人、守卫等高阶角色，人数不足时可一键加入智能 AI Bots 实时补位。 → 智能语音法官主持：开局后 AI 旁白配音将自动主持天黑闭眼与神职行动，无须任何玩家离场牺牲充当裁判。 → 展开逻辑拉锯与发言：白天通过视频或轮流发言展示推理博弈，运用高阶战术投票扣杀狼人或实现狼队反杀！
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 游戏主持人 setup | ✅ AI语音法官全程自动主持，无须玩家放弃游戏当裁判 | 必须牺牲一名玩家全程背台词主持，容易出差错 |
+| 人数不足限制 | ✅ 智能 Bots 从 1 人到 16 人随时补位，人少也能畅玩大局 | 少于 6 人无法开局，找齐多名玩家难度极大 |
+| 安装与广告体验 | ✅ 打开浏览器即开即玩，100% 零广告，免费跨设备支持 | 需下载数 GB 软件，充斥弹窗广告与强制氪金道具 |
+| 异地联机与摄像头 | ✅ 内置浏览器视频流，边看好友面部表情边进行逻辑推演 | 实体卡牌无法异地使用，普通APP常因摄像头权限卡顿 |
+
+- **Q: 预言家在第一天跳身份时，警徽流应该如何留？**
+  A: 预言家起跳时应公布首夜查验结果，并留出后续两夜的查验目标（即警徽流）。通常优先查验发言位置不好或逻辑摇摆的玩家，若自己夜间遇害，可根据查验结果将警徽交给好人或撕掉警徽传递关键信息。
+- **Q: 女巫的第一瓶解毒药应该首夜就使用吗？**
+  A: 在标准 12 人局中，强烈建议首夜开解毒救人。这不仅能确保第一夜不减员、多一轮发言逻辑，还能锁定一名“银水”好人视角，方便女巫在第二天领头分析局势并在中后期使用毒药威慑狼队。
+- **Q: 狼人悍跳预言家时，如何伪装才能获得好人信任？**
+  A: 悍跳狼需要具备极其坦荡的“伪好人视角”。发言时动作表情要自然，警徽流逻辑要合乎常理，同时要敢于对真预言家的发言提出有说服力的质疑点，而不是一味进行无根据的人身攻击。
+- **Q: 在 Whoops! 网页版中可以单人与 AI Bots 对局练习战术吗？**
+  A: 完全可以！Whoops! 提供了智能 AI Bots 系统。你可以单人创建房间并添加多名 AI 玩家（支持 1 至 16 人），AI 会进行逻辑发言、质问与投票，是练习预言家验人与狼人伪装战术的绝佳演练场。
 
 ### [ZH • Game Mode] Discord 与 Zoom 玩家的零门槛线上狼人杀派对
 - **URL**: https://www.playwhoops.com/zh/games/discord-shipin-zaixian-langrensha/

@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2026-12-31",
-  "gsc_quota_count": 1,
+  "gsc_quota_count": 2,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -900,6 +900,59 @@
           "blog_desc": "如何在 Discord 或 Zoom 开一场无门槛的线上狼人杀派对？本文分享不用设置机器人、全自动 AI 法官主持的组局方案，包含最佳人数配置与发言计时技巧。",
           "blog_path": "/zh/blog/discord-zoom-online-werewolf-party-guide/",
           "blog_url": "https://www.playwhoops.com/zh/blog/discord-zoom-online-werewolf-party-guide/"
+        }
+      }
+    },
+    {
+      "id": "werewolf-bluff-strategy-tips",
+      "theme": "night",
+      "focus": "wolves",
+      "legacy_fr_html": "",
+      "updated_at": "2026-12-31",
+      "langs": {
+        "en": {
+          "label": "Werewolf Strategy Guide",
+          "h1": "Ultimate Werewolf Bluff Strategy & Role Guide",
+          "meta_desc": "Master Werewolf with top strategy tactics: Seer claim timing, Witch potion management, Hunter mindgames, and reading vote trains. Play free online now!",
+          "landing_path": "/games/werewolf-strategy-how-to-bluff-and-win/",
+          "landing_url": "https://www.playwhoops.com/games/werewolf-strategy-how-to-bluff-and-win/",
+          "blog_title": "Master Werewolf Strategy: Advanced Tactics for Every Role",
+          "blog_desc": "Master Werewolf bluff tactics with our strategic guide. Learn Seer reveal timing, Witch potion discipline, Hunter tricks, and wolf voting patterns.",
+          "blog_path": "/blog/werewolf-bluff-strategy-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/werewolf-bluff-strategy-guide/"
+        },
+        "fr": {
+          "label": "Guide Stratégique Loup-Garou",
+          "h1": "Guide Stratégique du Loup-Garou : Dominez la Nuit et le Village",
+          "meta_desc": "Maîtrisez les meilleures stratégies au Loup-Garou : timing Voyante, discipline Sorcière et bluff loup. Jouez gratuitement en ligne sans pub sur Whoops !",
+          "landing_path": "/fr/jeux/strategie-loup-garou-bluffer-gagner/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/strategie-loup-garou-bluffer-gagner/",
+          "blog_title": "Guide Ultime de Stratégie et Bluff au Loup-Garou",
+          "blog_desc": "Découvrez comment gagner au Loup-Garou grâce à nos conseils d'experts : gestion des potions, bluff de la Voyante et analyse précise des votes du village.",
+          "blog_path": "/fr/blog/guide-strategie-loup-garou-bluff/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/guide-strategie-loup-garou-bluff/"
+        },
+        "es": {
+          "label": "Tácticas Hombre Lobo",
+          "h1": "Estrategias de Farol y Tácticas para Dominar en La Noche de los Lobos",
+          "meta_desc": "Descubre las mejores estrategias de farol en La Noche de los Lobos: tiempos de la Vidente, uso de pócimas de la Bruja y análisis de votos para ganar.",
+          "landing_path": "/es/juegos/estrategia-hombre-lobo-como-enganar-ganar/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/estrategia-hombre-lobo-como-enganar-ganar/",
+          "blog_title": "Guía Definitiva de Estrategia y Farol en La Noche de los Lobos",
+          "blog_desc": "Aprende las mejores técnicas de deducción, gestión de pócimas y farol para dominar La Noche de los Lobos con amigos o bots en Whoops! sin descargas.",
+          "blog_path": "/es/blog/guia-estrategia-farol-hombre-lobo/",
+          "blog_url": "https://www.playwhoops.com/es/blog/guia-estrategia-farol-hombre-lobo/"
+        },
+        "zh": {
+          "label": "狼人杀战术指南",
+          "h1": "狼人杀伪装与进阶战术指南：掌握预言家、女巫与狼人胜率逻辑",
+          "meta_desc": "想在狼人杀局中掌握极高胜率？本战术指南为你深度剖析预言家首夜查验逻辑、女巫解毒与毒药使用策略、猎人开枪心理威慑以及狼人团队的悍跳、倒钩与投票伪装技巧。结合Whoops!免费在线网页版《狼人杀》，内置智能AI旁白主持人与灵活 Bots 替补，支持单手机同屏或跨设备视频联机，零广告免下载，立刻开启高阶逻辑对决！",
+          "landing_path": "/zh/games/langrensha-fayan-pianren-jiqiao/",
+          "landing_url": "https://www.playwhoops.com/zh/games/langrensha-fayan-pianren-jiqiao/",
+          "blog_title": "狼人杀高胜率实战指南：预言家验人、女巫双药与狼人深水伪装",
+          "blog_desc": "想提升狼人杀胜率？本文为你全面拆解预言家报查验与警徽流设计、女巫首夜救人与毒药威慑 Timing、猎人遗言开枪反杀逻辑，以及狼人团队悍跳、深水与冲锋的投票伪装战术。配合Whoops!免费网页版狼人杀，支持智能语音法官与Bots实时补位，无需下载即可在手机或电脑端开启极致社交博弈！",
+          "blog_path": "/zh/blog/langrensha-bluff-strategy-tips/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/langrensha-bluff-strategy-tips/"
         }
       }
     }
