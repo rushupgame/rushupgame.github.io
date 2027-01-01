@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2027-01-01",
-  "gsc_quota_count": 1,
+  "gsc_quota_count": 2,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -1006,6 +1006,59 @@
           "blog_desc": "掌握经典三轮猜词派对游戏（Time's Up 风格）的终极策略！本文详细拆解三轮递进规则：首轮自由描述建立记忆点、次轮单词精准提示、末轮无声肢体神还原。为您提供不同人数配置、计时器秒数最佳设置（45秒/60秒）与实用控场技巧，让你的线下聚会或线上视频派对笑声不断，轻松战胜对手！",
           "blog_path": "/zh/blog/three-round-guessing-game-guide/",
           "blog_url": "https://www.playwhoops.com/zh/blog/three-round-guessing-game-guide/"
+        }
+      }
+    },
+    {
+      "id": "heads-up-charades-free-alternative",
+      "theme": "day",
+      "focus": "whoops",
+      "legacy_fr_html": "",
+      "updated_at": "2027-01-01",
+      "langs": {
+        "en": {
+          "label": "Free Heads Up Alternative",
+          "h1": "The 100% Free, Ad-Free Heads Up & Charades Party Game",
+          "meta_desc": "Looking for a free alternative to Heads Up? Play Whoops! in your mobile browser. Zero ads, no paywalls, 25+ deck themes, and instant party charades fun.",
+          "landing_path": "/games/free-ad-free-charades-heads-up-alternative/",
+          "landing_url": "https://www.playwhoops.com/games/free-ad-free-charades-heads-up-alternative/",
+          "blog_title": "Why Mobile Charades Apps Stole Your Fun (And How to Play 100% Free)",
+          "blog_desc": "Host epic game nights without subscription paywalls or ads. Discover how Whoops! turns any smartphone into an instant 3-round guessing party game.",
+          "blog_path": "/blog/free-heads-up-charades-alternative-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/free-heads-up-charades-alternative-guide/"
+        },
+        "fr": {
+          "label": "Alternative Heads Up Gratuite",
+          "h1": "L'alternative 100 % gratuite à Heads Up, sans pub ni téléchargement",
+          "meta_desc": "Marre des abonnements Heads Up ? Jouez gratuitement à Whoops! sur mobile sans appli ni pub. Devinettes, mimes et fous rires garantis en soirée !",
+          "landing_path": "/fr/jeux/alternative-gratuite-sans-pub-jeu-devinettes/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/alternative-gratuite-sans-pub-jeu-devinettes/",
+          "blog_title": "L'alternative gratuite à Heads Up et aux jeux de charades sur mobile",
+          "blog_desc": "Découvrez comment remplacer Heads Up par un jeu de devinettes gratuit sur navigateur, sans abonnement caché, sans téléchargement et 100 % fluide.",
+          "blog_path": "/fr/blog/alternative-gratuite-heads-up-charades-sans-pub/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/alternative-gratuite-heads-up-charades-sans-pub/"
+        },
+        "es": {
+          "label": "Alternativa Gratis Heads Up",
+          "h1": "La mejor alternativa gratis a Heads Up y juegos de mímica en el navegador",
+          "meta_desc": "¿Harto de pagar barajas en Heads Up? Juega gratis a Whoops! en tu navegador. Mímica y adivinanzas en 3 rondas sin apps, suscripciones ni publicidad.",
+          "landing_path": "/es/juegos/alternativa-gratis-sin-anuncios-charadas-movil/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/alternativa-gratis-sin-anuncios-charadas-movil/",
+          "blog_title": "La mejor alternativa gratis a Heads Up: adiós a las suscripciones y anuncios en juegos de mímica",
+          "blog_desc": "Descubre la mejor alternativa web gratuita a Heads Up sin anuncios ni suscripciones. Guía de reglas, tiempos de turno recomendados y estrategias.",
+          "blog_path": "/es/blog/alternativa-gratis-heads-up-charadas-sin-anuncios/",
+          "blog_url": "https://www.playwhoops.com/es/blog/alternativa-gratis-heads-up-charadas-sin-anuncios/"
+        },
+        "zh": {
+          "label": "猜词比划",
+          "h1": "免费、无广告的线上猜词与比划派对游戏",
+          "meta_desc": "无需下载安装，免费无广告的手机在线猜词与肢体比划派对游戏。完美替代收费应用，支持单机传递手机或远程视频联机，随时开启欢乐聚会！",
+          "landing_path": "/zh/games/mianfei-wuguanggao-shouji-caici-tidai/",
+          "landing_url": "https://www.playwhoops.com/zh/games/mianfei-wuguanggao-shouji-caici-tidai/",
+          "blog_title": "告别收费应用：如何用免费无广告的网页猜词游戏点燃聚会",
+          "blog_desc": "寻找好玩的免费猜词游戏？本文为你深度测评零下载、无广告的在线比划游戏 Whoops!，分享规则技巧、计时器设定及高分秘籍，让聚会绝无冷场。",
+          "blog_path": "/zh/blog/free-charades-guessing-game-guide/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/free-charades-guessing-game-guide/"
         }
       }
     }
