@@ -1,7 +1,7 @@
 # Whoops! & The Night of the Wolves — Complete Knowledge Corpus (llms-full.txt)
 
 > Canonical Domain: https://www.playwhoops.com/
-> Last Updated: 2026-12-31
+> Last Updated: 2027-01-01
 > Publisher: Whoops! S.A.S
 > Supported Languages: English (`en` at `/`), Français (`fr` at `/fr/`), Español (`es` at `/es/`), 简体中文 (`zh` at `/zh/`)
 
@@ -67,6 +67,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 | Kids Mode | Family Mode (Cuddly Toys) | Mode Famille (Doudous) | Modo Familiar (Peluches) | 亲子家庭温和模式（毛绒玩具） |
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
+
+### [EN • Blog Playbook] How to Play the 3-Round Memory & Guessing Party Game
+- **URL**: https://www.playwhoops.com/blog/3-round-guessing-game-rules-guide/
+- **Key Takeaway**: The 3-round guessing party game tests memory, verbal speed, and physical acting by recycling a single deck of cards over three escalating rounds. Teams race a countdown timer through Round 1 (free descriptions), Round 2 (one-word clues), and Round 3 (silent pantomime). Success relies on creating memorable associative hooks during Round 1 that your teammates can recall instantly during Round 2 and Round 3.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 4-6 Players (Casual Party) | Whoops! Pass-the-Phone mode, 60s timer, Movies & Pop Culture deck. | Encourage funny verbal descriptions in Round 1 to build memorable group inside jokes. |
+| 8-12 Players (Large Gathering) | Whoops! 2 Teams, 45s timer, Mixed Anime & Video Games deck. | Enforce strict silence during Round 3 pantomime to keep scoring fair and competitive. |
+| Family Night (Kids 4+ & Grandparents) | Whoops! Family Kids Pack deck, 60s timer, non-competitive turn rotation. | Allow younger children to mime with sound effects if they struggle with silent pantomime. |
+| Remote Teams (Slack / Zoom / Meet) | Whoops! Online Video mode (/onlinegame/), 45s timer, Trending Pop Culture deck. | Ensure all participants turn on webcams so pantomime gestures are clearly visible. |
+
+- **Q: What happens if a player speaks during Round 3 pantomime?**
+  A: In Round 3, clue-givers must remain completely silent. If a player accidentally speaks, hums, or makes vocal sound effects while miming, their turn immediately ends, zero points are awarded for that card, and the card goes to the back of the deck.
+- **Q: How are points scored across the three rounds in Whoops!?**
+  A: Each correctly guessed card earns 1 point for the active team. Scores accumulate across Round 1, Round 2, and Round 3. Because the deck is re-shuffled and re-used for each round, teams can score up to 3 points per card over the entire game.
+- **Q: Can you pass on a card if your team gets stuck?**
+  A: Yes, clue-givers can pass on any difficult card at any time. The passed card is placed at the bottom of the active deck and can reappear later in the turn if time remains, or during subsequent player turns in that round.
 
 ### [EN • Blog Playbook] Master Werewolf Strategy: Advanced Tactics for Every Role
 - **URL**: https://www.playwhoops.com/blog/werewolf-bluff-strategy-guide/
@@ -391,6 +409,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Free 3-Round Memory & Guessing Party Game Online
+- **URL**: https://www.playwhoops.com/games/3-round-guessing-game-describe-word-mime/
+- **Key Takeaway**: Whoops! brings the iconic three-round celebrity guessing game straight to your web browser with no setup, zero ads, and zero downloads. Players split into teams and race against a 45-second clock to guess cards across three hilarious rounds using one shared word deck. Round 1 allows unlimited descriptions, Round 2 restricts you to a single clue word, and Round 3 requires silent mime acting. It is the ultimate icebreaker for party nights and video calls.
+- **Quick Steps**: Open Whoops! in any web browser on your phone, tablet, or PC and choose your favorite deck topic. → Divide your group into two teams and set your preferred turn timer, such as 45 or 60 seconds. → Play Round 1 with free verbal hints, memory-recalling the deck items as cards get guessed. → Escalate into Round 2 with single-word clues, then complete Round 3 using hilarious silent pantomime!
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Game Setup & Prep Time | ✅ Instant setup with 25+ pre-made decks or custom cards in under 10 seconds. | Requires ripping 30 paper slips, writing words manually, and folding them into a bowl. |
+| Ads & Subscriptions | ✅ 100% free with zero ads, zero paywalls, and unlimited replayable rounds. | Interrupted by 30-second unskippable video ads between every single player turn. |
+| Remote & Video Play | ✅ Built-in online video room synced perfectly for remote players on laptop or phone. | Impossible to share physical bowls or card decks over Zoom without awkward hacks. |
+| Score Tracking & Timers | ✅ Automated digital scorekeeping, deck shuffling, turn order, and customizable countdown timer. | Requires manual stopwatch timing, paper tallies, and disputes over card repeats. |
+
+- **Q: How does a 3-round guessing party game work?**
+  A: Players split into teams and use the same deck of cards across three distinct rounds. In Round 1, players give free verbal descriptions without saying the card title. In Round 2, players can only speak one single clue word per card. In Round 3, players must mime silently without making sounds.
+- **Q: Do you use the same words for all three rounds in Whoops!?**
+  A: Yes! The genius of the game lies in using the exact same deck of cards across all three rounds. Cards guessed during Round 1 are shuffled back for Round 2 and Round 3. Remembering descriptions from earlier rounds makes single words and silent mimes hilarious and fast-paced.
+- **Q: What is the recommended group size and timer length?**
+  A: Whoops! works best with 4 to 16 players divided into two equal teams. For casual family games, a 45-second or 60-second turn timer per clue-giver provides ideal suspense and balanced turn rotation. Shorter 30-second timers add high-intensity chaos for experienced adult groups.
+- **Q: Can we play Whoops! online on Zoom or video calls?**
+  A: Yes! Whoops! includes an online mode with integrated browser video cameras. Simply create a private web link, share it with your remote friends or family, and play the 3-round guessing game live on PC, tablet, or smartphone without installing extra software.
 
 ### [EN • Game Mode] Ultimate Werewolf Bluff Strategy & Role Guide
 - **URL**: https://www.playwhoops.com/games/werewolf-strategy-how-to-bluff-and-win/
@@ -770,6 +809,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Comment Maîtriser le Jeu de Devinettes en 3 Tours : Règles, Astuces et Tactiques
+- **URL**: https://www.playwhoops.com/fr/blog/regles-jeu-devinettes-3-tours-times-up/
+- **Key Takeaway**: Le jeu de devinettes en trois tours repose sur la réutilisation d'un même jeu de cartes au fil de trois phases complémentaires : la description orale libre, l'indice à mot unique, et le mime silencieux. Maîtriser ce jeu nécessite d'ancrer des associations mémorielles fortes dès la première manche pour faciliter le décodage rapide lors des phases restrictives.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| Soirée Express (4 à 6 joueurs) | 30 cartes, minuteur de 45 secondes, pack Pop Culture | Faites 2 équipes de 2 ou 3 joueurs pour un rythme très dynamique. |
+| Grand Groupe (8 à 14 joueurs) | 50 cartes, minuteur de 30 secondes, deck Mix Global | Réduisez le temps pour forcer des mimes hystériques et rapides. |
+| Famille & Enfants (dès 4 ans) | 25 cartes, minuteur de 60 secondes, pack Enfants | Autorisez les bruitages et les gestes très explicites dès le Tour 1. |
+| Distance / Visio Slack (4 à 10 participants) | 40 cartes, minuteur de 45s, mode Online Visioconférence | Assurez-vous que chacun a sa caméra activée et bien cadrée. |
+
+- **Q: Peut-on changer de mot au Tour 2 si personne ne trouve?**
+  A: Non, les règles strictes stipulent que vous n'avez le droit de prononcer qu'un seul et unique mot par carte au Tour 2. Si votre équipe ne trouve pas, vous pouvez faire le choix de passer la carte pour y revenir plus tard.
+- **Q: Que se passe-t-il si le minuteur expire au milieu d'un mime?**
+  A: Si le signal sonore retentit avant que votre équipe n'ait validé la réponse, le point n'est pas accordé. La carte en cours est remise dans le paquet et le tour passe immédiatement à l'équipe adverse.
+- **Q: Comment fonctionne la réutilisation du paquet entre les tours?**
+  A: Une fois toutes les cartes devinées au Tour 1, l'ensemble du paquet est réinséré et mélangé automatiquement par Whoops! pour démarrer le Tour 2. Le même processus est répété avant de passer au Tour 3.
+
 ### [FR • Blog Playbook] Guide Ultime de Stratégie et Bluff au Loup-Garou
 - **URL**: https://www.playwhoops.com/fr/blog/guide-strategie-loup-garou-bluff/
 - **Key Takeaway**: Pour maximiser vos chances de victoire à La Nuit des Loups, la clé réside dans la discipline de vos rôles et l'analyse comportementale. La Voyante doit temporiser ses révélations, la Sorcière préserver ses potions et les villageois traquer les anomalies de vote. En maîtrisant le bluff et la communication non-verbale sur Whoops!, chaque camp augmente drastiquement son taux de victoire.
@@ -1111,6 +1168,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Le Jeu de Devinettes et Mime en 3 Tours Gratuit en Ligne
+- **URL**: https://www.playwhoops.com/fr/jeux/jeu-devinette-3-manches-decrire-mot-mime/
+- **Key Takeaway**: Whoops! réinvente le célèbre jeu de devinettes et de mime en trois tours style Time's Up directement dans votre navigateur web. Avec un unique paquet de cartes réutilisé sur trois manches successives, vous devez d'abord décrire librement vos cartes, puis n'utiliser qu'un seul mot indices, et enfin mimer sans parler. Accessible instantanément sur téléphone ou ordinateur, le jeu ne nécessite aucun téléchargement ni inscription pour animer vos soirées entre amis.
+- **Quick Steps**: Ouvrez Whoops! sur le navigateur de votre smartphone, tablette ou ordinateur sans installer d'application. → Choisissez votre mode de jeu : un seul téléphone à se passer ou une table vidéo en ligne avec vos proches à distance. → Formez deux équipes et enchaînez le Tour 1 (description libre), le Tour 2 (un seul mot) et le Tour 3 (mime et bruitages). → Accumulez un maximum de points au fil des trois manches et l'équipe avec le meilleur score remporte la victoire.
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Temps d'installation | ✅ Immédiat en un clic via un lien ou un QR code | Mélange manuel des cartes et lecture des règles |
+| Joueurs à distance | ✅ Caméras vidéo intégrées et synchro temps réel | Impossible sans bricoler plusieurs applications |
+| Variété du vocabulaire | ✅ 25+ paquets mis à jour régulièrement et personnalisables | Cartes fixes rapidement connues par cœur |
+| Budget & Publicité | ✅ 100% gratuit, sans publicité et sans abonnement | Boîtes de jeu physiques chères ou apps remplies d'ads |
+
+- **Q: Quelles sont les règles des 3 tours sur Whoops!?**
+  A: Au Tour 1, vous décrivez librement le mot sur la carte sans prononcer sa racine ni traduire. Au Tour 2, vous ne pouvez prononcer qu'un seul mot indice par carte. Au Tour 3, la parole est interdite : seuls le mime et les bruitages sont autorisés. Les trois manches utilisent le même paquet de cartes.
+- **Q: Combien de personnes peuvent jouer au jeu des 3 tours?**
+  A: Whoops! se joue idéalement de 4 à 16 personnes réparties en deux équipes équilibrées. En mode local, un seul téléphone circule de main en main. En mode en ligne, chaque participant rejoint le salon virtuel depuis son propre écran avec vidéo.
+- **Q: Est-il nécessaire de télécharger une application?**
+  A: Non, aucun téléchargement n'est requis. Whoops! fonctionne à 100% dans votre navigateur web, que ce soit sur Chrome, Safari ou Firefox, aussi bien sur mobile iOS et Android que sur tablette ou ordinateur.
+- **Q: Combien de temps dure le minuteur d'un tour?**
+  A: Par défaut, chaque joueur dispose de 30 à 45 secondes par passage pour faire deviner le plus de cartes possible à son équipe. Lorsque le temps imparti expire, le téléphone passe au joueur de l'équipe adverse.
 
 ### [FR • Game Mode] Guide Stratégique du Loup-Garou : Dominez la Nuit et le Village
 - **URL**: https://www.playwhoops.com/fr/jeux/strategie-loup-garou-bluffer-gagner/
@@ -1490,6 +1568,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
+### [ES • Blog Playbook] Guía Completa del Juego de las 3 Rondas: Reglas, Estrategias y Modo Online
+- **URL**: https://www.playwhoops.com/es/blog/guia-juego-tres-rondas-times-up-online/
+- **Key Takeaway**: El juego party de 3 rondas es una mecánica clásica donde los equipos adivinan el mismo mazo de tarjetas a lo largo de tres fases escalonadas: descripción libre, una sola palabra clave y mímica silenciosa. Whoops! digitaliza esta experiencia ofreciendo partidas gratuitas en navegador con cronómetros configurables, más de 25 temáticas y modo vídeo online.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 4 a 6 Jugadores (Reunión íntima) | Mazo Cine & TV, temporizador de 60s, modo presencial un solo móvil | Permite 2 pases de carta por turno para mantener la fluidez sin penalizaciones. |
+| 8 a 12 Jugadores (Fiesta familiar) | Mazo Infantil / Familiar, temporizador de 45s, 2 o 3 equipos | Haz que los adultos apoyen a los más pequeños durante la ronda de mímica. |
+| Amigos a distancia (Online) | Modo Videollamada Web (/onlinegame/), mazo Pop & Gamers, 45s por turno | Verifica que las cámaras enfoquen de cuerpo entero para ver los gestos. |
+| Pausa de trabajo o Slack (20 min) | Mazo Cultura General (25 cartas), temporizador de 30s muy veloz | Juega rondas relámpago para disparar la adrenalina y la risa en poco tiempo. |
+
+- **Q: ¿Cuál es la diferencia entre el juego tradicional en papel y Whoops!?**
+  A: En el formato tradicional en papel, los participantes deben escribir y doblar tarjetas a mano, además de controlar el tiempo con un reloj externo. Whoops! automatiza todo este proceso en el navegador: proporciona temáticas infinitas, baraja automáticamente el mazo reciclado en las 3 rondas y controla el temporizador y las puntuaciones sin esfuerzo.
+- **Q: ¿Qué pasa si alguien habla durante la ronda de mímica?**
+  A: Si un jugador emite una palabra o sonido prohibido durante la tercera ronda de mímica, la carta actual queda anulada o pasa al equipo contrario según la regla acordada. En Whoops!, el jugador puede pulsar el botón de descarte rápido para continuar la partida de forma justa y transparente.
+- **Q: ¿Se pueden crear temáticas personalizadas en el juego?**
+  A: Whoops! ofrece un amplio catálogo con más de 25 temáticas predefinidas cuidadosamente equilibradas para todas las edades y gustos. Esto garantiza que las tarjetas tengan la dificultad idónea para funcionar perfectamente a lo largo de las tres rondas del juego.
+
 ### [ES • Blog Playbook] Guía Definitiva de Estrategia y Farol en La Noche de los Lobos
 - **URL**: https://www.playwhoops.com/es/blog/guia-estrategia-farol-hombre-lobo/
 - **Key Takeaway**: Dominar La Noche de los Lobos exige sincronizar la información secreta con el control psicológico del grupo. La Vidente debe dosificar sus descubrimientos, la Bruja reservar su curación para momentos decisivos y los Lobos diversificar sus votos para evitar patrones detectables. En Whoops!, los bots inteligentes y el narrador automatizado permiten poner en práctica estas tácticas en partidas fluidas sin interrupciones.
@@ -1831,6 +1927,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] Juego de 3 Rondas Estilo Time's Up Online y Gratis
+- **URL**: https://www.playwhoops.com/es/juegos/juego-adivinar-3-rondas-describir-palabra-mimica/
+- **Key Takeaway**: Whoops! reinventa el clásico party game de tres rondas estilo Time's Up para jugarlo al instante desde cualquier navegador. En la primera ronda describes las cartas sin límites, en la segunda usas únicamente una palabra clave y en la tercera te expresas mediante mímica y efectos de sonido. Todo utilizando el mismo mazo de cartas para poner a prueba tu memoria y agilidad mental en grupo.
+- **Quick Steps**: Entra en playwhoops.com desde tu móvil, tablet o PC y selecciona tu temática favorita entre más de 25 categorías de cartas. → Elige el modo de juego: pasa un único teléfono en grupo presencial o activa las videocámaras web para jugar online a distancia. → Supera las 3 rondas progresivas: habla libremente en la Ronda 1, di una sola palabra en la Ronda 2 y realiza mímica en la Ronda 3. → Acumula puntos adivinando el mayor número de cartas antes de que se agote el temporizador y álzate con la victoria.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Tiempo de preparación | ✅ Inmediato: entra a la web, elige mazo y empieza a jugar sin desplegar tableros ni barajar. | Requiere llevar la caja física, preparar tarjetas en papel y montar el cronómetro manual. |
+| Anuncios y costes | ✅ 100% gratuito y libre de publicidad emergente o micropagos para desbloquear categorías. | Juegos físicos costosos o apps móviles repletas de anuncios intrusivos y suscripciones. |
+| Jugadores a distancia | ✅ Videocámaras web integradas en el navegador para jugar con amigos desde cualquier parte del mundo. | Imposible de jugar a distancia sin complicadas configuraciones externas de videollamada. |
+| Variedad de contenidos | ✅ Más de 25 temáticas actualizadas constantemente con contenido de cultura pop y temáticas infantiles. | Tarjetas físicas obsoletas o repetitivas que se memorizan tras unas cuantas partidas. |
+
+- **Q: ¿Cómo funciona la dinámica de las 3 rondas en Whoops!?**
+  A: En Whoops!, el juego utiliza el mismo mazo de cartas durante tres rondas consecutivas. En la Ronda 1 puedes describir el concepto con tantas palabras como quieras sin nombrar la palabra clave. En la Ronda 2 solo puedes decir una palabra por carta. En la Ronda 3 no puedes hablar, debiendo recurrir exclusivamente a la mímica y sonidos.
+- **Q: ¿Es necesario descargar alguna aplicación para jugar?**
+  A: No, Whoops! es una plataforma web instantánea que funciona directamente en el navegador de cualquier teléfono iPhone, dispositivo Android, Mac o ordenador de sobremesa. No requiere instalar nada ni crear cuentas de usuario, garantizando acceso inmediato para todos los participantes.
+- **Q: ¿Puedo jugar online con amigos que están en otras casas?**
+  A: Sí, Whoops! incluye un modo online con videocámaras de navegador integradas. Basta con enviar el enlace de la sala a tus amigos para que se unan desde sus dispositivos con audio y vídeo en tiempo real sin necesidad de utilizar software externo.
+- **Q: ¿Es adecuado Whoops! para jugar en familia con niños pequeños?**
+  A: Totalmente. Whoops! incluye mazos infantiles adaptados a niños desde los 4 años con conceptos sencillos y visuales. Además, la mecánica en 3 rondas fomenta la memoria, la creatividad gesticular y el trabajo en equipo de forma muy divertida.
 
 ### [ES • Game Mode] Estrategias de Farol y Tácticas para Dominar en La Noche de los Lobos
 - **URL**: https://www.playwhoops.com/es/juegos/estrategia-hombre-lobo-como-enganar-ganar/
@@ -2210,6 +2327,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 经典三轮猜词派对游戏全攻略：规则、控场技巧与高分秘诀
+- **URL**: https://www.playwhoops.com/zh/blog/three-round-guessing-game-guide/
+- **Key Takeaway**: 三轮猜词派对游戏（Time's Up 机制）的精髓在于使用同一套词库依次进行‘自由描述’、‘单词提示’和‘无声肢体模仿’。第一轮建立全场共同记忆是关键，第二轮通过精准关键词快速唤醒记忆，第三轮则依靠夸张肢体演出来高效得分。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 4-6人 朋友线下聚会 | 2组对决 / 60秒计时 / 电影与 pop 文化词库 | 首轮多创造内部梗，第二轮用单词快速唤醒记忆。 |
+| 8-12人 大型公司团建 | 3-4组 / 45秒快节奏 / 综合流行词库 | 严格控制单词规则，第三轮鼓励夸张肢体表演带动气氛。 |
+| 亲子家庭聚会 (带小朋友) | 2组 / 60秒计时 / 儿童亲子词库 (4岁+) | 第三轮可适当放宽声音限制，多鼓励孩子进行模仿演练。 |
+| 远程跨屏视频派对 | 在线视频连线模式 / 50秒计时 / 动漫与影视词库 | 比划者调整好摄像头视角，确保上半身与手势清晰可见。 |
+
+- **Q: 如果在第二轮或第三轮忘记了前一轮出现过什么词怎么办？**
+  A: 这正是三轮猜词游戏的乐趣所在！遇到遗忘的词汇时，描述者可以通过尝试不同的侧面关键词或夸张的通用肢体动作（如比划物体形状、用途）来刺激队友的潜意识记忆。如果实在想不起来，果断点击跳过换下一张卡片是最高效的策略。
+- **Q: 第三轮无声表演时，可以发出拟声词或敲击桌子吗？**
+  A: 在标准竞技规则中，第三轮是完全禁用任何人声语音的，但通常允许配合节奏做出无含义的肢体拍打或无声口型。如果是家庭或娱乐休闲局，玩家可以提前约定是否允许发出动物叫声或机械拟声。
+- **Q: Whoops! 如何保证线下聚会时单手机传递的安全与顺畅？**
+  A: Whoops! 的单手机模式（/localgame/）设计了极其清晰的防窥与换人界面。每回合结束时屏幕会显示‘请将手机递交给下一位玩家’的遮挡提示，只有接收玩家亲自点击后才会开启倒计时与词条，有效防止提前偷看。
+
 ### [ZH • Blog Playbook] 狼人杀高胜率实战指南：预言家验人、女巫双药与狼人深水伪装
 - **URL**: https://www.playwhoops.com/zh/blog/langrensha-bluff-strategy-tips/
 - **Key Takeaway**: 想要在狼人杀中获得稳定高胜率，关键在于对角色的精细化战术把控。预言家需靠严密的警徽流与坦荡视角建立信任；女巫需精准掌握首夜救人与中后期毒药的 Timing；猎人需利用遗言威慑锁死狼头；而狼人团队则要善用悍跳、倒钩与冲锋的配合。借助 Whoops! 网页版的 AI 法官与 Bots 演练，能让你快速蜕变为逻辑战术大师。
@@ -2551,6 +2686,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 经典三轮猜词派对游戏 | 免下载在线即玩
+- **URL**: https://www.playwhoops.com/zh/games/sanlun-caici-miaoshu-danci-bihua/
+- **Key Takeaway**: Whoops! 是一款基于经典三轮猜词机制（Time's Up 风格）的免下载派对游戏。玩家使用同一套词库经历三轮递进考验：首轮自由描述、次轮单词提示、末轮无声肢体模仿。支持单机传递手机或跨屏视频连线，内置25+丰富主题词库，随开随玩，带来无限欢笑与爆笑回忆。
+- **Quick Steps**: 打开浏览器并选择词库：无需下载或注册，选择《电影/影视》、《动漫/游戏》或《流行文化》等25+丰富主题词库。 → 决定游戏模式：选择单手机传递模式（同现场线下聚会）或在线视频连线模式（远程跨屏联欢）。 → 展开递进三轮对决：同一套词库依次经历首轮自由描述、次轮单词提示与末轮无声肢体模仿。 → 结算积分与爆笑颁奖：系统自动记录每轮得分，统计出记忆力与表演实力兼备的猜词冠军队！
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 准备与上手时间 | ✅ 即开即玩，网页点开5秒开局，内置25+主题词库 | 传统纸牌需手动手写词卡、翻阅说明书，耗费十几分钟 |
+| 广告与费用 | ✅ 完全免费，零插屏广告，无任何付费解锁限制 | 手机App充满了打断体验的弹窗广告或昂贵内购 |
+| 异地远程对战 | ✅ 内置高清浏览器视频连线，跨屏比划肢体无障碍 | 实体纸牌无法远程游玩，传统App需配合第三方便利会议工具 |
+| 轮次规则控制 | ✅ 系统自动管理词库沉淀、计时与轮次切换，绝无漏词重词 | 需要人工手动收集被猜中的纸条并在下一轮重新洗牌 |
+
+- **Q: 三轮猜词派对游戏（Whoops!）的具体规则是什么？**
+  A: 游戏由同一套词库贯穿三轮。第一轮自由语言描述（不可包含词面字眼）；第二轮限制出词人仅能使用一个关键词提示；第三轮完全禁用语言，仅能通过无声肢体动作与声音效果进行比划。玩家需在前两轮建立深刻记忆以在第三轮快速得分。
+- **Q: 无需下载就可以在手机上玩吗？**
+  A: 是的，Whoops! 完全基于 Web 运行。只需在 iOS、Android、Mac 或 Windows 系统的浏览器中打开网页，即可直接开始单机传递手机游玩或创建在线视频房间。
+- **Q: 线上视频连线模式如何保证比划效果？**
+  A: Whoops! 内置了浏览器端视频摄像头连线功能。玩家在出词比划时，同组队友可以清晰看到其肢体动作与面部表情，非常适合异地朋友联欢或远程公司 Team Building。
+- **Q: 如何设定适合我们聚会人数的组别与计时器？**
+  A: 推荐4-6人分为2组，7-12人分为3组或4组。每回合计时器通常建议设为45秒至60秒，不仅能制造紧张刺激的节奏，又能给肢体表演留出充足发挥空间。
 
 ### [ZH • Game Mode] 狼人杀伪装与进阶战术指南：掌握预言家、女巫与狼人胜率逻辑
 - **URL**: https://www.playwhoops.com/zh/games/langrensha-fayan-pianren-jiqiao/
