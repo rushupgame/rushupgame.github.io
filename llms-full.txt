@@ -68,6 +68,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
 
+### [EN • Blog Playbook] The Ultimate Guide to Hosting an Anime & Video Game Party Night
+- **URL**: https://www.playwhoops.com/blog/anime-gaming-charades-party-guide/
+- **Key Takeaway**: Hosting an anime and gaming charades night requires balancing niche references with fast-paced accessible play. By running Whoops! across three rounds—free speech, single-word clues, and silent physical acting—players of varying fandom depth can shine. Calibrating turn timers to 45 seconds and pairing deep otaku lore with physical comedy guarantees high-energy laughs from start to finish.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 4-5 Players (Living Room) | Pass-and-play phone / 45s timer / Video Games & Anime deck | Run a rotating hot-seat where the clue-giver earns a point alongside the quickest guesser. |
+| 6-10 Players (Two Rival Squads) | Local team mode / 45s timer / Full 3 rounds | Draft one seasoned otaku and one casual gamer onto each team to equalize lore knowledge. |
+| Remote Watch Party (Discord) | whoops.game/onlinegame/ video lobby / 45s timer | Ensure mimers step back 4 feet from their webcams so full-body fighting stances remain in frame. |
+| Late-Night Hardcore Rematch | 30s lightning timer / Rapid deck cycle | Ban obvious signature catchphrases in Round 1 to force hilarious, hyper-specific lore descriptions. |
+
+- **Q: Can you use catchphrases or quotes during Round 1 of Whoops?**
+  A: Yes. In Round 1, you can say anything you want—including character quotes, plot summaries, and voice impressions—as long as you do not pronounce the character's exact name or direct translations of their name.
+- **Q: Are sound effects allowed during the silent mime round in Whoops?**
+  A: Yes. Unlike strict classic charades, Round 3 of Whoops! allows onomatopoeia and sound effects like weapon swings, laser blasts, engine revs, and monster grunts, provided no spoken words are uttered.
+- **Q: What happens if our team cannot guess an obscure anime character?**
+  A: If you get stuck on a card, your team can pass depending on your house rules, or you can pivot your clue toward simple phonetic puns or descriptive physical traits to keep momentum alive before the clock expires.
+
 ### [EN • Blog Playbook] How to Host the Ultimate Movie and Pop Culture Guessing Night
 - **URL**: https://www.playwhoops.com/blog/movie-tv-pop-culture-party-game-guide/
 - **Key Takeaway**: Whoops! Movie & Pop Culture edition turns film obsessions and celebrity trivia into an electric living room contest. By carrying the exact same deck across three rounds—from verbose descriptions to one-word clues and silent physical mimes—players rely on collective memory rather than encyclopedic movie facts. Use 45-second turn timers and balanced teams to keep energy soaring throughout dinner parties.
@@ -445,6 +463,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] Anime, Manga & Video Games Charades & Guessing Deck
+- **URL**: https://www.playwhoops.com/games/anime-manga-video-game-party-guessing-game/
+- **Key Takeaway**: Put your otaku and gaming knowledge to the test with Whoops! Gather your friends around a single phone or join an online video room to describe, summarize, and mime legendary characters from retro pixel classics to modern shonen anime. The same shared deck cycles through three rounds of escalating chaos: full verbal clues, a single punchy word, and silent physical mime.
+- **Quick Steps**: Open whoops.game on any phone, tablet, or laptop and pick the 'Video Games, Anime & Manga' themed deck. → Form two or more rival squads, pass a single phone locally or launch a private video lobby with friends. → Round 1: Describe characters freely without saying their name until your 45-second team timer runs dry. → Rounds 2 & 3: Play the exact same cards using only a single word, then completely silent miming to score.
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Niche Content Depth | ✅ Curated specifically for gamers and anime geeks, spanning retro classics to current hype. | Generic party board games stick to generic 1980s movie actors and household items. |
+| Setup & Portability | ✅ Instant browser access on any phone, zero card shuffling, and zero lost cardboard components. | Bulky card boxes that take ten minutes to unpack, organize, and explain. |
+| Remote Video Support | ✅ Integrated video grid with synchronized timers and automated live scoring. | Awkwardly holding paper cards up to a shaky webcam over video chat calls. |
+| Ad Interruptions | ✅ 100% free with a clean, fast interface and zero pop-up banner or video ads. | Mobile guessing apps plagued by 30-second unskippable video ads between rounds. |
+
+- **Q: What kind of titles are in the Anime and Video Games deck?**
+  A: The deck spans legendary gaming franchises like Super Mario, Zelda, Halo, Elden Ring, and Final Fantasy alongside iconic anime series including Dragon Ball, Naruto, Attack on Titan, One Piece, and Demon Slayer, balancing retro nostalgia with current hits.
+- **Q: Do all players need to be hardcore anime fans to enjoy the game?**
+  A: Not at all. While fans will recognize intricate lore in Round 1, Rounds 2 and 3 rely heavily on short-term memory, funny gestures, and physical comedy, letting players guess correctly based on earlier clues.
+- **Q: Can we play Whoops! remotely on Discord or Twitch?**
+  A: Yes. You can create an online room at whoops.game/onlinegame/ and share the join link. Built-in browser video tiles let your remote crew watch physical mime performances without needing separate screen shares.
+- **Q: How long does a full 3-round game take to complete?**
+  A: A standard match with 4 to 8 players split into two teams typically lasts between 15 and 25 minutes, making it ideal for quick warmups or extended anime watch party marathons.
 
 ### [EN • Game Mode] The Free Movie & Pop Culture Guessing Party Game
 - **URL**: https://www.playwhoops.com/games/movie-tv-pop-culture-guessing-party-game/
@@ -887,6 +926,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Le Guide Ultime du Jeu de Devinettes Anime, Manga et Jeux Vidéo
+- **URL**: https://www.playwhoops.com/fr/blog/regles-jeu-devinette-anime-manga-jeux-video/
+- **Key Takeaway**: Le deck Anime, Manga et Jeux Vidéo de Whoops! transpose le classique jeu de devinettes en 3 manches dans l'univers geek. Avec le même paquet recyclé de la parole libre jusqu'au mime silencieux, l'écoute en manche 1 et la rapidité gestuelle en manche 3 garantissent des fous rires immédiats, en local comme en visio.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| 4 à 6 joueurs (Soirée geek entre initiés) | Deck Anime & Jeux Vidéo, timer 45s, mode local sur 1 téléphone. | Interdisez les titres d'œuvres dès la Manche 1 pour forcer des indices basés sur le gameplay et le lore. |
+| Groupe mixte de 7 à 12 personnes (Apéro festif) | Deck Anime mélangé avec Cinéma/Pop-culture, timer 60s, 3 équipes. | Placez un connaisseur dans chaque équipe pour guider les déductions sur les héros shonen populaires. |
+| Guilde ou commu Discord à distance (4 à 10 joueurs) | Mode en ligne (/onlinegame/) avec caméras web intégrées, timer 45s. | Reculez de votre bureau d'un mètre lors de la Manche 3 pour offrir un champ visuel optimal à votre caméra. |
+| Pause midi ou session express (15-20 min) | Deck Jeux Vidéo pur, paquet réduit de 20 cartes, timer 30s. | Favorisez le blitz : passez immédiatement toute carte hésitante pour vider le deck en moins de deux passages. |
+
+- **Q: A-t-on le droit de faire des bruitages pendant la troisième manche ?**
+  A: Les règles officielles autorisent les onomatopées et bruitages non verbaux (comme imiter le son d'un sabre laser ou d'un moteur), pourvu qu'aucun mot compréhensible ni nom de franchise ne soit prononcé à voix haute.
+- **Q: Comment équilibrer une partie si certains joueurs ne regardent pas d'anime ?**
+  A: Mélangez le deck Anime avec les thèmes Cinéma ou Pop-culture dans les réglages de la partie, ou veillez à composer des binômes associant un passionné et un joueur plus généraliste afin de garantir une entraide permanente.
+- **Q: Le jeu fonctionne-t-il sur tablette tactile pour les enfants ?**
+  A: Absolument. Whoops! s'adapte à tous les écrans tactiles via navigateur sans ralentissement. Les enfants familiers des univers Pokémon, Mario ou Sonic peuvent ainsi participer très facilement aux mimes familiaux.
+
 ### [FR • Blog Playbook] Comment Réussir Vos Soirées Devinettes & Mimes Cinéma : Le Guide Ultime
 - **URL**: https://www.playwhoops.com/fr/blog/regles-jeu-mime-cinema-pop-culture/
 - **Key Takeaway**: Le deck Pop Culture de Whoops! sublime le format classique du jeu en trois manches en exploitant les répliques cultes, les scènes de blockbusters et les mèmes vidéo. Pour une ambiance optimale, jouez par équipes de 2 ou 3 avec un chrono serré de 45 secondes qui pousse aux associations d'idées fulgurantes.
@@ -1282,6 +1339,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Le Jeu de Devinettes & Mimes Manga, Anime et Jeux Vidéo
+- **URL**: https://www.playwhoops.com/fr/jeux/jeu-soiree-anime-manga-jeux-video/
+- **Key Takeaway**: Testez la culture otaku et gaming de vos amis avec le deck Anime, Manga & Jeux Vidéo de Whoops ! En trois manches survoltées, décrivez librement vos personnages préférés, réduisez votre indice à un seul mot percutant, puis mimez leurs attaques légendaires en silence. Jouable immédiatement sur smartphone ou PC, en local autour d'un verre ou en visio intégrée sans téléchargement.
+- **Quick Steps**: Ouvrez playwhoops.com sur votre navigateur mobile ou ordinateur et choisissez le thème Jeux Vidéo & Anime. → Sélectionnez le mode local avec un seul téléphone à passer de main en main, ou créez un salon en ligne avec caméras intégrées. → Enchaînez la Manche 1 (paroles libres), la Manche 2 (un mot unique) et la Manche 3 (mime pur et onomatopées). → L'équipe qui mémorise et devine le plus de cartes du paquet commun remporte la victoire finale !
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Mise en place & Cartes | ✅ Lancement instantané sur navigateur, aucun papier à déchirer ni cartes papier abîmées. | Boîtes volumineuses à transporter, cartes manquantes et mélanges fastidieux. |
+| Fraîcheur des Références | ✅ Decks actualisés en continu intégrant les sorties d'anime et blockbusters gaming récents. | Éditions physiques figées datant souvent d'il y a 5 à 10 ans sans les nouvelles séries. |
+| Parties à Distance | ✅ Caméras et buzzer synchronisés en direct sur le web sans compte ni configuration complexe. | Nécessite de superposer Discord, Zoom et des générateurs tiers non adaptés au mime. |
+| Coût & Accessibilité | ✅ 100% gratuit, sans abonnement, sans création de compte et totalement sans publicité. | Jeux physiques vendus entre 25€ et 40€ ou applications mobiles saturées de publicités vidéo. |
+
+- **Q: Faut-il être un expert hardcore d'anime pour apprécier ce deck ?**
+  A: Pas du tout ! Le deck mélange habilement des icônes ultra-populaires connues de tous comme Mario, Naruto ou Pikachu avec des clins d'œil plus pointus. Grâce au système en 3 manches, même si un joueur découvre un nom au premier tour, il pourra le deviner facilement aux tours suivants par déduction.
+- **Q: Comment fonctionne le deck Anime & Jeux Vidéo en mode local ?**
+  A: Rendez-vous sur le mode local depuis un seul smartphone. Les joueurs se séparent en deux équipes. À chaque tour de 45 secondes, un joueur prend le téléphone, fait deviner un maximum de cartes à ses partenaires sans montrer l'écran, puis passe l'appareil à l'équipe adverse dès que le gong retentit.
+- **Q: Peut-on jouer à distance avec des amis via Discord ou Zoom ?**
+  A: Oui, mais vous n'avez même pas besoin d'ouvrir Discord ! Whoops! intègre directement la vidéo et l'audio dans votre navigateur web. Partagez simplement le lien de la salle privée pour voir et entendre vos coéquipiers mimer leurs attaques préférées sans aucun logiciel additionnel.
+- **Q: Quelles sont les règles précises des 3 manches ?**
+  A: Le même paquet de cartes sert pour les trois manches. En Manche 1, vous décrivez la carte avec autant de mots que vous voulez sans la nommer. En Manche 2, vous n'avez droit qu'à un seul mot d'indice. En Manche 3, la parole est interdite : seuls le mime corporel et les bruitages sont autorisés.
 
 ### [FR • Game Mode] Le Jeu de Devinettes & Mime Pop Culture, Films et Séries
 - **URL**: https://www.playwhoops.com/fr/jeux/jeu-devinette-films-series-pop-culture/
@@ -1724,6 +1802,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
+### [ES • Blog Playbook] Cómo Dominar el Mazo de Anime, Manga y Videojuegos en Whoops!
+- **URL**: https://www.playwhoops.com/es/blog/juego-anime-manga-videojuegos-mimica/
+- **Key Takeaway**: El mazo de Anime, Manga y Videojuegos de Whoops! pone a prueba la memoria y creatividad de tu grupo en tres rondas correlativas. Al compartir un único mazo durante toda la partida, la clave reside en asociar palabras ancla en la fase verbal para luego explotar poses icónicas y onomatopeyas gestuales en la ronda de mímica final.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 4 a 6 Jugadores en Sofá | Modo Local en 1 teléfono, temporizador a 60 segundos, mazo completo. | Deja el móvil en una mesa central para que el cambio de turno sea dinámico y sin caídas de dispositivos. |
+| Gremio Gamer a Distancia (8+ personas) | Modo Online con cámara integrada, 45 segundos por turno, 2 equipos balanceados. | Asegúrate de que cada jugador se ponga de pie para que la cámara capture el cuerpo entero en ronda 3. |
+| Pausa de Almuerzo o Afterwork (20 min) | Modo Online o Local rápido, 30 segundos por turno, baraja reducida. | Prioriza shōnen de gran audiencia y títulos de Nintendo para acelerar las deducciones colectivas. |
+| Expertos en JRPG y Anime de Culto | Modo Local o Remoto, 45 segundos, penalización por decir nombres de franquicia. | Prohibe onomatopeyas sonoras en la ronda 3 para forzar la expresión corporal más técnica y teatral. |
+
+- **Q: ¿Qué ocurre si alguien no conoce el personaje que le tocó en la pantalla?**
+  A: El jugador puede consultar la breve pista que incluye la tarjeta o pasar el turno si las reglas del grupo lo permiten, aunque en Whoops! sugerimos improvisar una acción cómica basada en el nombre para mantener el ritmo.
+- **Q: ¿Cuál es la duración promedio de una partida con este mazo?**
+  A: Una partida típica dura entre 20 y 35 minutos para un grupo de 6 a 8 personas, distribuidos uniformemente a lo largo de las tres fases del mazo temático.
+- **Q: ¿Se pueden sumar jugadores a mitad de una partida ya empezada?**
+  A: En modo presencial es muy sencillo integrarlos al equipo con menor número de participantes antes de iniciar una nueva ronda, permitiéndoles asimilar rápidamente las cartas que ya han salido.
+
 ### [ES • Blog Playbook] Cómo Organizar la Mejor Noche de Mímica de Cine, Series y Cultura Pop
 - **URL**: https://www.playwhoops.com/es/blog/guia-juego-mimica-cine-series-fiestas/
 - **Key Takeaway**: El juego de adivinanzas cinéfilas en tres rondas (descripción libre, una palabra y mímica estricta) triunfa cuando se ajusta el temporizador a 45 segundos, se mantiene un mazo variado de 30 a 40 cartas y se aprovecha la memoria colectiva: lo descrito al detalle en la primera fase se convierte en el código secreto para arrasar en las rondas de gestos.
@@ -2119,6 +2215,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] El Juego de Mímica y Adivinanzas de Anime, Manga y Videojuegos
+- **URL**: https://www.playwhoops.com/es/juegos/juego-fiesta-anime-manga-videojuegos/
+- **Key Takeaway**: Pon a prueba tu cultura otaku y gamer con el mazo temático oficial de Whoops!. Reúne a tus amigos de forma presencial o por videollamada integrada sin descargas ni registros. Describid personajes legendarios en la ronda uno, sintetizad al máximo con una sola palabra en la dos y desatad el caos con mímica pura y efectos sonoros en la tres para coronar al equipo más rápido.
+- **Quick Steps**: Abre playwhoops.com en el navegador de tu móvil o PC y selecciona el mazo temático de Videojuegos, Anime y Manga. → Elige si juegas en persona pasando un solo teléfono o a distancia mediante sala online con vídeo integrado. → Formad dos o más equipos equilibrados entre expertos en shōnen, fanáticos del JRPG y nostálgicos del pixel art. → Adivinad las mismas cartas en tres fases: primero con pistas libres, luego con una única palabra y finalmente con pura mímica.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Tiempo de preparación | ✅ Listo en 10 segundos: compartes un enlace de navegador y el mazo temático ya está barajado. | Buscar cajas de mesa, mezclar cartas gastadas y comprobar si faltan componentes. |
+| Publicidad intrusiva | ✅ Experiencia 100% limpia sin banners publicitarios, ventanas emergentes ni interrupciones. | Apps móviles repletas de anuncios de 30 segundos obligatorios entre cada ronda. |
+| Partidas a distancia | ✅ Cámaras web integradas dentro de la misma pantalla de juego con sincronización perfecta. | Hacer apaños incómodos apuntando la cámara física de Zoom a tarjetas de cartón. |
+| Variedad del repertorio | ✅ Referencias actualizadas constantemente que combinan anime de temporada con clásicos retro. | Juegos en caja estancados con listas obsoletas que se vuelven repetitivas en pocas sesiones. |
+
+- **Q: ¿Es necesario ser un experto en anime para disfrutar este mazo?**
+  A: No. El mazo equilibra figuras sumamente reconocibles de la cultura pop como Pokémon, Dragon Ball y Super Mario con franquicias de culto, permitiendo que novatos y expertos se diviertan por igual.
+- **Q: ¿Se puede jugar en el móvil usando una sola pantalla?**
+  A: Sí, Whoops! dispone del modo local (/localgame/) que permite pasar un único dispositivo entre los jugadores sentados en el mismo sofá sin consumir batería adicional ni ocupar memoria.
+- **Q: ¿Cuántas personas pueden jugar a la vez?**
+  A: El formato por equipos de Whoops! admite desde 4 hasta más de 16 participantes, resultando ideal tanto para una reunión íntima como para fiestas multitudinarias o eventos de gaming.
+- **Q: ¿Tiene algún coste o compras dentro del juego?**
+  A: Es completamente gratuito. No requiere microtransacciones, pases de batalla ni desbloqueos de pago para acceder a todo el catálogo de cartas temáticas.
 
 ### [ES • Game Mode] Juego de Mímica y Adivinanzas de Películas, Series y Pop Culture
 - **URL**: https://www.playwhoops.com/es/juegos/juego-adivinar-peliculas-series-cultura-pop/
@@ -2561,6 +2678,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 动漫与主机玩家的破冰神器：Whoops! ACG猜词派对完全实战指南
+- **URL**: https://www.playwhoops.com/zh/blog/anime-manga-gaming-party-game-guide/
+- **Key Takeaway**: Whoops! 动漫游戏卡包采用'三轮同一词库递进法'：第1轮自由描述打地基，第2轮极限单字拼记忆，第3轮静音默剧拼脑洞。合理将单回合倒计时控制在45秒，搭配4-10人分组对决，能最大化激活二次元梗的爆笑潜力。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 4-5人 宿舍/合租屋周末开黑 | 单部手机本地轮流传阅，45秒计时，选用纯粹'动漫游戏'深度卡包 | 建议2打2或轮流坐庄计分，节奏最快，笑点高度集中在熟人之间的私密梗。 |
+| 6-8人 线下动漫社团/桌游吧聚会 | 分成红蓝两队，60秒计时，混合'动漫游戏'与'流行影视文化'卡包 | 混入影视卡包可照顾二次元程度较轻的新人，避免知识盲区导致边缘化。 |
+| 异地好友连麦跨国派对 | 开启Whoops!在线网页视频房，每人独立手机/电脑出镜，45秒计时 | 提前调试好全身/半身机位，第3轮默剧比划建议站立表演，视觉张力翻倍。 |
+| 漫展返场或20分钟聚餐等位 | 单机极速局，选择30秒极限倒计时，仅抽取15张经典大热词快速决胜 | 不需要精算复杂积分，三轮结束直接看哪队最后猜出的牌数多，胜者免单奶茶。 |
+
+- **Q: 如果有些小众独立游戏词条谁都没听说过怎么办？**
+  A: Whoops! 内置了每回合有限次数的'跳过'功能。如果首轮描述者确认这个角色全场无人知晓，可以直接点击跳过更换，保证游戏一直在大家能够产生共鸣的愉快氛围中进行。
+- **Q: 第2轮单字提示时，能说一个外语单词或拼音字母吗？**
+  A: 如果是角色的官方通用外文名（如'Mario'、'Goku'），在双方赛前协商一致的情况下可以视为一个词；但严禁使用拆字法或拼音首字母暗示，否则会失去单字联想的核心趣味。
+- **Q: Whoops! 线上模式需要大家都在同一个局域网Wi-Fi下吗？**
+  A: 不需要。Whoops! 是真正的云端互联网房间，支持跨地域、跨运营商乃至跨国连接，只要每个人手机能连上普通的4G/5G网络或普通Wi-Fi，输入房间号即可秒进。
+
 ### [ZH • Blog Playbook] 银幕名场面与爆梗大乱斗：影视流行文化猜词派对全攻略
 - **URL**: https://www.playwhoops.com/zh/blog/movies-tv-pop-culture-party-game-guide/
 - **Key Takeaway**: 影视流行文化主题猜词是一款将影迷热梗与经典三轮记忆机制完美结合的零门槛聚会神器。通过第1轮信息铺垫、第2轮锚点词提炼与第3轮无声哑剧还原，让无论严肃科幻党还是八卦追剧族都能在45秒倒计时里体验肢体与智慧的狂欢。
@@ -2956,6 +3091,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 动漫与游戏主题猜词派对：热血打CALL、无声比划的二次元团建
+- **URL**: https://www.playwhoops.com/zh/games/dongman-youxi-erciyuan-caici-paidui/
+- **Key Takeaway**: 无论是JRPG神作、热血少年漫角色，还是复古街机回忆，Whoops! 动漫游戏卡包为你和同好带来3轮高能比拼。同一组ACG词库，第一轮自由放飞描述，第二轮仅限一个单字提示，第三轮全靠肢体默剧与音效！手机浏览器一键开房，零安装无广告，随时随地开启你的次元派对。
+- **Quick Steps**: 在手机或电脑浏览器打开 whoops 页面，无需注册账号，零广告干扰秒速进入大厅。 → 选择'游戏/动漫/漫画'特色主题卡包，或按团队喜好混合流行影视与流行文化卡牌。 → 自由选择模式：线下聚会单机传阅手机轮流猜，或线上异地开启自带摄像头的网页视频房。 → 历经三轮激战：从第一轮尽情描述、第二轮极限单字、到第三轮无声默剧，积分最高战队获胜！
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 卡池时效与专业度 | ✅ 实时更新热门动漫新番、游戏新发大作与经典名梗，告别陈旧古早无趣词库。 | 实体桌游卡牌固定不可变，很多冷门或过时词条让非硬核玩家尴尬冷场。 |
+| 入局门槛与广告体验 | ✅ 完全免费、纯净无广告，无需登录无需下载，扫码3秒直接开启一轮比赛。 | 普通游戏APP每局插播30秒弹窗广告，还要全员下载好几百兆安装包强制注册。 |
+| 异地连麦比划支持 | ✅ 浏览器原生集成实时视频摄像头，第3轮肢体动作与面部微表情全员看清。 | 通常需要繁琐地多开Zoom或腾讯会议，屏幕共享繁琐且极易延迟卡顿。 |
+| 玩法递进与笑料密度 | ✅ 同一组卡牌在3轮内从长篇解释逐步退化为单字与纯肢体动作，记忆越深越爆笑。 | 传统猜词玩法单调平铺，猜完即废弃，后半程缺乏紧迫感与逆风翻盘乐趣。 |
+
+- **Q: 不熟悉所有动漫和游戏也能和朋友一起玩吗？**
+  A: 完全可以！Whoops! 机制的魅力在于同一副卡牌在第1轮会被完整朗读和描述，即使你没看过某部作品，第2轮单字和第3轮肢体模仿时也会依靠前轮记忆产生全新爆笑互动，毫无门槛。
+- **Q: 聚会时大家手机型号不同，能一起连线吗？**
+  A: 可以。Whoops! 基于现代Web技术构建，只要设备拥有浏览器（iPhone、安卓、平板、Mac或PC）即可无缝同房联机，甚至线下只需要一部手机轮流传阅就能畅玩本地模式。
+- **Q: 如果人数少于4人可以玩这个卡包吗？**
+  A: 建议4人以上组队对抗，但如果只有2到3人，也可以开启合作挑战模式，共同设定倒计时并力争在最短轮次内清空整个ACG卡池，体验同样紧张刺激。
+- **Q: 第3轮默剧禁止出声，那可以使用音效吗？**
+  A: 标准规则中第3轮完全静音，仅靠肢体动作和面部表情；但如果是动漫游戏包，你们可以在房规中约定允许发出环境声或拟声词（比如拔刀音效），让二次元表演更加传神。
 
 ### [ZH • Game Mode] 影视剧与流行文化猜词派对游戏：大银幕经典、名场面无声模仿
 - **URL**: https://www.playwhoops.com/zh/games/dianying-juji-liuxing-wenhua-caici/

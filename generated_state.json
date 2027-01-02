@@ -1,6 +1,6 @@
 {
   "gsc_quota_date": "2027-01-02",
-  "gsc_quota_count": 1,
+  "gsc_quota_count": 2,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -1112,6 +1112,59 @@
           "blog_desc": "深度解析流行影视主题猜词玩法：从自由描述、单字暗号到名场面哑剧模仿。针对4至16人聚会提供计时器配置、记忆链策略与爆笑破冰秘籍。",
           "blog_path": "/zh/blog/movies-tv-pop-culture-party-game-guide/",
           "blog_url": "https://www.playwhoops.com/zh/blog/movies-tv-pop-culture-party-game-guide/"
+        }
+      }
+    },
+    {
+      "id": "anime-manga-video-games-party-deck",
+      "theme": "day",
+      "focus": "whoops",
+      "legacy_fr_html": "",
+      "updated_at": "2027-01-02",
+      "langs": {
+        "en": {
+          "label": "Anime & Gaming Deck",
+          "h1": "Anime, Manga & Video Games Charades & Guessing Deck",
+          "meta_desc": "Play the ultimate anime, manga, and video game guessing party game! Describe, one-word clue, and mime iconic heroes and bosses in your browser for free.",
+          "landing_path": "/games/anime-manga-video-game-party-guessing-game/",
+          "landing_url": "https://www.playwhoops.com/games/anime-manga-video-game-party-guessing-game/",
+          "blog_title": "The Ultimate Guide to Hosting an Anime & Video Game Party Night",
+          "blog_desc": "Level up game night with our anime and video game charades guide. Master 3-round rules, optimal timer setups, and clutch mime strategies for every squad.",
+          "blog_path": "/blog/anime-gaming-charades-party-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/anime-gaming-charades-party-guide/"
+        },
+        "fr": {
+          "label": "Deck Anime & Jeux Vidéo",
+          "h1": "Le Jeu de Devinettes & Mimes Manga, Anime et Jeux Vidéo",
+          "meta_desc": "Faites deviner héros shonen, boss cultes et légendes du jeu vidéo en 3 manches intenses. Gratuit sur navigateur, sans appli ni pub !",
+          "landing_path": "/fr/jeux/jeu-soiree-anime-manga-jeux-video/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/jeu-soiree-anime-manga-jeux-video/",
+          "blog_title": "Le Guide Ultime du Jeu de Devinettes Anime, Manga et Jeux Vidéo",
+          "blog_desc": "Anime, manga et jeux vidéo : maîtrisez les 3 manches de Whoops! Règles, astuces de mime, timers idéaux et guide complet pour vos soirées.",
+          "blog_path": "/fr/blog/regles-jeu-devinette-anime-manga-jeux-video/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/regles-jeu-devinette-anime-manga-jeux-video/"
+        },
+        "es": {
+          "label": "Mazo Anime y Gaming",
+          "h1": "El Juego de Mímica y Adivinanzas de Anime, Manga y Videojuegos",
+          "meta_desc": "Adivina y haz mímica de iconos del anime, shōnen y videojuegos retro en 3 rondas. Gratis en tu navegador, sin descargas ni anuncios molestos.",
+          "landing_path": "/es/juegos/juego-fiesta-anime-manga-videojuegos/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/juego-fiesta-anime-manga-videojuegos/",
+          "blog_title": "Cómo Dominar el Mazo de Anime, Manga y Videojuegos en Whoops!",
+          "blog_desc": "Aprende a dominar el mazo otaku y gamer de Whoops! en 3 rondas. Tácticas de mímica, gestión de temporizadores y combinaciones para triunfar.",
+          "blog_path": "/es/blog/juego-anime-manga-videojuegos-mimica/",
+          "blog_url": "https://www.playwhoops.com/es/blog/juego-anime-manga-videojuegos-mimica/"
+        },
+        "zh": {
+          "label": "动漫游戏派对猜词",
+          "h1": "动漫与游戏主题猜词派对：热血打CALL、无声比划的二次元团建",
+          "meta_desc": "专为二次元与主机玩家打造的猜测派对卡包！从热血少年漫到复古主机神作，自由描述、单字提示与静音动作三轮比拼。手机开黑免下载无广告，即开即玩！",
+          "landing_path": "/zh/games/dongman-youxi-erciyuan-caici-paidui/",
+          "landing_url": "https://www.playwhoops.com/zh/games/dongman-youxi-erciyuan-caici-paidui/",
+          "blog_title": "动漫与主机玩家的破冰神器：Whoops! ACG猜词派对完全实战指南",
+          "blog_desc": "如何在聚会中组织一场高能爆笑的动漫游戏猜词局？详解Whoops!三轮递进规则、倒计时设置技巧、4至12人分组策略及高分默剧拟态实操秘籍。",
+          "blog_path": "/zh/blog/anime-manga-gaming-party-game-guide/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/anime-manga-gaming-party-game-guide/"
         }
       }
     }
