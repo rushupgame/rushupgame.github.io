@@ -1,7 +1,7 @@
 # Whoops! & The Night of the Wolves — Complete Knowledge Corpus (llms-full.txt)
 
 > Canonical Domain: https://www.playwhoops.com/
-> Last Updated: 2027-01-01
+> Last Updated: 2027-01-02
 > Publisher: Whoops! S.A.S
 > Supported Languages: English (`en` at `/`), Français (`fr` at `/fr/`), Español (`es` at `/es/`), 简体中文 (`zh` at `/zh/`)
 
@@ -67,6 +67,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 | Kids Mode | Family Mode (Cuddly Toys) | Mode Famille (Doudous) | Modo Familiar (Peluches) | 亲子家庭温和模式（毛绒玩具） |
 
 ## 6. Published Playbooks, Mode Guides & Verified FAQs
+
+### [EN • Blog Playbook] How to Host the Ultimate Movie and Pop Culture Guessing Night
+- **URL**: https://www.playwhoops.com/blog/movie-tv-pop-culture-party-game-guide/
+- **Key Takeaway**: Whoops! Movie & Pop Culture edition turns film obsessions and celebrity trivia into an electric living room contest. By carrying the exact same deck across three rounds—from verbose descriptions to one-word clues and silent physical mimes—players rely on collective memory rather than encyclopedic movie facts. Use 45-second turn timers and balanced teams to keep energy soaring throughout dinner parties.
+
+| Group / Scenario | Recommended Setup | Pro Host Tip |
+| --- | --- | --- |
+| 4 to 6 players (Casual dinner party) | Local Pass-and-Play, 60-second timer, full Pop Culture & Movie deck | Give players extra time in Round 1 to build detailed movie descriptions that pay off in later rounds. |
+| 8 to 12 players (Big party / Cinephile night) | Local or 2-team pass-and-play, 45-second timer, 40 to 50 cards | Enforce strict silence from the non-guessing team to avoid giving away accidental auditory clues. |
+| Mixed Generations (Teens & Parents) | Pass-and-Play, 45-second timer, Movies/TV mixed with Pop Culture | Encourage teams to cross-pollinate 90s film classics with modern viral streaming series. |
+| Remote / Hybrid Video Hangout | Online Video Mode (/onlinegame/), 45-second timer, webcam enabled | Position cameras at chest-height so full-body gestures in Round 3 mimes stay completely in frame. |
+
+- **Q: What happens if a player has never seen the movie on their card?**
+  A: In Whoops!, you never need to have watched the film to describe it effectively. You can break down the literal words in the title, describe familiar memes, or reference famous actors associated with it. Furthermore, once that card is described in Round 1, everyone knows it for Rounds 2 and 3.
+- **Q: What are the strict rules for Round 2 single-word clues?**
+  A: In Round 2, the clue-giver may utter exactly one single word, with zero gestures, sound effects, or follow-up syllables. Compound words that are hyphenated or recognized as single dictionary entries are generally allowed, but saying 'uh' or repeating the word resets your turn depending on house rules.
+- **Q: How do sound effects work in Round 3 movie mimes?**
+  A: Players are prohibited from speaking words, but non-verbal vocalizations and physical sound effects are fully legal in Round 3. You can whistle signature film themes, buzz like a lightsaber, roar like a monster, or clap your hands together to mimic thunder and gunshots.
 
 ### [EN • Blog Playbook] Why Mobile Charades Apps Stole Your Fun (And How to Play 100% Free)
 - **URL**: https://www.playwhoops.com/blog/free-heads-up-charades-alternative-guide/
@@ -427,6 +445,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Yes. In Whoops!, late arrivals can easily join an existing team between round transitions without resetting scores. In Night of the Wolves, they can jump into the next short match or take over an AI bot slot immediately.
 - **Q: Do we need strong Wi-Fi or high-end devices to play?**
   A: No. Whoops! local mode requires only one smartphone passed around the circle with minimal data usage. Online games run smoothly in standard mobile browsers on iOS, Android, Mac, or PC without taxing your home network.
+
+### [EN • Game Mode] The Free Movie & Pop Culture Guessing Party Game
+- **URL**: https://www.playwhoops.com/games/movie-tv-pop-culture-guessing-party-game/
+- **Key Takeaway**: Whoops! brings cinema buffs, binge-watchers, and meme enthusiasts together with a fast-paced three-round guessing challenge. You will explain famous movies and celebrity icons with unlimited words in Round 1, narrow your clue to a single punchy word in Round 2, and act them out silently in Round 3. Play instantly in any web browser on one shared phone or across remote video rooms without downloads, accounts, or annoying ads.
+- **Quick Steps**: Open playwhoops.com on any browser, pick the Movies, TV & Pop Culture deck, and select Local Pass-and-Play or Online Video. → Form two or more rival cinema squads and set your round timers between 30 and 60 seconds per turn. → Tackle Round 1 with full verbal descriptions, using as many cinematic clues as needed without saying the card title. → Recycle the exact same deck for Round 2 (one single clue word) and Round 3 (silent miming with sound effects) to crown the champions.
+
+| Feature | Whoops! & Night of the Wolves | Physical Boxes / Ad-Heavy Apps |
+| --- | --- | --- |
+| Game Setup Speed | ✅ Instant 5-second launch in any browser with automated timers, scoring, and zero physical cards to shuffle or lose. | 10-15 minutes unpacking cardboard timers, sorting worn physical paper cards, and explaining rulebooks. |
+| Pop Culture Relevance | ✅ Regularly updated with current streaming series, trending memes, modern Oscar winners, and viral pop icons. | Outdated trivia cards frozen in the year the box was printed, alienating younger or modern viewers. |
+| Remote Friend Support | ✅ Built-in browser video cameras let long-distance film lovers join seamlessly across desktop or mobile screens. | Requires awkward third-party Zoom setups, multiple screens, or physical webcams pointed at paper cards. |
+| Cost and Interruption | ✅ Totally free with zero banner ads, no forced full-screen video commercials, and no locked deck paywalls. | Costly $30 physical expansions or ad-riddled apps forcing 30-second unskippable commercial breaks every round. |
+
+- **Q: What makes Whoops! different from traditional movie charades?**
+  A: Unlike static charades, Whoops! cycles the exact same customized deck through three escalating rounds. In Round 1 you describe the movie or star freely, in Round 2 you reduce that knowledge to a single clue word, and in Round 3 you act it out physically. This creates hilarious callbacks and levels the playing field between casual viewers and hardcore film buffs.
+- **Q: Can casual viewers enjoy this movie deck alongside hardcore cinephiles?**
+  A: Yes, because the game rewards memory and association as much as trivia knowledge. Even if a player does not know every obscure director, they will hear the card explained thoroughly in Round 1. By Rounds 2 and 3, everyone shares the same inside jokes and can guess instantly based on recurring gestures or audio clues.
+- **Q: How many players can participate in a Whoops! pop culture game?**
+  A: Whoops! accommodates anywhere from 4 to 20+ players divided into two or three teams. In local pass-and-play mode, the entire living room shares a single smartphone. In online mode, players connect from individual laptops, tablets, or phones with built-in multi-participant video feeds visible directly in the browser.
+- **Q: Do players need to download an app or create an account to join?**
+  A: No. Whoops! runs 100% in your web browser. You never need to install software from the App Store or Google Play, register an email address, or input payment details. You simply open the website, choose the pop culture deck, share the four-letter room code, and start playing immediately.
 
 ### [EN • Game Mode] The 100% Free, Ad-Free Heads Up & Charades Party Game
 - **URL**: https://www.playwhoops.com/games/free-ad-free-charades-heads-up-alternative/
@@ -848,6 +887,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: How long does a game session take before the midnight countdown?**
   A: A standard 3-round match of Whoops! takes 20 to 35 minutes depending on chosen deck size, while One Night Werewolf takes just 5 to 7 minutes. They fit neatly between cocktail refills and midnight champagne toasts.
 
+### [FR • Blog Playbook] Comment Réussir Vos Soirées Devinettes & Mimes Cinéma : Le Guide Ultime
+- **URL**: https://www.playwhoops.com/fr/blog/regles-jeu-mime-cinema-pop-culture/
+- **Key Takeaway**: Le deck Pop Culture de Whoops! sublime le format classique du jeu en trois manches en exploitant les répliques cultes, les scènes de blockbusters et les mèmes vidéo. Pour une ambiance optimale, jouez par équipes de 2 ou 3 avec un chrono serré de 45 secondes qui pousse aux associations d'idées fulgurantes.
+
+| Groupe / Situation | Réglage recommandé | Astuce d'animateur |
+| --- | --- | --- |
+| Apéro 4 à 6 cinéphiles avertis | Deck Pop Culture pur, timer 45s, 2 équipes équilibrées | Misez sur des mots uniques ultra-spécifiques (objets cultes, accessoires) pour enchaîner 6 cartes par tour. |
+| Dîner de famille mixte (ados + parents) | Decks Pop Culture + Histoire/Géo, timer 60s, 3 équipes | Associez un ado et un adulte par binôme pour couvrir les classiques vintage et les séries récentes. |
+| Soirée vidéo à distance (4 à 8 joueurs) | Mode en ligne avec webcams (/onlinegame/), timer 60s | Reculez légèrement de votre caméra avant la manche 3 pour laisser voir vos bras et votre buste. |
+| Session express de 15 minutes | Deck Pop Culture, paquet réduit à 20 cartes, timer 45s | Enchaînez les trois manches sans pause : la rétention mémorielle est maximale et l'ambiance électrique. |
+
+- **Q: Que faire si personne dans l'équipe ne connaît le film tiré au sort ?**
+  A: Les règles Whoops! permettent généralement de passer une carte si l'équipe est totalement bloquée. Cependant, en manche 1, vous pouvez tenter de décrire phonétiquement ou décomposer les syllabes pour inciter vos partenaires à deviner le titre même sans connaître l'œuvre.
+- **Q: Peut-on fredonner la musique originale pendant la manche de mime ?**
+  A: La règle officielle de la troisième manche impose un silence strict ou uniquement des onomatopées mécaniques selon les variantes convenues entre joueurs. Pour préserver tout le sel du mime muet, il est vivement conseillé d'interdire le chant des bandes originales.
+- **Q: Comment équilibrer les équipes si un participant est un expert absolu en cinéma ?**
+  A: La meilleure approche consiste à le séparer des autres cinéphiles réguliers et à lui associer un joueur plus novice. L'expert devra adapter son vocabulaire et ses indices en manche 2 pour être compris de son binôme, ce qui rééquilibre naturellement la compétition.
+
 ### [FR • Blog Playbook] L'alternative gratuite à Heads Up et aux jeux de charades sur mobile
 - **URL**: https://www.playwhoops.com/fr/blog/alternative-gratuite-heads-up-charades-sans-pub/
 - **Key Takeaway**: Les applications populaires de devinettes comme Heads Up sont devenues de véritables pièges à abonnements hebdomadaires et nids à publicités intrusives. En utilisant Whoops! directement sur navigateur web, vous bénéficiez d'un jeu de devinettes et mimes en trois manches 100 % gratuit, sans installation, jouable en local ou en vidéo à distance avec plus de 25 thèmes sans pub.
@@ -1225,6 +1282,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Tout à fait ! Whoops! et La Nuit des Loups proposent des modes en ligne avec webcams directement intégrées au navigateur web. Votre famille à distance peut se joindre au repas virtuel, voir les visages en direct et débattre ou mimer comme s'ils étaient assis à la table du réveillon.
 - **Q: Le réseau Wi-Fi de la maison est-il obligatoire pour jouer ?**
   A: Une simple connexion 4G ou 5G sur le téléphone hôte suffit amplement, car les jeux Whoops! sont extrêmement légers en données. Une fois la page chargée dans votre navigateur web, les échanges de données restent minimes, garantissant une fluidité parfaite même dans les maisons de campagne.
+
+### [FR • Game Mode] Le Jeu de Devinettes & Mime Pop Culture, Films et Séries
+- **URL**: https://www.playwhoops.com/fr/jeux/jeu-devinette-films-series-pop-culture/
+- **Key Takeaway**: Transformez votre salon ou vos soirées à distance en quiz cinéma mémorable avec le deck Films, Séries & Pop Culture de Whoops!. En trois manches explosives, décrivez librement, résumez en un seul mot puis mimez vos scènes, blockbusters et répliques légendaires. Gratuit, sans pub ni installation, directement dans votre navigateur.
+- **Quick Steps**: Ouvrez playwhoops.com sur n'importe quel smartphone, tablette ou ordinateur sans créer de compte. → Sélectionnez le mode local avec un seul téléphone à faire tourner ou le mode en ligne avec vidéo intégrée. → Activez le deck cinéma 'Films, Séries & Pop Culture' et définissez le compte à rebours par tour (45 ou 60 secondes). → Enchaînez les 3 manches : description libre, un mot unique, puis mime silencieux pour remporter le trophée du cinéphile.
+
+| Critère | Whoops! & Night of the Wolves | Boîtes classiques / Applis à pubs |
+| --- | --- | --- |
+| Temps d'installation | ✅ Instantané : 1 clic dans le navigateur mobile, aucun compte ni rangement | 5 à 10 minutes pour dépoussiérer la boîte, trier les cartes et lire les règles |
+| Expérience sans coupure | ✅ 100% gratuit et sans aucune publicité intrusive pendant la partie | Applications mobiles gratuites saturées de bannières et pop-ups vidéo |
+| Parties à distance | ✅ Visioconférence et buzzers intégrés directement dans l'interface web | Nécessite d'orienter maladroitement une webcam sur des cartes en carton |
+| Fraîcheur des références | ✅ Cartes mises à jour régulièrement avec les sorties streaming et films actuels | Contenu figé à l'année d'impression de la boîte physique |
+
+- **Q: Faut-il être un expert en cinéma pour jouer à Whoops! Pop Culture ?**
+  A: Pas du tout. Les cartes contiennent un mélange équilibré de superproductions cultes, de séries grand public, de répliques célèbres et de célébrités connues de tous. Même avec une culture cinématographique basique, le sens de la déduction et les talents d'acteur font la différence.
+- **Q: Combien de joueurs peuvent participer à une partie ?**
+  A: Whoops! est parfait à partir de 4 joueurs répartis en 2 équipes, et peut accueillir des groupes de 12 personnes ou plus lors de grands dîners ou apéros. Vous pouvez faire tourner un seul smartphone en mode local ou connecter chaque joueur en ligne.
+- **Q: Comment fonctionne la règle des 3 manches avec le même paquet ?**
+  A: En manche 1, vous décrivez chaque carte librement sans la nommer. En manche 2, les cartes sont remélangées et vous ne pouvez donner qu'un seul mot d'indice. En manche 3, les mêmes cartes reviennent et vous devez uniquement les mimer en silence.
+- **Q: Le jeu fonctionne-t-il sur iPhone et Android sans installer d'application ?**
+  A: Oui, Whoops! est entièrement pensé pour le web mobile. Vous lancez simplement Safari, Chrome ou tout autre navigateur moderne sur smartphone, tablette ou ordinateur portable sans passer par l'App Store ou le Google Play Store.
 
 ### [FR • Game Mode] L'alternative 100 % gratuite à Heads Up, sans pub ni téléchargement
 - **URL**: https://www.playwhoops.com/fr/jeux/alternative-gratuite-sans-pub-jeu-devinettes/
@@ -1646,6 +1724,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: Doit-on télécharger une application sur l'App Store ou Google Play ?**
   A: Non, aucun téléchargement n'est requis. Le jeu tourne nativement sur Safari, Chrome, Edge et Firefox sur tous supports (iOS, Android, Mac, PC). Vos proches n'ont qu'à scanner l'écran pour rejoindre l'arène.
 
+### [ES • Blog Playbook] Cómo Organizar la Mejor Noche de Mímica de Cine, Series y Cultura Pop
+- **URL**: https://www.playwhoops.com/es/blog/guia-juego-mimica-cine-series-fiestas/
+- **Key Takeaway**: El juego de adivinanzas cinéfilas en tres rondas (descripción libre, una palabra y mímica estricta) triunfa cuando se ajusta el temporizador a 45 segundos, se mantiene un mazo variado de 30 a 40 cartas y se aprovecha la memoria colectiva: lo descrito al detalle en la primera fase se convierte en el código secreto para arrasar en las rondas de gestos.
+
+| Grupo / Escenario | Configuración ideal | Consejo clave |
+| --- | --- | --- |
+| 4 a 5 jugadores (Reunión íntima) | 30 cartas temáticas, temporizador de 45 segundos, 2 equipos fijos | Permite pasar hasta 2 cartas difíciles por turno para evitar bloqueos prolongados. |
+| 6 a 9 jugadores (Cena con amigos) | 40 cartas temáticas, temporizador de 40 segundos, 2 o 3 equipos | Alterna estrictamente al dador de pistas en cada rotación para que todos actúen. |
+| 10+ jugadores (Fiesta numerosa) | 50 cartas, temporizador de 35 segundos, modo pasar teléfono en círculo | Los miembros del equipo que adivina deben gritar sus respuestas al unísono para ganar tiempo. |
+| Remoto por videollamada | Modo Online Whoops!, vídeo activado en navegador, 45 segundos | Pide a los jugadores que se alejen un metro de la webcam durante la ronda de mímica. |
+
+- **Q: ¿Qué está prohibido hacer durante la Ronda 1 de Whoops!?**
+  A: No se pueden decir partes del título, traducciones literales a otros idiomas, nombres de pila de personajes si forman parte del nombre de la carta, ni rimar con palabras parecidas ('suena como...'). Todo lo demás, incluyendo anécdotas del rodaje o tramas completas, está totalmente permitido.
+- **Q: ¿Se permiten sonidos en la ronda de mímica de películas?**
+  A: En la Ronda 3 de Whoops! se autoriza el uso de efectos sonoros y onomatopeyas corporales (como imitar un disparo láser, el rugido de un dinosaurio o tararear una banda sonora sin letra), siempre que no se vocalice ninguna palabra con significado lingüístico real.
+- **Q: ¿Cuánto tiempo dura una partida completa de 3 rondas?**
+  A: Una partida habitual con un mazo de 35 a 45 cartas y equipos de 6 personas dura entre 25 y 35 minutos. El ritmo es muy ágil porque cada ronda se resuelve más rápido que la anterior debido al conocimiento acumulado de las tarjetas.
+
 ### [ES • Blog Playbook] La mejor alternativa gratis a Heads Up: adiós a las suscripciones y anuncios en juegos de mímica
 - **URL**: https://www.playwhoops.com/es/blog/alternativa-gratis-heads-up-charadas-sin-anuncios/
 - **Key Takeaway**: Si buscas una alternativa a Heads Up y apps de charadas sin pagar suscripciones absurdas ni aguantar anuncios, los juegos de fiesta web como Whoops! son la solución definitiva. Con 1 solo mazo compartido jugado en 3 rondas acumulativas (descripción, una palabra y mímica), juegas al instante en cualquier móvil sin instalar nada.
@@ -2023,6 +2119,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: El Modo Familiar transforma la narrativa del juego clásico de lobos en una historia tierna para niños. En lugar de eliminaciones, los lobos esconden peluches y los magos usan pociones mágicas. Ningún jugador queda eliminado antes de tiempo.
 - **Q: ¿Puedo usar Whoops! si en la cena no tenemos buena conexión Wi-Fi?**
   A: Sí. Los modos de juego local de Whoops! consumen una cantidad mínima de datos web al cargarse en el navegador de tu móvil. Una vez cargada la página, la partida transcurre con fluidez pasándose el teléfono.
+
+### [ES • Game Mode] Juego de Mímica y Adivinanzas de Películas, Series y Pop Culture
+- **URL**: https://www.playwhoops.com/es/juegos/juego-adivinar-peliculas-series-cultura-pop/
+- **Key Takeaway**: Whoops! reinventa las noches de juegos de mesa llevando los mejores clásicos del cine, series de culto e iconos pop a tu pantalla. Con un único mazo compartido que evoluciona a lo largo de tres rondas repletas de tensión cómica —descripción libre, una única palabra clave y mímica silenciosa con efectos sonoros—, pondrás a prueba la complicidad de tus invitados en un teléfono compartido o por videollamada web.
+- **Quick Steps**: Abre playwhoops.com desde cualquier navegador en tu móvil, tablet u ordenador sin instalar ninguna aplicación. → Elige el mazo temático Cine, Series y Cultura Pop y configura el tiempo de turno deseado (de 30 a 60 segundos). → Pásate el teléfono en el salón o envía el enlace privado a tus amigos si jugáis a distancia con videollamada. → Supera las tres rondas acumulando aciertos: describe con pelos y señales, resume en un vocablo y mimetiza sin pudor.
+
+| Criterio | Whoops! & Night of the Wolves | Cajas físicas / Apps con anuncios |
+| --- | --- | --- |
+| Preparación y montaje | ✅ Listo en 10 segundos: basta con pulsar un botón en el navegador y repartir los equipos al instante. | Cajas voluminosas, tableros desgastados, libretas sin lápiz y pérdida recurrente de tarjetas físicas. |
+| Interrupciones y anuncios | ✅ Experiencia totalmente limpia, sin banners, ventanas emergentes ni vídeos patrocinados obligatorios. | Apps gratuitas repletas de publicidad de 30 segundos entre turnos que destruyen el ritmo de la velada. |
+| Juego a distancia | ✅ Cámaras web integradas dentro de la misma pantalla para ver las caras y mímicas de todos los participantes. | Hacer malabares con videollamadas externas mientras alguien sostiene tarjetas físicas frente al objetivo. |
+| Actualización de contenidos | ✅ Mazo vivo con referencias a estrenos de cartelera, series actuales y fenómenos pop de este mismo año. | Ediciones impresas obsoletas con referencias cinematográficas de hace dos décadas que los jóvenes desconocen. |
+
+- **Q: ¿Cómo se juega a Whoops! en la categoría de Cine y Series?**
+  A: Se juega en equipos con un mazo común a través de 3 rondas sucesivas. En la ronda 1 puedes describir la película o actor con frases completas sin decir el título. En la ronda 2 solo puedes pronunciar una palabra pista. En la ronda 3 debes actuar mediante mímica y ruidos. Las mismas cartas pasan de ronda en ronda, premiando la memoria.
+- **Q: ¿Necesitamos descargar una app o crear una cuenta?**
+  A: No. Whoops! funciona de forma nativa en navegadores web móviles y de escritorio como Chrome, Safari o Firefox. No requiere descargas de tiendas de aplicaciones, registros de correo electrónico ni permisos invasivos. Entras en la web, configuras la sala y empiezas a jugar de inmediato.
+- **Q: ¿Cuántas personas pueden jugar a la vez?**
+  A: Whoops! está optimizado para grupos desde 4 hasta más de 16 participantes, divididos equitativamente en dos o más equipos. En el modo local basta con un teléfono que se va pasando entre turnos, lo que convierte la experiencia en la actividad ideal para sobremesas grandes y celebraciones.
+- **Q: ¿Es apto para personas que no son expertas en cine?**
+  A: Completamente. La selección de cartas equilibra clásicos universales que todo el mundo conoce con éxitos contemporáneos de taquilla y televisión. Además, al reutilizarse el mismo mazo en las tres rondas, los jugadores que no conozcan la obra de antemano la recordarán gracias a la descripción inicial de la primera ronda.
 
 ### [ES • Game Mode] La mejor alternativa gratis a Heads Up y juegos de mímica en el navegador
 - **URL**: https://www.playwhoops.com/es/juegos/alternativa-gratis-sin-anuncios-charadas-movil/
@@ -2444,6 +2561,24 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
 - **Q: ¿Qué pasa si hay niños en la cena de Fin de Año?**
   A: Ambos juegos incluyen configuraciones familiares. Whoops! tiene un mazo infantil para mayores de 4 años, y La Noche de los Lobos ofrece el Modo Familia, donde los lobos esconden peluches en lugar de eliminar personajes.
 
+### [ZH • Blog Playbook] 银幕名场面与爆梗大乱斗：影视流行文化猜词派对全攻略
+- **URL**: https://www.playwhoops.com/zh/blog/movies-tv-pop-culture-party-game-guide/
+- **Key Takeaway**: 影视流行文化主题猜词是一款将影迷热梗与经典三轮记忆机制完美结合的零门槛聚会神器。通过第1轮信息铺垫、第2轮锚点词提炼与第3轮无声哑剧还原，让无论严肃科幻党还是八卦追剧族都能在45秒倒计时里体验肢体与智慧的狂欢。
+
+| 人数 / 场景 | 推荐配置 | 控场技巧 |
+| --- | --- | --- |
+| 4-5人 紧凑好友客厅局 | 单部手机传阅模式 / 45秒倒计时 / 30张经典影视卡牌 | 节奏极快，鼓励第2轮使用一击必杀的标志性演员名字或道具词。 |
+| 6-10人 观影后破冰大聚餐 | 两队对抗分组 / 60秒倒计时 / 40-50张影视+音乐名流混合卡 | 设立'每轮跳过上限2次'规则，避免队伍卡死在冷门艺术片上。 |
+| 跨国异地 远程剧迷连线 | 内置视频房间 / 60秒倒计时 / 包含流媒体神剧的流行特辑 | 提醒队员利用居室现成道具（围巾、台灯）无声辅助名场面复刻。 |
+| 家庭聚会 老少同堂混搭 | 自由描述延长至75秒 / 混合儿童与合家欢动画电影词库 | 由长辈与晚辈搭档组队，多选迪士尼、经典动画及国民度极高的影视词。 |
+
+- **Q: 第2轮中如果不小心说了两个词怎么办？**
+  A: 根据官方派对惩罚规则，如果出题人单次线索说出了多于一个词，该张卡牌必须立刻作废跳过，且本回合倒计时直接扣罚5秒，随后立即进入下一张卡牌。
+- **Q: 影视卡牌中的外国电影译名出现两岸三地差异怎么处理？**
+  A: 只要队员描述出该作品的核心故事或说出原版英文名、任何公认的官方中文译名（内地/港/台译名皆可），只要意思完全对应即算猜中得分。
+- **Q: 每局游戏大约耗时多长时间？**
+  A: 一局包含完整三轮的经典对决通常在15至25分钟之间。由于节奏轻快紧凑，非常适合作为正片放映前的破冰暖场或聚餐散伙前的压轴欢乐环节。
+
 ### [ZH • Blog Playbook] 告别收费应用：如何用免费无广告的网页猜词游戏点燃聚会
 - **URL**: https://www.playwhoops.com/zh/blog/free-charades-guessing-game-guide/
 - **Key Takeaway**: Whoops! 彻底颠覆了传统猜词游戏的收费与下载门槛。通过零下载的浏览器技术、无广告的纯净体验以及独特的“三轮递进”机制（自由描述→单字提示→肢体比划），它成为了家庭聚会、朋友团建和远程连线的首选免费派对游戏。
@@ -2821,6 +2956,27 @@ Whoops! is an independent, ad-free browser gaming platform designed to bring fri
   A: Whoops! 不需要任何物理牌卡或道具。每个人在自己的手机上或通过单台手机传递即可私密查看身份。AI合成语音法官会自动完成发牌、夜间叫醒和白天投票统计，全程智能化运行。
 - **Q: 游玩过程中会出现需要付费购买或弹窗广告的情况吗？**
   A: 绝对不会。Whoops! 承诺 100% 免费且全程零广告打扰。在圣诞节家庭聚会的温馨时刻，不会有任何不合时宜的弹窗破坏节日气氛。
+
+### [ZH • Game Mode] 影视剧与流行文化猜词派对游戏：大银幕经典、名场面无声模仿
+- **URL**: https://www.playwhoops.com/zh/games/dianying-juji-liuxing-wenhua-caici/
+- **Key Takeaway**: 专为影视发烧友与流行文化爱好者打造的爆笑猜词派对。精选海量影史经典、热播剧集、奥斯卡名场面及当红明星梗，同一套牌库经历自由描述、单字提示与无声肢体模仿三轮极限对抗。无需下载App、无需注册、完全免费且零广告，只需一台手机或电脑浏览器，瞬间点燃朋友聚餐与家庭观影夜的欢乐气氛。
+- **Quick Steps**: 在手机或电脑浏览器打开 playwhoops.com，选择 Whoops! 猜词游戏。 → 主题牌库中勾选'电影、美剧与流行文化'专属卡包，并设定每轮倒计时（推荐45秒）。 → 选择同屏轮流传阅手机模式（线下聚会），或生成房间链接开启内置视频连麦（线上异地联机）。 → 依次挑战三轮递进规则：第1轮自由描述、第2轮单字联想、第3轮全哑剧模仿，积分最高团队获胜！
+
+| 对比维度 | Whoops! & Night of the Wolves | 实体桌游盒 / 满屏广告App |
+| --- | --- | --- |
+| 准备时间与开局成本 | ✅ 5秒开局，浏览器直达，一部手机传阅或直接链接进房 | 实体卡牌需携带大盒配件并手动洗牌，其他App强制全员下载注册 |
+| 广告与弹窗打扰 | ✅ 100%纯净免费，全程零弹窗、零开屏广告、沉浸观影氛围 | 免费版手机App每玩两轮强制观看30秒垃圾广告，极大破坏聚会兴致 |
+| 流行影视内容时效性 | ✅ 云端持续更新热门流媒体新剧、年度大片与病毒式流行新梗 | 实体卡牌印刷后内容迅速过时，老旧词汇难以引起年轻圈层共鸣 |
+| 异地远程视频兼容 | ✅ 原生支持多方网络摄像头同屏，肢体与表情包一览无余 | 必须同时开着第三方会议软件并手动切屏，卡顿繁琐且体验割裂 |
+
+- **Q: 玩'电影电视与流行文化'主题需要所有玩家都是骨灰级影迷吗？**
+  A: 不需要。卡包精选了全球家喻户晓的票房大片、高分经典剧集和现象级文化梗，即使平时只看热门院线片的休闲观众，也能凭借直觉提示和夸张的肢体动作顺利猜中并乐在其中。
+- **Q: 游戏支持多少人一起玩？**
+  A: 支持4到20人以上自由分组对战。通常分为两队或三队轮流派代表出战。如果线下聚餐，只需一部手机在队员手间传递；如果是跨地域群聊，大家各自打开设备加入视频房间即可。
+- **Q: 第3轮的'无声肢体模仿'允许发出音效吗？**
+  A: 官方规则允许发出拟声词和环境音效（如爆炸轰鸣、门轴吱呀声、机械声等），但绝对严禁说出任何人类自然语言或拼读单词，这让动作表演更加滑稽刺激。
+- **Q: 可以自己输入或添加特定的电影剧集词汇吗？**
+  A: 可以。游戏支持自定义卡牌功能，你们可以在开局前输入朋友间专属的影视口头禅、私藏冷门佳片或圈内偶像名字，打造独一无二的私人观影趴题库。
 
 ### [ZH • Game Mode] 免费、无广告的线上猜词与比划派对游戏
 - **URL**: https://www.playwhoops.com/zh/games/mianfei-wuguanggao-shouji-caici-tidai/

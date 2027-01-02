@@ -1,6 +1,6 @@
 {
-  "gsc_quota_date": "2027-01-01",
-  "gsc_quota_count": 2,
+  "gsc_quota_date": "2027-01-02",
+  "gsc_quota_count": 1,
   "clusters": [
     {
       "id": "new-years-eve-party-countdown-games",
@@ -1061,7 +1061,60 @@
           "blog_url": "https://www.playwhoops.com/zh/blog/free-charades-guessing-game-guide/"
         }
       }
+    },
+    {
+      "id": "movies-tv-pop-culture-party-game",
+      "theme": "day",
+      "focus": "whoops",
+      "legacy_fr_html": "",
+      "updated_at": "2027-01-02",
+      "langs": {
+        "en": {
+          "label": "Movies & Pop Culture",
+          "h1": "The Free Movie & Pop Culture Guessing Party Game",
+          "meta_desc": "Play the ultimate movie, TV, and pop culture guessing party game free in your browser. Act, describe, and mime blockbusters with zero ads or downloads.",
+          "landing_path": "/games/movie-tv-pop-culture-guessing-party-game/",
+          "landing_url": "https://www.playwhoops.com/games/movie-tv-pop-culture-guessing-party-game/",
+          "blog_title": "How to Host the Ultimate Movie and Pop Culture Guessing Night",
+          "blog_desc": "Master the movie, TV, and pop culture party game. Discover 3-round strategies, timer settings, single-word clue tricks, and hilarious mime techniques.",
+          "blog_path": "/blog/movie-tv-pop-culture-party-game-guide/",
+          "blog_url": "https://www.playwhoops.com/blog/movie-tv-pop-culture-party-game-guide/"
+        },
+        "fr": {
+          "label": "Ciné & Pop Culture",
+          "h1": "Le Jeu de Devinettes & Mime Pop Culture, Films et Séries",
+          "meta_desc": "Défiez vos amis sur le cinéma, séries et pop culture ! Jeu de devinettes et mime gratuit en 3 manches. Aucun téléchargement, jouable sur mobile et PC.",
+          "landing_path": "/fr/jeux/jeu-devinette-films-series-pop-culture/",
+          "landing_url": "https://www.playwhoops.com/fr/jeux/jeu-devinette-films-series-pop-culture/",
+          "blog_title": "Comment Réussir Vos Soirées Devinettes & Mimes Cinéma : Le Guide Ultime",
+          "blog_desc": "Maîtrisez le jeu de mime pop culture en 3 manches. Configurations d'équipes, gestion du timer et tactiques d'indices pour animer vos soirées ciné.",
+          "blog_path": "/fr/blog/regles-jeu-mime-cinema-pop-culture/",
+          "blog_url": "https://www.playwhoops.com/fr/blog/regles-jeu-mime-cinema-pop-culture/"
+        },
+        "es": {
+          "label": "Cine y Pop Culture",
+          "h1": "Juego de Mímica y Adivinanzas de Películas, Series y Pop Culture",
+          "meta_desc": "Adivina películas, series y estrellas en 3 rondas frenéticas de pistas y mímica. Gratis en tu navegador, sin anuncios ni registros. ¡Empieza la fiesta ya!",
+          "landing_path": "/es/juegos/juego-adivinar-peliculas-series-cultura-pop/",
+          "landing_url": "https://www.playwhoops.com/es/juegos/juego-adivinar-peliculas-series-cultura-pop/",
+          "blog_title": "Cómo Organizar la Mejor Noche de Mímica de Cine, Series y Cultura Pop",
+          "blog_desc": "Domina las 3 rondas de adivinanzas cinéfilas en tus fiestas. Reglas exactas, tiempos de turno, tácticas de mímica y trucos para triunfar con amigos.",
+          "blog_path": "/es/blog/guia-juego-mimica-cine-series-fiestas/",
+          "blog_url": "https://www.playwhoops.com/es/blog/guia-juego-mimica-cine-series-fiestas/"
+        },
+        "zh": {
+          "label": "影视流行猜词",
+          "h1": "影视剧与流行文化猜词派对游戏：大银幕经典、名场面无声模仿",
+          "meta_desc": "专为电影迷和追剧党设计的流行文化猜词聚会游戏！经典电影、热播美剧与明星梗三轮递进演绎，浏览器即开即玩，无广告免下载，聚会聚餐爆笑破冰。",
+          "landing_path": "/zh/games/dianying-juji-liuxing-wenhua-caici/",
+          "landing_url": "https://www.playwhoops.com/zh/games/dianying-juji-liuxing-wenhua-caici/",
+          "blog_title": "银幕名场面与爆梗大乱斗：影视流行文化猜词派对全攻略",
+          "blog_desc": "深度解析流行影视主题猜词玩法：从自由描述、单字暗号到名场面哑剧模仿。针对4至16人聚会提供计时器配置、记忆链策略与爆笑破冰秘籍。",
+          "blog_path": "/zh/blog/movies-tv-pop-culture-party-game-guide/",
+          "blog_url": "https://www.playwhoops.com/zh/blog/movies-tv-pop-culture-party-game-guide/"
+        }
+      }
     }
   ],
-  "last_run_date": "2027-01-01"
+  "last_run_date": "2027-01-02"
 }
